@@ -1,0 +1,16 @@
+# Cấu hình suy luận, ByteTrack & Giọng đọc tiếng Việt
+model:
+  weights_path: "artifacts/runs/yolo11n_vndcash/weights/best.pt"
+  imgsz: 640
+  conf_threshold: 0.80
+  iou_threshold: 0.45
+
+tracking:
+  tracker_type: "bytetrack.yaml"
+  window_size: 5
+  min_votes: 3
+
+tts:
+  audio_dir: "assets/audio"
+  cooldown_seconds: 3.0
+  enable_cash_counter: true

@@ -1,0 +1,17 @@
+# Cấu hình Dataset chuẩn Ultralytics YOLOv11
+path: ../data/processed/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 9
+names:
+  0: "1000"
+  1: "2000"
+  2: "5000"
+  3: "10000"
+  4: "20000"
+  5: "50000"
+  6: "100000"
+  7: "200000"
+  8: "500000"
