@@ -1,0 +1,15 @@
+# Cấu hình huấn luyện YOLOv11-Nano (Ưu tiên tốc độ Webcam / CPU)
+model:
+  weights: "yolo11n.pt"
+  run_name: "yolo11n_vndcash"
+
+training:
+  data_yaml: "configs/vndcash_dataset.yaml"
+  epochs: 80
+  batch: 16
+  imgsz: 640
+  patience: 20
+  optimizer: "AdamW"
+  lr0: 0.001
+  seed: 42
+  project: "artifacts/runs"
