@@ -1,0 +1,2 @@
+run_name,map50,map50_95,precision,recall,latency_ms_mean,fps
+yolo11s_vndcash,0.9853,0.9246,0.9886,0.9819,104.24,9.59

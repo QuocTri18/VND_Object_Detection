@@ -1,0 +1,82 @@
+{
+  "run_name": "yolo11s_vndcash",
+  "weights": "artifacts/runs/yolo11s_vndcash/weights/best.pt",
+  "split": "test",
+  "device": "cpu",
+  "imgsz": 640,
+  "map50": 0.9853,
+  "map50_95": 0.9246,
+  "precision": 0.9886,
+  "recall": 0.9819,
+  "per_class": {
+    "1000": {
+      "precision": 0.992,
+      "recall": 1.0,
+      "map50": 1.0,
+      "map50_95": 0.9688
+    },
+    "2000": {
+      "precision": 0.9963,
+      "recall": 0.9833,
+      "map50": 0.9802,
+      "map50_95": 0.9527
+    },
+    "5000": {
+      "precision": 0.996,
+      "recall": 1.0,
+      "map50": 1.0,
+      "map50_95": 0.9698
+    },
+    "10000": {
+      "precision": 0.982,
+      "recall": 0.9318,
+      "map50": 0.997,
+      "map50_95": 0.8639
+    },
+    "20000": {
+      "precision": 1.0,
+      "recall": 0.9885,
+      "map50": 0.9901,
+      "map50_95": 0.9076
+    },
+    "50000": {
+      "precision": 0.9976,
+      "recall": 1.0,
+      "map50": 1.0,
+      "map50_95": 0.9348
+    },
+    "100000": {
+      "precision": 0.9925,
+      "recall": 0.94,
+      "map50": 0.9307,
+      "map50_95": 0.8669
+    },
+    "200000": {
+      "precision": 0.9817,
+      "recall": 0.9939,
+      "map50": 0.9946,
+      "map50_95": 0.9116
+    },
+    "500000": {
+      "precision": 0.9593,
+      "recall": 1.0,
+      "map50": 0.9752,
+      "map50_95": 0.9453
+    }
+  },
+  "val_speed_ms": {
+    "preprocess": 0.73,
+    "inference": 123.21,
+    "loss": 0.0,
+    "postprocess": 0.42
+  },
+  "val_seconds": 40.2,
+  "latency_ms_mean": 104.24,
+  "latency_ms_median": 104.02,
+  "latency_ms_p95": 106.75,
+  "latency_ms_min": 97.71,
+  "latency_ms_max": 120.7,
+  "fps": 9.59,
+  "latency_runs": 50,
+  "latency_protocol": "batch 1, 50 ảnh tập test, warm-up 5, conf=0.8, iou=0.45, đã gồm tiền xử lý + NMS"
+}

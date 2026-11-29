@@ -1,0 +1,92 @@
+{
+  "totals": {
+    "tp": 1042,
+    "wrong_class": 5,
+    "false_positive": 0,
+    "missed": 29
+  },
+  "num_gt": 1076,
+  "num_pred": 1047,
+  "precision": 0.9952,
+  "recall": 0.9684,
+  "per_class": {
+    "1000": {
+      "tp": 118,
+      "wrong_class": 0,
+      "false_positive": 0,
+      "missed": 0,
+      "num_gt": 118,
+      "error_rate": 0.0
+    },
+    "2000": {
+      "tp": 118,
+      "wrong_class": 0,
+      "false_positive": 0,
+      "missed": 2,
+      "num_gt": 120,
+      "error_rate": 0.0167
+    },
+    "5000": {
+      "tp": 118,
+      "wrong_class": 0,
+      "false_positive": 0,
+      "missed": 0,
+      "num_gt": 118,
+      "error_rate": 0.0
+    },
+    "10000": {
+      "tp": 102,
+      "wrong_class": 0,
+      "false_positive": 0,
+      "missed": 15,
+      "num_gt": 117,
+      "error_rate": 0.1282
+    },
+    "20000": {
+      "tp": 110,
+      "wrong_class": 0,
+      "false_positive": 0,
+      "missed": 1,
+      "num_gt": 111,
+      "error_rate": 0.009
+    },
+    "50000": {
+      "tp": 141,
+      "wrong_class": 0,
+      "false_positive": 0,
+      "missed": 0,
+      "num_gt": 141,
+      "error_rate": 0.0
+    },
+    "100000": {
+      "tp": 137,
+      "wrong_class": 5,
+      "false_positive": 0,
+      "missed": 8,
+      "num_gt": 150,
+      "error_rate": 0.0867
+    },
+    "200000": {
+      "tp": 105,
+      "wrong_class": 0,
+      "false_positive": 0,
+      "missed": 3,
+      "num_gt": 108,
+      "error_rate": 0.0278
+    },
+    "500000": {
+      "tp": 93,
+      "wrong_class": 0,
+      "false_positive": 0,
+      "missed": 0,
+      "num_gt": 93,
+      "error_rate": 0.0
+    }
+  },
+  "conf_threshold": 0.8,
+  "iou_match_threshold": 0.5,
+  "num_images": 296,
+  "images_with_error": 33,
+  "images_total_correct": 263,
+  "total_amount_accuracy": 0.8885
+}

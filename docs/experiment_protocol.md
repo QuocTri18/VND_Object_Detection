@@ -105,15 +105,55 @@ Nguồn: `docs/stack02_guide.docx`, huấn luyện trên Colab T4.
 
 ### 6.2. Kết quả chính thức trên tập Frozen Test
 
-*Chưa chạy: cần `best.pt` của Stack 02 (không có trong Git). Sau khi chạy bước 2 ở mục 5, dán nội dung `artifacts/reports/evaluation/model_comparison.md` vào đây và ghi cấu hình máy đo.*
+Chạy ngày 29/11/2026 bằng `scripts/evaluate.py`. Mới có checkpoint **YOLOv11s** (`artifacts/runs/yolo11s_vndcash/weights/best.pt`, Stack 02 huấn luyện trên Colab ngày 28/11). **YOLOv11n chưa đánh giá** vì chưa nhận được `best.pt`; khi có thì chạy lại bước 2 ở mục 5 và bổ sung hàng còn thiếu.
 
-| Mô hình | mAP@50 | mAP@50-95 | Precision | Recall | Latency (ms) | FPS |
-|---|---|---|---|---|---|---|
-| YOLOv11n | | | | | | |
-| YOLOv11s | | | | | | |
+| Mô hình | mAP@50 | mAP@50-95 | Precision | Recall | Latency TB (ms) | Latency p95 (ms) | FPS |
+|---|---|---|---|---|---|---|---|
+| YOLOv11n | chưa có | | | | | | |
+| YOLOv11s | 0.9853 | 0.9246 | 0.9886 | 0.9819 | 104.2 | 106.8 | 9.6 |
 
-Máy đo: ...
+Máy đo: Apple M1, 16 GB RAM, macOS 27.0.1, CPU (không dùng GPU/MPS), Ultralytics 8.4.220, PyTorch 2.15.0. Latency đo trên 50 ảnh tập test, batch 1, warm-up 5.
 
-### 6.3. Phân tích lỗi (YOLOv11n, conf 0.80)
+So với val (Stack 02: mAP@50 0.990, mAP@50-95 0.932), tập test chỉ thấp hơn khoảng 0.005 đến 0.007, nên **không có dấu hiệu chỉ tốt trên val**.
 
-*Điền từ `error_summary.json` và notebook: số lỗi theo loại, cặp mệnh giá hay nhầm, tỷ lệ tổng tiền đúng, nhận xét về lớp 10000.*
+mAP@50-95 theo mệnh giá (test, YOLOv11s):
+
+| 1000 | 2000 | 5000 | 10000 | 20000 | 50000 | 100000 | 200000 | 500000 |
+|---|---|---|---|---|---|---|---|---|
+| 0.969 | 0.953 | 0.970 | **0.864** | 0.908 | 0.935 | **0.867** | 0.912 | 0.945 |
+
+### 6.3. Phân tích lỗi (YOLOv11s, conf 0.80, tập test)
+
+296 ảnh, 1.076 tờ tiền. Precision 0.9952, Recall 0.9684. **263/296 ảnh (88.8%) cho tổng tiền đúng tuyệt đối.**
+
+| Đúng | Sai mệnh giá | Báo thừa | Bỏ sót |
+|---|---|---|---|
+| 1.042 | 5 | 0 | 29 |
+
+Nhận xét:
+
+1. **Cả 5 lỗi "sai mệnh giá" thực chất là nhãn sai trong dữ liệu, mô hình đoán đúng.** Đã xem từng ảnh lỗi:
+   - `1141_jpg.rf.*` (2 bản tăng cường) và `1143_jpg.rf.29620fd3…`: tờ tiền in rõ "500000", nhãn ghi 100000. Mô hình đoán 500000 với confidence 0.95.
+   - `IMG_7167_JPG.rf.*` (2 bản): tờ dưới cùng là tờ 200000 màu đỏ, nhãn ghi 100000. Mô hình đoán 200000 với confidence 0.91.
+
+   Lỗi nhãn này cũng kéo mAP của lớp 100000 xuống (0.931 mAP@50). Cần báo Stack 01 sửa nhãn (tab "FixStack" trên checklist). Stack 03 không tự sửa dữ liệu.
+2. **Bỏ sót (29 hộp) phần lớn do ngưỡng 0.80, không phải do mô hình không thấy.** Chạy lại các ảnh bỏ sót ở conf 0.05 thì có **21/29 hộp được phát hiện đúng mệnh giá với confidence 0.54 đến 0.80**. Chỉ 6 hộp thật sự không được phát hiện, và 2 hộp bị đoán sai ở confidence thấp.
+3. **Lớp 10000 có 15/117 tờ bị bỏ sót (12.8%), tất cả đều thuộc loại thứ hai ở trên.** Ảnh lỗi cho thấy đây là các tờ bị **cắt ở mép khung hình** (chỉ lộ một dải nhỏ), đến từ cùng một loạt ảnh chụp (`5211xxx`, `5212xxx`). Vì vậy lớp 10000 có mAP@50-95 thấp nhất. Kết quả này khớp với nhận xét trên val của Stack 02.
+4. **Theo số tờ trong ảnh:** ảnh 3 tờ có 2.7% ảnh lỗi, ảnh 5 tờ có 11.8%, còn ảnh 4 tờ lên tới 48.6%. Nhóm 4 tờ cao bất thường vì gần như toàn bộ loạt ảnh `5211xxx`/`5212xxx` (có tờ bị cắt mép) rơi vào nhóm này. Đây là đặc điểm của loạt ảnh đó, không phải do số tờ.
+5. **Số lỗi bị nhân đôi.** Mỗi ảnh gốc thường có 2 bản tăng cường Roboflow cùng nằm trong tập test (cùng `note_id`, nên không bị rò rỉ dữ liệu). Vì vậy số ca lỗi độc lập chỉ khoảng một nửa số đếm ở trên.
+
+### 6.4. Ngưỡng confidence vận hành (YOLOv11s, tập val)
+
+Theo nguyên tắc ở mục 1, ngưỡng được xét trên **val** (`artifacts/reports/evaluation_val/yolo11s_vndcash/conf_*`), không xét trên test:
+
+| conf | Đúng | Sai mệnh giá | Báo thừa | Bỏ sót | Precision | Recall | Tổng tiền đúng |
+|---|---|---|---|---|---|---|---|
+| 0.5 | 1.035 | 4 | 10 | 5 | 0.9867 | 0.9914 | **93.6%** |
+| 0.6 | 1.030 | 4 | 6 | 10 | 0.9904 | 0.9866 | 93.2% |
+| 0.7 | 1.023 | 4 | 5 | 17 | 0.9913 | 0.9799 | 91.5% |
+| 0.8 (hiện tại) | 1.012 | 4 | 2 | 28 | 0.9941 | 0.9693 | 89.2% |
+
+**Đề xuất cho Stack 04:**
+- Hạ ngưỡng từ 0.80 xuống **0.60**. Tỷ lệ ảnh có tổng tiền đúng trên val tăng từ 89.2% lên 93.2%, đổi lại báo thừa tăng từ 2 lên 6 hộp.
+- Khi chạy trên camera, báo thừa lẻ tẻ còn bị `TemporalStabilizer` lọc thêm, vì cần ≥ 3/5 khung hình mới hiện.
+- Quyết định cuối thuộc Stack 04 (`configs/inference.yaml`). Nếu đổi ngưỡng thì chạy lại phân tích lỗi trên test với đúng ngưỡng đó, một lần, để báo cáo.
