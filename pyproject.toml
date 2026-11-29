@@ -10,3 +10,6 @@ requires-python = ">=3.9"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+markers = ["integration: test chạy Ultralytics thật (tải yolo11n.pt, train 1 epoch trên CPU)"]

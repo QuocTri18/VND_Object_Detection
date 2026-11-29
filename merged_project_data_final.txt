@@ -1,0 +1,1425 @@
+===========================================================================
+BÁO CÁO TỔNG HỢP TIẾN ĐỘ & MÃ NGUỒN DỰ ÁN: VND_Object_Detection (VNDCash v2)
+Thời điểm xuất: 2026-11-16 10:40:26
+===========================================================================
+
+I. TỔNG QUAN TÌNH HÌNH DỰ ÁN (PROJECT STATUS DASHBOARD)
+---------------------------------------------------------------------------
+- Tổng số tệp mã nguồn/cấu hình/tài liệu đã quét : 49 tệp
+- Đã khởi động (Có mã nguồn/cấu hình thực thi)     : 19 tệp (38.8%)
+- Hiện tại vẫn đang trống (Khung Skeleton)        : 30 tệp (61.2%)
+
+1. Tình trạng Dữ liệu, Âm thanh & Kết quả huấn luyện:
+   - Kho âm thanh tiếng Việt (assets/audio/): 9/9 file mệnh giá, 20/20 file âm tiết.
+   - Dữ liệu ảnh gốc (data/raw/): Tổng 2712 ảnh (trong đó thư mục Hard-Case 'multi_note/' có 0 ảnh).
+   - Nhãn YOLO đã sinh (data/annotations/): 1962 file .txt.
+     + Danh sách cần duyệt tay (review_needed.csv): 1843 ảnh.
+   - Bảng dữ liệu data/metadata/metadata.csv: CHƯA TẠO.
+   - Bảng dữ liệu data/metadata/splits.csv: CHƯA TẠO.
+   - Kết quả thực nghiệm (artifacts/): 0 file trọng số (.pt), 0 tệp báo cáo trong artifacts/reports/.
+
+2. Danh sách các tệp ĐÃ KHỞI ĐỘNG / CÓ NỘI DUNG THỰC THI:
+   [OK] README.md (6 dòng)
+   [OK] requirements.txt (13 dòng)
+   [OK] pyproject.toml (10 dòng)
+   [OK] .gitignore (15 dòng)
+   [OK] init_project.py (376 dòng)
+   [OK] configs/inference.yaml (13 dòng)
+   [OK] configs/vndcash_dataset.yaml (15 dòng)
+   [OK] configs/yolo11n.yaml (13 dòng)
+   [OK] configs/yolo11s.yaml (13 dòng)
+   [OK] src/vndcash/__init__.py (36 dòng)
+   [OK] src/vndcash/data/auto_labeler.py (77 dòng)
+   [OK] src/vndcash/utils/config.py (6 dòng)
+   [OK] src/vndcash/utils/logger.py (9 dòng)
+   [OK] src/vndcash/utils/paths.py (3 dòng)
+   [OK] src/vndcash/utils/seed.py (6 dòng)
+   [OK] scripts/auto_label.py (109 dòng)
+   [OK] scripts/generate_audio_assets.py (92 dòng)
+   [OK] docs/dataset_protocol.md (3 dòng)
+   [OK] docs/experiment_protocol.md (3 dòng)
+
+3. Danh sách các tệp HIỆN TẠI VẪN ĐANG TRỐNG (Cần tiếp tục triển khai):
+   [TRỐNG] src/vndcash/data/__init__.py
+   [TRỐNG] src/vndcash/data/split.py
+   [TRỐNG] src/vndcash/data/validation.py
+   [TRỐNG] src/vndcash/evaluation/__init__.py
+   [TRỐNG] src/vndcash/evaluation/error_analysis.py
+   [TRỐNG] src/vndcash/evaluation/metrics.py
+   [TRỐNG] src/vndcash/inference/__init__.py
+   [TRỐNG] src/vndcash/inference/detector.py
+   [TRỐNG] src/vndcash/inference/postprocess.py
+   [TRỐNG] src/vndcash/inference/tracker.py
+   [TRỐNG] src/vndcash/inference/tts_vietnamese.py
+   [TRỐNG] src/vndcash/models/__init__.py
+   [TRỐNG] src/vndcash/models/detector_factory.py
+   [TRỐNG] src/vndcash/training/__init__.py
+   [TRỐNG] src/vndcash/training/yolo_trainer.py
+   [TRỐNG] src/vndcash/utils/__init__.py
+   [TRỐNG] src/vndcash/utils/visualizer.py
+   [TRỐNG] scripts/build_metadata.py
+   [TRỐNG] scripts/create_split.py
+   [TRỐNG] scripts/evaluate.py
+   [TRỐNG] scripts/export_model.py
+   [TRỐNG] scripts/inspect_dataset.py
+   [TRỐNG] scripts/predict.py
+   [TRỐNG] scripts/train.py
+   [TRỐNG] app/camera_scanner.py
+   [TRỐNG] app/web_app.py
+   [TRỐNG] tests/test_data_integrity.py
+   [TRỐNG] tests/test_inference_smoke.py
+   [TRỐNG] notebooks/01_bbox_exploration.ipynb
+   [TRỐNG] notebooks/02_error_analysis.ipynb
+
+===========================================================================
+II. CHI TIẾT NỘI DUNG CÁC TỆP ĐÃ KHỞI ĐỘNG (IMPLEMENTED FILES)
+===========================================================================
+
+============================================================
+FILE: README.md  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+# VNDCash v2: Nhận Diện Đa Tờ Tiền Giấy Việt Nam Bằng YOLOv11
+
+Hệ thống phát hiện và nhận diện đồng thời nhiều tờ tiền giấy Việt Nam (9 mệnh giá từ 1.000 VND đến 500.000 VND) theo thời gian thực, tích hợp ổn định khung hình ByteTrack, chế độ Máy tính tiền (Cash Counter) và giọng đọc tiếng Việt tự nhiên ngoại tuyến.
+
+## Cấu trúc 5 Stack triển khai
+- **Stack 01 (`src/vndcash/data/`)**: Gán nhãn bán tự động, kiểm định tọa độ YOLO & chia tập chống rò rỉ `note_id`.
+- **Stack 02 (`src/vndcash/models/`, `training/`)**: Khởi tạo và huấn luyện đối chứng `YOLOv11n` vs `YOLOv11s`.
+- **Stack 03 (`src/vndcash/evaluation/`, `tracker.py`)**: Đánh giá `mAP@50`, Confusion Matrix & ổn định nhãn ByteTrack.
+- **Stack 04 (`src/vndcash/inference/`)**: Suy luận đa đối tượng, Confidence Gate (`>= 0.80`) & tính tổng tiền.
+- **Stack 05 (`app/`, `tts_vietnamese.py`)**: Giao diện Camera Scanner thời gian thực, Web Streamlit & âm thanh tiếng Việt.
+
+============================================================
+FILE: requirements.txt  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+# Core Object Detection & Computer Vision
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+PyYAML>=6.0.1
+tqdm>=4.66.0
+
+# Visualization & Evaluation
+matplotlib>=3.7.0
+seaborn>=0.13.0
+scikit-learn>=1.3.0
+
+# Vietnamese Text-to-Speech (Offline Audio Generation & Playback)
+edge-tts>=6.1.10
+pygame>=2.5.2
+
+# Web UI Demo
+streamlit>=1.32.0
+
+============================================================
+FILE: pyproject.toml  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vndcash"
+version = "2.0.0"
+description = "VNDCash v2 - Multi-Banknote Vietnamese Currency Detection with YOLOv11"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+============================================================
+FILE: .gitignore  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Dữ liệu nặng & Kết quả huấn luyện
+data/processed/
+artifacts/runs/
+artifacts/exported_models/
+*.pt
+*.onnx
+*.tflite
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+============================================================
+FILE: init_project.py  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+"""Script khởi tạo toàn bộ cấu trúc cây thư mục và khung giao tiếp VNDCash v2 (YOLOv11).
+
+Chạy một lần duy nhất tại thư mục gốc dự án để dựng khung cho 5 Stack.
+An toàn: Không ghi đè các tệp hoặc dữ liệu đã tồn tại.
+"""
+
+import json
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+
+# 1. Danh sách toàn bộ thư mục cần tạo
+DIRECTORIES = [
+    "assets/audio/denominations",
+    "assets/audio/syllables",
+    "configs",
+    "data/raw/multi_note",
+    "data/annotations",
+    "data/metadata",
+    "data/processed/yolo_dataset/images/train",
+    "data/processed/yolo_dataset/images/val",
+    "data/processed/yolo_dataset/images/test",
+    "data/processed/yolo_dataset/labels/train",
+    "data/processed/yolo_dataset/labels/val",
+    "data/processed/yolo_dataset/labels/test",
+    "notebooks",
+    "src/vndcash/data",
+    "src/vndcash/models",
+    "src/vndcash/training",
+    "src/vndcash/evaluation",
+    "src/vndcash/inference",
+    "src/vndcash/utils",
+    "scripts",
+    "app",
+    "tests",
+    "artifacts/runs",
+    "artifacts/exported_models",
+    "artifacts/figures",
+    "artifacts/reports",
+    "docs",
+]
+
+# 2. Nội dung các tệp khởi tạo (Cấu hình, Core Constants & Skeleton Docstrings)
+FILES_CONTENT = {
+    ".gitignore": """# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Dữ liệu nặng & Kết quả huấn luyện
+data/processed/
+artifacts/runs/
+artifacts/exported_models/
+*.pt
+*.onnx
+*.tflite
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+""",
+    "requirements.txt": """# Core Object Detection & Computer Vision
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+PyYAML>=6.0.1
+tqdm>=4.66.0
+
+# Visualization & Evaluation
+matplotlib>=3.7.0
+seaborn>=0.13.0
+scikit-learn>=1.3.0
+
+# Vietnamese Text-to-Speech (Offline Audio Generation & Playback)
+edge-tts>=6.1.10
+pygame>=2.5.2
+
+# Web UI Demo
+streamlit>=1.32.0
+""",
+    "pyproject.toml": """[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vndcash"
+version = "2.0.0"
+description = "VNDCash v2 - Multi-Banknote Vietnamese Currency Detection with YOLOv11"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+""",
+    "README.md": """# VNDCash v2: Nhận Diện Đa Tờ Tiền Giấy Việt Nam Bằng YOLOv11
+
+Hệ thống phát hiện và nhận diện đồng thời nhiều tờ tiền giấy Việt Nam (9 mệnh giá từ 1.000 VND đến 500.000 VND) theo thời gian thực, tích hợp ổn định khung hình ByteTrack, chế độ Máy tính tiền (Cash Counter) và giọng đọc tiếng Việt tự nhiên ngoại tuyến.
+
+## Cấu trúc 5 Stack triển khai
+- **Stack 01 (`src/vndcash/data/`)**: Gán nhãn bán tự động, kiểm định tọa độ YOLO & chia tập chống rò rỉ `note_id`.
+- **Stack 02 (`src/vndcash/models/`, `training/`)**: Khởi tạo và huấn luyện đối chứng `YOLOv11n` vs `YOLOv11s`.
+- **Stack 03 (`src/vndcash/evaluation/`, `tracker.py`)**: Đánh giá `mAP@50`, Confusion Matrix & ổn định nhãn ByteTrack.
+- **Stack 04 (`src/vndcash/inference/`)**: Suy luận đa đối tượng, Confidence Gate (`>= 0.80`) & tính tổng tiền.
+- **Stack 05 (`app/`, `tts_vietnamese.py`)**: Giao diện Camera Scanner thời gian thực, Web Streamlit & âm thanh tiếng Việt.
+""",
+    # --- CONFIGS ---
+    "configs/vndcash_dataset.yaml": """# Cấu hình Dataset chuẩn Ultralytics YOLOv11
+path: ../data/processed/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 9
+names:
+  0: "1000"
+  1: "2000"
+  2: "5000"
+  3: "10000"
+  4: "20000"
+  5: "50000"
+  6: "100000"
+  7: "200000"
+  8: "500000"
+""",
+    "configs/yolo11n.yaml": """# Cấu hình huấn luyện YOLOv11-Nano (Ưu tiên tốc độ Webcam / CPU)
+model:
+  weights: "yolo11n.pt"
+  run_name: "yolo11n_vndcash"
+
+training:
+  data_yaml: "configs/vndcash_dataset.yaml"
+  epochs: 80
+  batch: 16
+  imgsz: 640
+  patience: 20
+  optimizer: "AdamW"
+  lr0: 0.001
+  seed: 42
+  project: "artifacts/runs"
+""",
+    "configs/yolo11s.yaml": """# Cấu hình huấn luyện YOLOv11-Small (Ưu tiên độ chính xác mAP)
+model:
+  weights: "yolo11s.pt"
+  run_name: "yolo11s_vndcash"
+
+training:
+  data_yaml: "configs/vndcash_dataset.yaml"
+  epochs: 80
+  batch: 16
+  imgsz: 640
+  patience: 20
+  optimizer: "AdamW"
+  lr0: 0.001
+  seed: 42
+  project: "artifacts/runs"
+""",
+    "configs/inference.yaml": """# Cấu hình suy luận, ByteTrack & Giọng đọc tiếng Việt
+model:
+  weights_path: "artifacts/runs/yolo11n_vndcash/weights/best.pt"
+  imgsz: 640
+  conf_threshold: 0.80
+  iou_threshold: 0.45
+
+tracking:
+  tracker_type: "bytetrack.yaml"
+  window_size: 5
+  min_votes: 3
+
+tts:
+  audio_dir: "assets/audio"
+  cooldown_seconds: 3.0
+  enable_cash_counter: true
+""",
+    # --- CORE PACKAGE CONSTANTS ---
+    "src/vndcash/__init__.py": '''"""VNDCash v2.0 Core Package - Định nghĩa hằng số dùng chung cho toàn bộ 5 Stack."""
+
+__version__ = "2.0.0"
+
+# 9 mệnh giá hợp lệ theo thứ tự class_id (0 -> 8)
+CLASS_NAMES = [
+    "1000",
+    "2000",
+    "5000",
+    "10000",
+    "20000",
+    "50000",
+    "100000",
+    "200000",
+    "500000",
+]
+
+# Ánh xạ tên thư mục gốc từ v1 sang class_id của YOLOv11
+DENOM_FOLDER_TO_ID = {
+    "001000": 0,
+    "002000": 1,
+    "005000": 2,
+    "010000": 3,
+    "020000": 4,
+    "050000": 5,
+    "100000": 6,
+    "200000": 7,
+    "500000": 8,
+}
+
+# Các thư mục ngoại lai từ dataset v1 cần bỏ qua khi gán nhãn tự động
+EXCLUDED_FOLDERS = {"000000", "000200", "000500", "multi_note"}
+
+# Ánh xạ class_id sang giá trị số nguyên phục vụ chế độ Máy tính tiền (Cash Counter)
+ID_TO_VALUE = {
+    0: 1000,
+    1: 2000,
+    2: 5000,
+    3: 10000,
+    4: 20000,
+    5: 50000,
+    6: 100000,
+    7: 200000,
+    8: 500000,
+}
+''',
+    # --- STACK 01: DATA & AUTO-LABELING ---
+    "src/vndcash/data/__init__.py": '"""Stack 01: Data Engineering, Auto-Labeling, Validation & Grouped Split."""\n',
+    "src/vndcash/data/validation.py": '''"""[STACK 01 - Nguyễn Đức Thịnh] Kiểm định chất lượng nhãn YOLO & dữ liệu.
+
+Input:
+    - image_dir (Path): Thư mục chứa ảnh.
+    - label_dir (Path): Thư mục chứa tệp nhãn .txt chuẩn YOLO.
+Output:
+    - validate_yolo_annotations(...) -> dict: Báo cáo số lượng lỗi (thiếu file nhãn,
+      class_id ngoài [0..8], tọa độ x_c, y_c, w, h vượt ngoài [0.0, 1.0]).
+"""
+''',
+    "src/vndcash/data/split.py": '''"""[STACK 01 - Nguyễn Đức Thịnh] Chia tập Train/Val/Test chống rò rỉ dữ liệu.
+
+Input:
+    - metadata_df (pd.DataFrame): Bảng chứa image_path, label_path, note_id, is_hard_case.
+    - ratios (tuple): Tỷ lệ chia (0.70, 0.15, 0.15).
+Output:
+    - stratified_group_split(...) -> pd.DataFrame: Thêm cột 'split' đảm bảo
+      train_ids.isdisjoint(val_ids) và train_ids.isdisjoint(test_ids).
+    - materialize_yolo_dataset(...) -> None: Sao chép ảnh & nhãn sang data/processed/yolo_dataset/.
+"""
+''',
+    # --- STACK 02: MODELS & TRAINING ---
+    "src/vndcash/models/__init__.py": '"""Stack 02: YOLOv11 Model Factory."""\n',
+    "src/vndcash/models/detector_factory.py": '''"""[STACK 02 - Tô Quang Dũng] Khởi tạo kiến trúc YOLOv11n / YOLOv11s.
+
+Input:
+    - weights_path (str): Tên mô hình pretrained ('yolo11n.pt', 'yolo11s.pt') hoặc checkpoint.
+Output:
+    - create_yolo_detector(weights_path: str) -> ultralytics.YOLO: Đối tượng mô hình sẵn sàng train/eval.
+"""
+''',
+    "src/vndcash/training/__init__.py": '"""Stack 02: YOLOv11 Training Engine."""\n',
+    "src/vndcash/training/yolo_trainer.py": '''"""[STACK 02 - Tô Quang Dũng] Quản lý tiến trình huấn luyện YOLOv11.
+
+Input:
+    - config (dict): Cấu hình đọc từ configs/yolo11n.yaml hoặc configs/yolo11s.yaml.
+Output:
+    - train_yolo_model(config: dict) -> Path: Huấn luyện và trả về đường dẫn tệp best.pt.
+"""
+''',
+    # --- STACK 03: EVALUATION & TRACKING ---
+    "src/vndcash/evaluation/__init__.py": '"""Stack 03: Object Detection Evaluation & Error Analysis."""\n',
+    "src/vndcash/evaluation/metrics.py": '''"""[STACK 03 - Nguyễn Trường Tân] Đánh giá mô hình trên tập Frozen Test.
+
+Input:
+    - weights_path (Path): Đường dẫn best.pt.
+    - data_yaml (Path): Đường dẫn configs/vndcash_dataset.yaml.
+Output:
+    - evaluate_detector(...) -> dict: Trả về mAP@50, mAP@50-95, Precision, Recall,
+      Latency (ms/ảnh) và FPS trên CPU.
+"""
+''',
+    "src/vndcash/evaluation/error_analysis.py": '''"""[STACK 03 - Nguyễn Trường Tân] Phân tích lỗi dự đoán (False Positives & Missed Boxes).
+
+Input:
+    - weights_path (Path), test_images_dir (Path), output_dir (Path).
+Output:
+    - export_error_cases(...) -> None: Lưu các ảnh dự đoán sai mệnh giá hoặc bỏ sót tờ tiền.
+"""
+''',
+    "src/vndcash/inference/__init__.py": '"""Stack 03, 04 & 05: Multi-Banknote Detection, ByteTrack, Cash Counter & TTS."""\n',
+    "src/vndcash/inference/tracker.py": '''"""[STACK 03 - Nguyễn Trường Tân] Ổn định khung hình theo thời gian bằng ByteTrack.
+
+Input:
+    - detections (list[dict]): Danh sách đối tượng kèm track_id, class_id, confidence, bbox.
+Output:
+    - TemporalStabilizer.update(detections) -> list[dict]: Danh sách đối tượng đã được
+      lọc nhiễu qua Sliding Window Voting (5 khung hình liên tiếp).
+"""
+''',
+    # --- STACK 04 & 05: INFERENCE, POSTPROCESS & TTS ---
+    "src/vndcash/inference/detector.py": '''"""[STACK 04 - Nguyễn Quốc Trị] Wrapper suy luận đa tờ tiền bằng YOLOv11.
+
+Input:
+    - frame (np.ndarray): Khung hình BGR từ OpenCV hoặc ảnh tĩnh.
+Output:
+    - BanknoteDetector.predict(frame, use_tracking=True) -> list[dict]:
+      Mỗi phần tử gồm {'bbox': [x1, y1, x2, y2], 'class_id': int, 'class_name': str,
+      'confidence': float, 'track_id': int | None}.
+"""
+''',
+    "src/vndcash/inference/postprocess.py": '''"""[STACK 04 - Nguyễn Quốc Trị] Confidence Gate (>= 0.80) & Máy tính tiền (Cash Counter).
+
+Input:
+    - stable_detections (list[dict]): Kết quả đã qua tracker.py.
+    - conf_threshold (float): Ngưỡng tin cậy (mặc định 0.80).
+Output:
+    - process_detections(...) -> dict:
+      {
+          'valid_notes': list[dict],
+          'total_amount': int,
+          'counts_by_denom': dict[str, int],
+          'speech_text': str,
+          'state_signature': tuple
+      }
+"""
+''',
+    "src/vndcash/inference/tts_vietnamese.py": '''"""[STACK 05 - Nguyễn Quốc Trị] Phát âm thanh tiếng Việt tự nhiên ngoại tuyến (0ms latency).
+
+Input:
+    - total_amount (int) hoặc class_name (str).
+Output:
+    - VietnameseAudioPlayer.speak_amount(amount: int) -> None: Ghép và phát các tệp .mp3
+      từ assets/audio/ trong luồng nền (threading) qua pygame.mixer, có chống spam.
+"""
+''',
+    # --- UTILS ---
+    "src/vndcash/utils/__init__.py": '"""Các tiện ích dùng chung cho toàn bộ hệ thống VNDCash v2."""\n',
+    "src/vndcash/utils/config.py": '''"""Đọc và kiểm tra cấu hình YAML."""
+from pathlib import Path
+import yaml
+
+def load_yaml(path: str | Path) -> dict:
+    with open(path, "r", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+''',
+    "src/vndcash/utils/logger.py": '''"""Cấu hình Logger chuẩn cho CLI Scripts."""
+import logging
+
+def get_logger(name: str) -> logging.Logger:
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
+        datefmt="%H:%M:%S",
+    )
+    return logging.getLogger(name)
+''',
+    "src/vndcash/utils/paths.py": '''"""Quản lý đường dẫn gốc dự án chuẩn cross-platform."""
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+''',
+    "src/vndcash/utils/seed.py": '''"""Cố định Random Seed đảm bảo tính tái lập thực nghiệm."""
+import random
+import numpy as np
+
+def set_seed(seed: int = 42) -> None:
+    random.seed(seed)
+    np.random.seed(seed)
+''',
+    "src/vndcash/utils/visualizer.py": '''"""[STACK 04 - Nguyễn Quốc Trị] Vẽ nhiều Bounding Box, nhãn mệnh giá & bảng tổng tiền lên khung hình.
+
+Input:
+    - frame (np.ndarray), processed_result (dict).
+Output:
+    - draw_detections(frame, processed_result) -> np.ndarray: Khung hình đã vẽ HUD trực quan.
+"""
+''',
+    # --- CLI SCRIPTS ---
+    "scripts/inspect_dataset.py": '''"""[STACK 01 - CLI] Thống kê số lượng ảnh, số lượng Bounding Box từng mệnh giá & tỷ lệ Hard-Case."""\n''',
+    "scripts/build_metadata.py": '''"""[STACK 01 - CLI] Quét data/raw/ và data/annotations/ để xuất data/metadata/metadata.csv."""\n''',
+    "scripts/create_split.py": '''"""[STACK 01 - CLI] Chạy validation, chia tập theo note_id và dựng data/processed/yolo_dataset/."""\n''',
+    "scripts/train.py": '''"""[STACK 02 - CLI] Chạy huấn luyện YOLOv11: python scripts/train.py --config configs/yolo11n.yaml"""\n''',
+    "scripts/evaluate.py": '''"""[STACK 03 - CLI] Đánh giá mô hình trên tập Frozen Test và xuất báo cáo JSON vào artifacts/reports/."""\n''',
+    "scripts/predict.py": '''"""[STACK 04 - CLI] Chạy nhận diện trên 1 ảnh tĩnh nhiều tờ tiền và lưu ảnh kết quả."""\n''',
+    "scripts/export_model.py": '''"""[STACK 04 - CLI] Xuất mô hình best.pt sang định dạng ONNX vào artifacts/exported_models/."""\n''',
+    # --- APPS & TESTS ---
+    "app/camera_scanner.py": '''"""[STACK 05 - App] Ứng dụng Camera thời gian thực (ByteTrack + Cash Counter + Giọng đọc tiếng Việt)."""\n''',
+    "app/web_app.py": '''"""[STACK 05 - App] Giao diện Web Streamlit nhận diện ảnh nhiều tờ tiền, bảng kê & tổng tiền."""\n''',
+    "tests/test_data_integrity.py": '''"""[Tiêu chuẩn #6] Kiểm thử tối giản bằng assert: kiểm tra note_id disjoint & tọa độ box [0, 1]."""\n''',
+    "tests/test_inference_smoke.py": '''"""[Tiêu chuẩn #6] Kiểm thử nhanh luồng suy luận đa tờ tiền, Confidence Gate & cộng tổng tiền."""\n''',
+    # --- DOCS ---
+    "docs/dataset_protocol.md": "# Giao thức Dữ liệu VNDCash v2\n\n- Quy tắc gán nhãn bán tự động & hiệu đính Bounding Box.\n- Quy tắc chụp bổ sung tập Hard-Case (`data/raw/multi_note/`).\n- Quy tắc quản lý `note_id` chống rò rỉ dữ liệu.\n",
+    "docs/experiment_protocol.md": "# Giao thức Thực nghiệm VNDCash v2\n\n- Cố định tập Frozen Test.\n- So sánh đối chứng `YOLOv11n` và `YOLOv11s` qua `mAP@50`, `mAP@50-95` và `FPS`.\n- Cố định ngưỡng `conf=0.80`, `window_size=5` trên validation.\n",
+}
+
+EMPTY_NOTEBOOK = {
+    "cells": [
+        {
+            "cell_type": "markdown",
+            "metadata": {},
+            "source": ["# VNDCash v2 - Notebook Phân tích\n"],
+        }
+    ],
+    "metadata": {
+        "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
+        "language_info": {"name": "python"},
+    },
+    "nbformat": 4,
+    "nbformat_minor": 4,
+}
+
+
+def init_project() -> None:
+    print(f"Khởi tạo cấu trúc VNDCash v2 tại: {PROJECT_ROOT}\n")
+
+    # 1. Tạo thư mục
+    for rel_dir in DIRECTORIES:
+        dir_path = PROJECT_ROOT / rel_dir
+        dir_path.mkdir(parents=True, exist_ok=True)
+    print(f"[OK] Đã tạo/xác minh {len(DIRECTORIES)} thư mục.")
+
+    # 2. Tạo các tệp mã nguồn & cấu hình (không ghi đè tệp đã có)
+    created_count = 0
+    skipped_count = 0
+    for rel_file, content in FILES_CONTENT.items():
+        file_path = PROJECT_ROOT / rel_file
+        if not file_path.exists():
+            file_path.write_text(content, encoding="utf-8")
+            created_count += 1
+        else:
+            skipped_count += 1
+
+    # 3. Tạo Jupyter Notebooks rỗng hợp lệ
+    notebooks = [
+        "notebooks/01_bbox_exploration.ipynb",
+        "notebooks/02_error_analysis.ipynb",
+    ]
+    for nb_rel in notebooks:
+        nb_path = PROJECT_ROOT / nb_rel
+        if not nb_path.exists():
+            nb_path.write_text(json.dumps(EMPTY_NOTEBOOK, indent=2), encoding="utf-8")
+            created_count += 1
+        else:
+            skipped_count += 1
+
+    print(f"[OK] Đã tạo mới {created_count} tệp (Bỏ qua {skipped_count} tệp đã tồn tại).")
+    print("\nHoàn tất khởi tạo khung dự án 5 Stack!")
+
+
+if __name__ == "__main__":
+    init_project()
+
+============================================================
+FILE: configs/inference.yaml  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+# Cấu hình suy luận, ByteTrack & Giọng đọc tiếng Việt
+model:
+  weights_path: "artifacts/runs/yolo11n_vndcash/weights/best.pt"
+  imgsz: 640
+  conf_threshold: 0.80
+  iou_threshold: 0.45
+
+tracking:
+  tracker_type: "bytetrack.yaml"
+  window_size: 5
+  min_votes: 3
+
+tts:
+  audio_dir: "assets/audio"
+  cooldown_seconds: 3.0
+  enable_cash_counter: true
+
+============================================================
+FILE: configs/vndcash_dataset.yaml  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+# Cấu hình Dataset chuẩn Ultralytics YOLOv11
+path: ../data/processed/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 9
+names:
+  0: "1000"
+  1: "2000"
+  2: "5000"
+  3: "10000"
+  4: "20000"
+  5: "50000"
+  6: "100000"
+  7: "200000"
+  8: "500000"
+
+============================================================
+FILE: configs/yolo11n.yaml  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+# Cấu hình huấn luyện YOLOv11-Nano (Ưu tiên tốc độ Webcam / CPU)
+model:
+  weights: "yolo11n.pt"
+  run_name: "yolo11n_vndcash"
+
+training:
+  data_yaml: "configs/vndcash_dataset.yaml"
+  epochs: 80
+  batch: 16
+  imgsz: 640
+  patience: 20
+  optimizer: "AdamW"
+  lr0: 0.001
+  seed: 42
+  project: "artifacts/runs"
+
+============================================================
+FILE: configs/yolo11s.yaml  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+# Cấu hình huấn luyện YOLOv11-Small (Ưu tiên độ chính xác mAP)
+model:
+  weights: "yolo11s.pt"
+  run_name: "yolo11s_vndcash"
+
+training:
+  data_yaml: "configs/vndcash_dataset.yaml"
+  epochs: 80
+  batch: 16
+  imgsz: 640
+  patience: 20
+  optimizer: "AdamW"
+  lr0: 0.001
+  seed: 42
+  project: "artifacts/runs"
+
+============================================================
+FILE: src/vndcash/__init__.py  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+"""VNDCash v2.0 Core Package - Định nghĩa hằng số dùng chung cho toàn bộ 5 Stack."""
+
+__version__ = "2.0.0"
+
+# 9 mệnh giá hợp lệ theo thứ tự class_id (0 -> 8)
+CLASS_NAMES = [
+    "1000",
+    "2000",
+    "5000",
+    "10000",
+    "20000",
+    "50000",
+    "100000",
+    "200000",
+    "500000",
+]
+
+# Ánh xạ tên thư mục gốc từ v1 sang class_id của YOLOv11
+DENOM_FOLDER_TO_ID = {
+    "001000": 0,
+    "002000": 1,
+    "005000": 2,
+    "010000": 3,
+    "020000": 4,
+    "050000": 5,
+    "100000": 6,
+    "200000": 7,
+    "500000": 8,
+}
+
+# Các thư mục ngoại lai từ dataset v1 cần bỏ qua khi gán nhãn tự động
+EXCLUDED_FOLDERS = {"000000", "000200", "000500", "multi_note"}
+
+# Ánh xạ class_id sang giá trị số nguyên phục vụ chế độ Máy tính tiền (Cash Counter)
+ID_TO_VALUE = {
+    0: 1000,
+    1: 2000,
+    2: 5000,
+    3: 10000,
+    4: 20000,
+    5: 50000,
+    6: 100000,
+    7: 200000,
+    8: 500000,
+}
+
+============================================================
+FILE: src/vndcash/data/auto_labeler.py  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+"""[STACK 01 - Nguyễn Đức Thịnh] Gán nhãn Bounding Box bán tự động cho tập ảnh đơn v1.
+
+Sử dụng xử lý ảnh hình thái học (OpenCV Contours + Saturation/Edge Fusion) để phát hiện
+vùng chứa tờ tiền trong các thư mục mệnh giá đã phân loại sẵn từ v1, xuất ra chuẩn YOLO:
+<class_id> <x_center> <y_center> <width> <height> (chuẩn hóa về [0.0, 1.0]).
+"""
+
+from pathlib import Path
+from typing import Tuple
+import cv2
+import numpy as np
+
+
+def detect_single_banknote_bbox(
+    image_bgr: np.ndarray,
+    min_area_ratio: float = 0.12,
+    max_area_ratio: float = 0.96,
+    pad_ratio: float = 0.015,
+) -> Tuple[Tuple[float, float, float, float], bool]:
+    """Tự động tìm hộp bao (x_center, y_center, width, height) của 1 tờ tiền trong ảnh.
+
+    Args:
+        image_bgr: Ảnh đọc từ cv2.imread (BGR).
+        min_area_ratio: Tỷ lệ diện tích tối thiểu của tờ tiền so với khung ảnh.
+        max_area_ratio: Tỷ lệ diện tích tối đa (tránh nhận nhầm toàn bộ viền ảnh).
+        pad_ratio: Tỷ lệ nới rộng viền an toàn (1.5%) để không cắt lẹm mép tiền.
+
+    Returns:
+        ((x_center, y_center, width, height), is_confident_box):
+        Nếu không tìm được đường viền đạt chuẩn, trả về hộp mặc định (0.5, 0.5, 0.90, 0.90)
+        kèm cờ is_confident_box=False để đưa vào danh sách cần kiểm duyệt thủ công.
+    """
+    h, w = image_bgr.shape[:2]
+    img_area = float(h * w)
+
+    # 1. Kết hợp kênh độ xám và kênh bão hòa màu (S trong HSV) để tách tiền polymer khỏi nền
+    gray = cv2.cvtColor(image_bgr, cv2.COLOR_BGR2GRAY)
+    hsv = cv2.cvtColor(image_bgr, cv2.COLOR_BGR2HSV)
+    sat = hsv[:, :, 1]
+
+    blurred_gray = cv2.GaussianBlur(gray, (5, 5), 0)
+    blurred_sat = cv2.GaussianBlur(sat, (5, 5), 0)
+
+    # 2. Phát hiện biên Canny + Phân ngưỡng Otsu trên kênh bão hòa
+    edges = cv2.Canny(blurred_gray, threshold1=35, threshold2=120)
+    _, sat_thresh = cv2.threshold(blurred_sat, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+
+    combined = cv2.bitwise_or(edges, sat_thresh)
+
+    # 3. Phép đóng hình thái học (Morphological Closing) để lấp đầy chi tiết bên trong tờ tiền
+    kernel_size = max(15, int(min(h, w) * 0.04) | 1)  # Đảm bảo số lẻ
+    kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (kernel_size, kernel_size))
+    closed = cv2.morphologyEx(combined, cv2.MORPH_CLOSE, kernel, iterations=2)
+
+    # 4. Tìm các đường viền ngoài cùng
+    contours, _ = cv2.findContours(closed, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+
+    best_rect = None
+    best_area = 0.0
+
+    for cnt in contours:
+        x, y, bw, bh = cv2.boundingRect(cnt)
+        rect_area = float(bw * bh)
+        area_ratio = rect_area / img_area
+
+        if not (min_area_ratio <= area_ratio <= max_area_ratio):
+            continue
+
+        # Kiểm tra tỷ lệ khung hình hợp lý của tờ tiền (nằm ngang hoặc dựng dọc)
+        aspect = max(bw, bh) / max(1.0, float(min(bw, bh)))
+        if not (1.15 <= aspect <= 3.2):
+            continue
+
+        if rect_area > best_area:
+            best_area = rect_area
+            best_rect = (x, y, bw, bh)
+
+    # 5. Nếu tìm thấy hộp bao hợp lệ -> Chuẩn hóa về hệ tọa độ YOLO [0, 1]
+    if best_rect is not None:
+        x, y, bw, bh = best_rect
+        pad_x = int(bw * pad_ratio)
+        pad_y = int(bh * pad_ratio)
+
+        x1 = max(0, x - pad_x)
+        y1 = max(0, y - pad_y)
+        x2 = min(w, x + bw + pad_x)
+        y2 = min(h, y + bh + pad_y)
+
+        x_center = ((x1 + x2) / 2.0) / w
+        y_center = ((y1 + y2) / 2.0) / h
+        norm_w = (x2 - x1) / float(w)
+        norm_h = (y2 - y1) / float(h)
+
+        return (
+            round(x_center, 6),
+            round(y_center, 6),
+            round(norm_w, 6),
+            round(norm_h, 6),
+        ), True
+
+    # Fallback: Đánh dấu cần review thủ công
+    return (0.500000, 0.500000, 0.900000, 0.900000), False
+
+
+def format_yolo_line(class_id: int, bbox: Tuple[float, float, float, float]) -> str:
+    """Định dạng 1 dòng nhãn chuẩn YOLOv11."""
+    xc, yc, bw, bh = bbox
+    return f"{class_id} {xc:.6f} {yc:.6f} {bw:.6f} {bh:.6f}\n"
+
+============================================================
+FILE: src/vndcash/utils/config.py  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+"""Đọc và kiểm tra cấu hình YAML."""
+from pathlib import Path
+import yaml
+
+def load_yaml(path: str | Path) -> dict:
+    with open(path, "r", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+============================================================
+FILE: src/vndcash/utils/logger.py  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+"""Cấu hình Logger chuẩn cho CLI Scripts."""
+import logging
+
+def get_logger(name: str) -> logging.Logger:
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
+        datefmt="%H:%M:%S",
+    )
+    return logging.getLogger(name)
+
+============================================================
+FILE: src/vndcash/utils/paths.py  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+"""Quản lý đường dẫn gốc dự án chuẩn cross-platform."""
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+
+============================================================
+FILE: src/vndcash/utils/seed.py  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+"""Cố định Random Seed đảm bảo tính tái lập thực nghiệm."""
+import random
+import numpy as np
+
+def set_seed(seed: int = 42) -> None:
+    random.seed(seed)
+    np.random.seed(seed)
+
+============================================================
+FILE: scripts/auto_label.py  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+"""[STACK 01 - CLI] Chạy gán nhãn bán tự động cho toàn bộ ảnh đơn trong data/raw/.
+
+Cách chạy:
+    python scripts/auto_label.py
+    python scripts/auto_label.py --save-preview
+"""
+
+import argparse
+import csv
+import sys
+from pathlib import Path
+import cv2
+from tqdm import tqdm
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from src.vndcash import CLASS_NAMES, DENOM_FOLDER_TO_ID, EXCLUDED_FOLDERS
+from src.vndcash.data.auto_labeler import detect_single_banknote_bbox, format_yolo_line
+
+IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
+
+
+def run_auto_labeling(save_preview: bool = False) -> None:
+    raw_dir = PROJECT_ROOT / "data" / "raw"
+    ann_dir = PROJECT_ROOT / "data" / "annotations"
+    preview_dir = PROJECT_ROOT / "artifacts" / "figures" / "auto_label_preview"
+
+    ann_dir.mkdir(parents=True, exist_ok=True)
+    if save_preview:
+        preview_dir.mkdir(parents=True, exist_ok=True)
+
+    review_records = []
+    total_processed = 0
+    confident_count = 0
+
+    for folder in sorted(raw_dir.iterdir()):
+        if not folder.is_dir():
+            continue
+        if folder.name in EXCLUDED_FOLDERS:
+            print(f"[BỎ QUA] Thư mục ngoại lai/đa vật thể: {folder.name}")
+            continue
+        if folder.name not in DENOM_FOLDER_TO_ID:
+            print(f"[CẢNH BÁO] Thư mục lạ không nằm trong 9 mệnh giá: {folder.name}")
+            continue
+
+        class_id = DENOM_FOLDER_TO_ID[folder.name]
+        denom_name = CLASS_NAMES[class_id]
+        target_ann_subdir = ann_dir / folder.name
+        target_ann_subdir.mkdir(parents=True, exist_ok=True)
+
+        image_files = [
+            p for p in sorted(folder.iterdir()) if p.suffix.lower() in IMAGE_EXTENSIONS
+        ]
+
+        for img_path in tqdm(image_files, desc=f"Gán nhãn {denom_name} VND ({folder.name})"):
+            img = cv2.imread(str(img_path))
+            if img is None:
+                review_records.append(
+                    {"image_path": str(img_path.relative_to(PROJECT_ROOT)), "reason": "corrupt_image"}
+                )
+                continue
+
+            bbox, is_confident = detect_single_banknote_bbox(img)
+            txt_path = target_ann_subdir / f"{img_path.stem}.txt"
+            txt_path.write_text(format_yolo_line(class_id, bbox), encoding="utf-8")
+
+            total_processed += 1
+            if is_confident:
+                confident_count += 1
+            else:
+                review_records.append(
+                    {
+                        "image_path": str(img_path.relative_to(PROJECT_ROOT)),
+                        "label_path": str(txt_path.relative_to(PROJECT_ROOT)),
+                        "denomination": denom_name,
+                        "reason": "low_contrast_fallback_box",
+                    }
+                )
+
+            # Lưu ảnh xem trước nếu bật --save-preview (hoặc lưu toàn bộ ca fallback để dễ kiểm tra)
+            if save_preview or not is_confident:
+                h, w = img.shape[:2]
+                xc, yc, bw, bh = bbox
+                x1 = int((xc - bw / 2) * w)
+                y1 = int((yc - bh / 2) * h)
+                x2 = int((xc + bw / 2) * w)
+                y2 = int((yc + bh / 2) * h)
+                color = (0, 255, 0) if is_confident else (0, 0, 255)
+                vis = img.copy()
+                cv2.rectangle(vis, (x1, y1), (x2, y2), color, 2)
+                cv2.putText(
+                    vis,
+                    f"{denom_name} ({'AUTO' if is_confident else 'CHECK'})",
+                    (x1, max(20, y1 - 8)),
+                    cv2.FONT_HERSHEY_SIMPLEX,
+                    0.6,
+                    color,
+                    2,
+                )
+                out_vis = preview_dir / folder.name
+                out_vis.mkdir(parents=True, exist_ok=True)
+                cv2.imwrite(str(out_vis / img_path.name), vis)
+
+    # Xuất danh sách các ca cần kiểm duyệt thủ công
+    review_csv = ann_dir / "review_needed.csv"
+    with open(review_csv, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(
+            f, fieldnames=["image_path", "label_path", "denomination", "reason"]
+        )
+        writer.writeheader()
+        writer.writerows(review_records)
+
+    print("\n" + "=" * 60)
+    print(f"HOÀN TẤT GÁN NHÃN BÁN TỰ ĐỘNG:")
+    print(f"- Tổng số ảnh đã xử lý : {total_processed}")
+    print(f"- Tự động khoanh chuẩn : {confident_count} ({confident_count / max(1, total_processed) * 100:.1f}%)")
+    print(f"- Cần duyệt thủ công   : {len(review_records)} ảnh (xem tại {review_csv.relative_to(PROJECT_ROOT)})")
+    print("=" * 60)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Tự động sinh nhãn Bounding Box chuẩn YOLO từ ảnh v1.")
+    parser.add_argument(
+        "--save-preview",
+        action="store_true",
+        help="Lưu ảnh đã vẽ khung bao cho toàn bộ dataset (mặc định chỉ lưu các ca cần duyệt).",
+    )
+    args = parser.parse_args()
+    run_auto_labeling(save_preview=args.save_preview)
+
+============================================================
+FILE: scripts/generate_audio_assets.py  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+"""[STACK 05 - Nguyễn Quốc Trị] Tạo bộ tài nguyên âm thanh tiếng Việt tự nhiên ngoại tuyến.
+
+Cơ chế kép chống lỗi mạng/rate-limit:
+1. Ưu tiên Microsoft Edge Neural TTS (vi-VN-HoaiMyNeural).
+2. Tự động chuyển sang Google TTS (gTTS - lang='vi') nếu server Edge từ chối kết nối.
+3. Tự động bỏ qua (Resume) các tệp .mp3 đã tạo hợp lệ trước đó.
+
+Cách chạy:
+    python scripts/generate_audio_assets.py
+"""
+
+import asyncio
+import random
+import sys
+from pathlib import Path
+import edge_tts
+from gtts import gTTS
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+VOICE = "vi-VN-HoaiMyNeural"
+RATE = "+0%"
+
+DENOMINATION_PHRASES = {
+    "1000": "Một nghìn đồng.",
+    "2000": "Hai nghìn đồng.",
+    "5000": "Năm nghìn đồng.",
+    "10000": "Mười nghìn đồng.",
+    "20000": "Hai mươi nghìn đồng.",
+    "50000": "Năm mươi nghìn đồng.",
+    "100000": "Một trăm nghìn đồng.",
+    "200000": "Hai trăm nghìn đồng.",
+    "500000": "Năm trăm nghìn đồng.",
+}
+
+SYLLABLE_PHRASES = {
+    "tong_cong": "Tổng cộng.",
+    "khong": "không.",
+    "mot": "một.",
+    "mott": "mốt.",
+    "hai": "hai.",
+    "ba": "ba.",
+    "bon": "bốn.",
+    "nam": "năm.",
+    "lam": "lăm.",
+    "sau": "sáu.",
+    "bay": "bảy.",
+    "tam": "tám.",
+    "chin": "chín.",
+    "linh": "linh.",
+    "muoi_10": "mười.",
+    "muoi": "mươi.",
+    "tram": "trăm.",
+    "nghin": "nghìn.",
+    "trieu": "triệu.",
+    "dong": "đồng.",
+}
+
+
+async def synthesize_resilient(text: str, output_path: Path) -> None:
+    # 1. Bỏ qua nếu tệp đã tồn tại và hợp lệ (> 500 bytes)
+    if output_path.exists() and output_path.stat().st_size > 500:
+        print(f"  [SKIP] Đã tồn tại: {output_path.relative_to(PROJECT_ROOT)}")
+        return
+
+    # Xóa tệp rỗng nếu bị lỗi từ lần chạy trước
+    if output_path.exists():
+        output_path.unlink()
+
+    # 2. Thử tạo bằng Edge TTS (tối đa 2 lần với độ trễ ngẫu nhiên)
+    for attempt in range(1, 3):
+        try:
+            communicate = edge_tts.Communicate(text=text, voice=VOICE, rate=RATE)
+            await communicate.save(str(output_path))
+            if output_path.exists() and output_path.stat().st_size > 500:
+                print(f"  [OK - EdgeTTS] {output_path.relative_to(PROJECT_ROOT)}  ->  \"{text}\"")
+                await asyncio.sleep(random.uniform(1.0, 2.0))
+                return
+        except Exception:
+            await asyncio.sleep(1.5)
+
+    # 3. Fallback tự động sang Google TTS (gTTS) nếu Microsoft chặn WebSocket
+    try:
+        tts = gTTS(text=text, lang="vi", slow=False)
+        tts.save(str(output_path))
+        if output_path.exists() and output_path.stat().st_size > 500:
+            print(f"  [OK - gTTS]    {output_path.relative_to(PROJECT_ROOT)}  ->  \"{text}\"")
+            await asyncio.sleep(0.3)
+            return
+    except Exception as e:
+        raise RuntimeError(f"Cả EdgeTTS và gTTS đều thất bại với '{text}': {e}")
+
+
+async def main() -> None:
+    denom_dir = PROJECT_ROOT / "assets" / "audio" / "denominations"
+    syllable_dir = PROJECT_ROOT / "assets" / "audio" / "syllables"
+
+    denom_dir.mkdir(parents=True, exist_ok=True)
+    syllable_dir.mkdir(parents=True, exist_ok=True)
+
+    print("Đang khởi tạo kho giọng đọc tiếng Việt ngoại tuyến...\n")
+
+    print("--- 1. Tạo âm thanh 9 mệnh giá ---")
+    for key, phrase in DENOMINATION_PHRASES.items():
+        await synthesize_resilient(phrase, denom_dir / f"{key}.mp3")
+
+    print("\n--- 2. Tạo âm tiết ghép số tiền (Cash Counter) ---")
+    for key, phrase in SYLLABLE_PHRASES.items():
+        await synthesize_resilient(phrase, syllable_dir / f"{key}.mp3")
+
+    print("\nHoàn tất tạo trọn bộ 29 tệp âm thanh tiếng Việt ngoại tuyến!")
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
+
+============================================================
+FILE: docs/dataset_protocol.md  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+# Giao thức Dữ liệu VNDCash v2
+
+- Quy tắc gán nhãn bán tự động & hiệu đính Bounding Box.
+- Quy tắc chụp bổ sung tập Hard-Case (`data/raw/multi_note/`).
+- Quy tắc quản lý `note_id` chống rò rỉ dữ liệu.
+
+============================================================
+FILE: docs/experiment_protocol.md  |  TRẠNG THÁI: IMPLEMENTED
+============================================================
+
+# Giao thức Thực nghiệm VNDCash v2
+
+- Cố định tập Frozen Test.
+- So sánh đối chứng `YOLOv11n` và `YOLOv11s` qua `mAP@50`, `mAP@50-95` và `FPS`.
+- Cố định ngưỡng `conf=0.80`, `window_size=5` trên validation.
+
+===========================================================================
+III. CHI TIẾT KHUNG GIAO TIẾP CÁC TỆP ĐANG TRỐNG (EMPTY SKELETON FILES)
+===========================================================================
+
+------------------------------------------------------------
+FILE: src/vndcash/data/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""Stack 01: Data Engineering, Auto-Labeling, Validation & Grouped Split."""
+
+------------------------------------------------------------
+FILE: src/vndcash/data/split.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 01 - Nguyễn Đức Thịnh] Chia tập Train/Val/Test chống rò rỉ dữ liệu.
+
+Input:
+    - metadata_df (pd.DataFrame): Bảng chứa image_path, label_path, note_id, is_hard_case.
+    - ratios (tuple): Tỷ lệ chia (0.70, 0.15, 0.15).
+Output:
+    - stratified_group_split(...) -> pd.DataFrame: Thêm cột 'split' đảm bảo
+      train_ids.isdisjoint(val_ids) và train_ids.isdisjoint(test_ids).
+    - materialize_yolo_dataset(...) -> None: Sao chép ảnh & nhãn sang data/processed/yolo_dataset/.
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/data/validation.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 01 - Nguyễn Đức Thịnh] Kiểm định chất lượng nhãn YOLO & dữ liệu.
+
+Input:
+    - image_dir (Path): Thư mục chứa ảnh.
+    - label_dir (Path): Thư mục chứa tệp nhãn .txt chuẩn YOLO.
+Output:
+    - validate_yolo_annotations(...) -> dict: Báo cáo số lượng lỗi (thiếu file nhãn,
+      class_id ngoài [0..8], tọa độ x_c, y_c, w, h vượt ngoài [0.0, 1.0]).
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/evaluation/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""Stack 03: Object Detection Evaluation & Error Analysis."""
+
+------------------------------------------------------------
+FILE: src/vndcash/evaluation/error_analysis.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 03 - Nguyễn Trường Tân] Phân tích lỗi dự đoán (False Positives & Missed Boxes).
+
+Input:
+    - weights_path (Path), test_images_dir (Path), output_dir (Path).
+Output:
+    - export_error_cases(...) -> None: Lưu các ảnh dự đoán sai mệnh giá hoặc bỏ sót tờ tiền.
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/evaluation/metrics.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 03 - Nguyễn Trường Tân] Đánh giá mô hình trên tập Frozen Test.
+
+Input:
+    - weights_path (Path): Đường dẫn best.pt.
+    - data_yaml (Path): Đường dẫn configs/vndcash_dataset.yaml.
+Output:
+    - evaluate_detector(...) -> dict: Trả về mAP@50, mAP@50-95, Precision, Recall,
+      Latency (ms/ảnh) và FPS trên CPU.
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/inference/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""Stack 03, 04 & 05: Multi-Banknote Detection, ByteTrack, Cash Counter & TTS."""
+
+------------------------------------------------------------
+FILE: src/vndcash/inference/detector.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 04 - Nguyễn Quốc Trị] Wrapper suy luận đa tờ tiền bằng YOLOv11.
+
+Input:
+    - frame (np.ndarray): Khung hình BGR từ OpenCV hoặc ảnh tĩnh.
+Output:
+    - BanknoteDetector.predict(frame, use_tracking=True) -> list[dict]:
+      Mỗi phần tử gồm {'bbox': [x1, y1, x2, y2], 'class_id': int, 'class_name': str,
+      'confidence': float, 'track_id': int | None}.
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/inference/postprocess.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 04 - Nguyễn Quốc Trị] Confidence Gate (>= 0.80) & Máy tính tiền (Cash Counter).
+
+Input:
+    - stable_detections (list[dict]): Kết quả đã qua tracker.py.
+    - conf_threshold (float): Ngưỡng tin cậy (mặc định 0.80).
+Output:
+    - process_detections(...) -> dict:
+      {
+          'valid_notes': list[dict],
+          'total_amount': int,
+          'counts_by_denom': dict[str, int],
+          'speech_text': str,
+          'state_signature': tuple
+      }
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/inference/tracker.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 03 - Nguyễn Trường Tân] Ổn định khung hình theo thời gian bằng ByteTrack.
+
+Input:
+    - detections (list[dict]): Danh sách đối tượng kèm track_id, class_id, confidence, bbox.
+Output:
+    - TemporalStabilizer.update(detections) -> list[dict]: Danh sách đối tượng đã được
+      lọc nhiễu qua Sliding Window Voting (5 khung hình liên tiếp).
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/inference/tts_vietnamese.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 05 - Nguyễn Quốc Trị] Phát âm thanh tiếng Việt tự nhiên ngoại tuyến (0ms latency).
+
+Input:
+    - total_amount (int) hoặc class_name (str).
+Output:
+    - VietnameseAudioPlayer.speak_amount(amount: int) -> None: Ghép và phát các tệp .mp3
+      từ assets/audio/ trong luồng nền (threading) qua pygame.mixer, có chống spam.
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/models/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""Stack 02: YOLOv11 Model Factory."""
+
+------------------------------------------------------------
+FILE: src/vndcash/models/detector_factory.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 02 - Tô Quang Dũng] Khởi tạo kiến trúc YOLOv11n / YOLOv11s.
+
+Input:
+    - weights_path (str): Tên mô hình pretrained ('yolo11n.pt', 'yolo11s.pt') hoặc checkpoint.
+Output:
+    - create_yolo_detector(weights_path: str) -> ultralytics.YOLO: Đối tượng mô hình sẵn sàng train/eval.
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/training/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""Stack 02: YOLOv11 Training Engine."""
+
+------------------------------------------------------------
+FILE: src/vndcash/training/yolo_trainer.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 02 - Tô Quang Dũng] Quản lý tiến trình huấn luyện YOLOv11.
+
+Input:
+    - config (dict): Cấu hình đọc từ configs/yolo11n.yaml hoặc configs/yolo11s.yaml.
+Output:
+    - train_yolo_model(config: dict) -> Path: Huấn luyện và trả về đường dẫn tệp best.pt.
+"""
+
+------------------------------------------------------------
+FILE: src/vndcash/utils/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""Các tiện ích dùng chung cho toàn bộ hệ thống VNDCash v2."""
+
+------------------------------------------------------------
+FILE: src/vndcash/utils/visualizer.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 04 - Nguyễn Quốc Trị] Vẽ nhiều Bounding Box, nhãn mệnh giá & bảng tổng tiền lên khung hình.
+
+Input:
+    - frame (np.ndarray), processed_result (dict).
+Output:
+    - draw_detections(frame, processed_result) -> np.ndarray: Khung hình đã vẽ HUD trực quan.
+"""
+
+------------------------------------------------------------
+FILE: scripts/build_metadata.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 01 - CLI] Quét data/raw/ và data/annotations/ để xuất data/metadata/metadata.csv."""
+
+------------------------------------------------------------
+FILE: scripts/create_split.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 01 - CLI] Chạy validation, chia tập theo note_id và dựng data/processed/yolo_dataset/."""
+
+------------------------------------------------------------
+FILE: scripts/evaluate.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 03 - CLI] Đánh giá mô hình trên tập Frozen Test và xuất báo cáo JSON vào artifacts/reports/."""
+
+------------------------------------------------------------
+FILE: scripts/export_model.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 04 - CLI] Xuất mô hình best.pt sang định dạng ONNX vào artifacts/exported_models/."""
+
+------------------------------------------------------------
+FILE: scripts/inspect_dataset.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 01 - CLI] Thống kê số lượng ảnh, số lượng Bounding Box từng mệnh giá & tỷ lệ Hard-Case."""
+
+------------------------------------------------------------
+FILE: scripts/predict.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 04 - CLI] Chạy nhận diện trên 1 ảnh tĩnh nhiều tờ tiền và lưu ảnh kết quả."""
+
+------------------------------------------------------------
+FILE: scripts/train.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 02 - CLI] Chạy huấn luyện YOLOv11: python scripts/train.py --config configs/yolo11n.yaml"""
+
+------------------------------------------------------------
+FILE: app/camera_scanner.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 05 - App] Ứng dụng Camera thời gian thực (ByteTrack + Cash Counter + Giọng đọc tiếng Việt)."""
+
+------------------------------------------------------------
+FILE: app/web_app.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[STACK 05 - App] Giao diện Web Streamlit nhận diện ảnh nhiều tờ tiền, bảng kê & tổng tiền."""
+
+------------------------------------------------------------
+FILE: tests/test_data_integrity.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[Tiêu chuẩn #6] Kiểm thử tối giản bằng assert: kiểm tra note_id disjoint & tọa độ box [0, 1]."""
+
+------------------------------------------------------------
+FILE: tests/test_inference_smoke.py  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+"""[Tiêu chuẩn #6] Kiểm thử nhanh luồng suy luận đa tờ tiền, Confidence Gate & cộng tổng tiền."""
+
+------------------------------------------------------------
+FILE: notebooks/01_bbox_exploration.ipynb  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+# --- Cell 1 (markdown) ---
+# VNDCash v2 - Notebook Phân tích
+
+------------------------------------------------------------
+FILE: notebooks/02_error_analysis.ipynb  |  TRẠNG THÁI: EMPTY_SKELETON
+------------------------------------------------------------
+# --- Cell 1 (markdown) ---
+# VNDCash v2 - Notebook Phân tích
