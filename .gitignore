@@ -9,7 +9,6 @@ __pycache__/
 data/processed/
 artifacts/runs/
 artifacts/exported_models/
-*.pt
 *.onnx
 *.tflite
 
@@ -18,3 +17,7 @@ artifacts/exported_models/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Claude Code (tài liệu hướng dẫn cá nhân cho AI)
+CLAUDE.md
+CLAUDE.local.md
