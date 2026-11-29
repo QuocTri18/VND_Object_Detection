@@ -7,6 +7,11 @@ pandas>=2.0.0
 PyYAML>=6.0.1
 tqdm>=4.66.0
 
+# Model Export (Stack 02: scripts/export_model.py)
+onnx>=1.12.0
+onnxslim>=0.1.71
+onnxruntime>=1.16.0
+
 # Visualization & Evaluation
 matplotlib>=3.7.0
 seaborn>=0.13.0
