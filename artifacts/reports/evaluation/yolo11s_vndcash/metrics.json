@@ -66,17 +66,17 @@
   },
   "val_speed_ms": {
     "preprocess": 0.73,
-    "inference": 123.21,
+    "inference": 126.06,
     "loss": 0.0,
-    "postprocess": 0.42
+    "postprocess": 0.48
   },
-  "val_seconds": 40.2,
-  "latency_ms_mean": 104.24,
-  "latency_ms_median": 104.02,
-  "latency_ms_p95": 106.75,
-  "latency_ms_min": 97.71,
-  "latency_ms_max": 120.7,
-  "fps": 9.59,
+  "val_seconds": 39.6,
+  "latency_ms_mean": 111.92,
+  "latency_ms_median": 108.13,
+  "latency_ms_p95": 123.2,
+  "latency_ms_min": 100.53,
+  "latency_ms_max": 248.89,
+  "fps": 8.93,
   "latency_runs": 50,
   "latency_protocol": "batch 1, 50 ảnh tập test, warm-up 5, conf=0.8, iou=0.45, đã gồm tiền xử lý + NMS"
 }
