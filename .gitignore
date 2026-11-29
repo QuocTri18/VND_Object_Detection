@@ -1,23 +1,32 @@
-# Python & Virtual Environment
+# 1. Môi trường ảo Python (Bắt buộc loại trừ - chứa hàng chục nghìn file thư viện)
 .venv/
 venv/
+env/
+
+# 2. File biên dịch & đóng gói tự động của Python
 __pycache__/
 *.py[cod]
+*$py.class
 *.egg-info/
+dist/
+build/
 
-# Dữ liệu nặng & Kết quả huấn luyện
+# 3. Biến môi trường & Khóa bảo mật (Tránh lộ API key, token)
+.env
+
+# 4. Dữ liệu ảnh nặng & Nhật ký huấn luyện rác (Chỉ giữ lại file .pt cần chia sẻ)
+data/raw/
 data/processed/
 artifacts/runs/
-artifacts/exported_models/
 *.onnx
 *.tflite
 
-# IDE & OS
+# 5. Cấu hình cá nhân của IDE & File rác hệ điều hành
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-# Claude Code (tài liệu hướng dẫn cá nhân cho AI)
+# 6. Claude Code (tài liệu hướng dẫn cá nhân cho AI)
 CLAUDE.md
 CLAUDE.local.md
