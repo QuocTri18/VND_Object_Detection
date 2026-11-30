@@ -41,7 +41,7 @@ from src.vndcash.utils.logger import get_logger
 
 logger = get_logger("evaluate")
 
-DEFAULT_WEIGHTS = ["artifacts/runs/yolo11n_vndcash/weights/best.pt"]
+DEFAULT_WEIGHTS = ["artifacts/runs/yolo11s_vnd_merged/weights/best.pt"]
 
 
 def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
@@ -59,7 +59,7 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     parser.add_argument("--output", default=DEFAULT_OUTPUT_DIR, help="Thư mục báo cáo")
     parser.add_argument("--error-analysis", action="store_true",
                         help="Xuất ca lỗi (sai mệnh giá / báo thừa / bỏ sót) ở ngưỡng --conf")
-    parser.add_argument("--conf", type=float, default=0.80, help="Ngưỡng vận hành khi phân tích lỗi")
+    parser.add_argument("--conf", type=float, default=0.50, help="Ngưỡng vận hành khi phân tích lỗi (= configs/inference.yaml)")
     parser.add_argument("--iou-match", type=float, default=0.5, help="IoU tối thiểu để coi là khớp")
     parser.add_argument("--no-plots", action="store_true", help="Không lưu biểu đồ của Ultralytics")
     return parser.parse_args(argv)

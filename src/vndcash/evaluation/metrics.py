@@ -37,7 +37,7 @@ if TYPE_CHECKING:  # pragma: no cover
 
 logger = get_logger(__name__)
 
-DEFAULT_DATA_YAML = "configs/vndcash_dataset.yaml"
+DEFAULT_DATA_YAML = "data/processed/vnd_merged/data.yaml"  # test chưa từng train (scripts/build_merged_dataset.py)
 DEFAULT_OUTPUT_DIR = "artifacts/reports/evaluation"
 DEFAULT_SPLIT = "test"
 VAL_CONF = 0.001  # ngưỡng chuẩn khi tính mAP (đường cong PR đầy đủ)
