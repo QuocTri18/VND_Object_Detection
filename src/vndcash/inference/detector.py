@@ -102,6 +102,9 @@ class BanknoteDetector:
             "imgsz": self.imgsz,
             "conf": conf,
             "iou": self.iou_threshold,
+            # NMS không phân biệt lớp: 1 tờ tiền chỉ giữ 1 nhãn, tránh cùng tờ ra cả
+            # "1000" lẫn "2000" rồi bị cộng tiền 2 lần khi có nhiều tờ trong khung.
+            "agnostic_nms": True,
             "verbose": False,
         }
         if self.device is not None:

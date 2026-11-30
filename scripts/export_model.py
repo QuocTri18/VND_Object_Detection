@@ -33,7 +33,7 @@ from src.vndcash.utils.logger import get_logger
 
 logger = get_logger("export_model")
 
-DEFAULT_WEIGHTS = "artifacts/runs/yolo11n_vndcash/weights/best.pt"
+DEFAULT_WEIGHTS = "artifacts/runs/yolo11s_vnd_merged/weights/best.pt"
 DEFAULT_OUTPUT = "artifacts/exported_models/best.onnx"
 DEFAULT_OPSET = 12
 ATOL = 1e-2  # sai số tuyệt đối cho phép (điểm số lớp trong [0, 1])

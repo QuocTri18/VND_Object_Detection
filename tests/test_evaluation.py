@@ -264,8 +264,8 @@ def test_evaluate_cli_missing_weights_exits(tmp_path):
 
 def test_evaluate_cli_defaults():
     args = _load_script("evaluate").parse_args([])
-    assert args.split == "test" and args.device == "cpu" and args.conf == 0.80
-    assert args.weights == ["artifacts/runs/yolo11n_vndcash/weights/best.pt"]
+    assert args.split == "test" and args.device == "cpu" and args.conf == 0.50
+    assert args.weights == ["artifacts/runs/yolo11s_vnd_merged/weights/best.pt"]
 
 
 def test_write_comparison_markdown(tmp_path):
