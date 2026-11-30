@@ -26,3 +26,7 @@ artifacts/runs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# 6. Claude Code (tài liệu hướng dẫn cá nhân cho AI)
+CLAUDE.md
+CLAUDE.local.md
