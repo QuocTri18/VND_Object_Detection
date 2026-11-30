@@ -17,6 +17,7 @@ build/
 # 4. Dữ liệu ảnh nặng & Nhật ký huấn luyện rác (Chỉ giữ lại file .pt cần chia sẻ)
 data/raw/
 data/processed/
+data/external/
 artifacts/runs/
 *.onnx
 *.tflite

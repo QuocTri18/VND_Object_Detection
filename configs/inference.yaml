@@ -1,8 +1,9 @@
 # Cấu hình suy luận, ByteTrack & Giọng đọc tiếng Việt
 model:
-  weights_path: "artifacts/runs/yolo11n_vndcash/weights/best.pt"
+  weights_path: "artifacts/runs/yolo11s_vnd_merged/weights/best.pt"
   imgsz: 640
-  conf_threshold: 0.80
+  # Chọn trên tập val (scripts/stress_test.py --split val): 0.4-0.5 tốt nhất, 0.8 bỏ sót nhiều tờ
+  conf_threshold: 0.50
   iou_threshold: 0.45
 
 tracking:

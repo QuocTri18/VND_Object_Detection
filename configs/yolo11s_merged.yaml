@@ -1,0 +1,25 @@
+# YOLOv11-Small trên dataset gộp ~11k ảnh (scripts/build_merged_dataset.py), RTX 4060 8GB ~2 giờ.
+# ponytail: muốn thêm ~1-2 điểm mAP cho ca che khuất/ở xa -> weights yolo11m.pt (~2.3x lâu hơn).
+model:
+  weights: "yolo11s.pt"
+  run_name: "yolo11s_vnd_merged"
+
+training:
+  data_yaml: "data/processed/vnd_merged/data.yaml"
+  epochs: 60
+  patience: 15
+  batch: 0.70          # AutoBatch: dùng ~70% VRAM (8GB) -> không OOM
+  imgsz: 640
+  cache: "ram"         # ~11GB RAM, CPU khỏi giải mã JPEG mỗi epoch
+  optimizer: "auto"
+  cos_lr: true
+  seed: 42
+  deterministic: false # nhanh hơn đáng kể trên GPU
+  workers: 6
+  # Đo trên model cũ (degrees=0): 1k/2k/5k xoay 45° chỉ còn recall 15%, ảnh cháy sáng 27%
+  degrees: 45.0
+  perspective: 0.0005
+  hsv_v: 0.6
+  mixup: 0.1           # tờ chồng lên nhau
+  close_mosaic: 10
+  project: "artifacts/runs"
