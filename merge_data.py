@@ -1,9 +1,11 @@
 """Script tổng hợp mã nguồn & kiểm kê tiến độ dự án VND_Object_Detection (VNDCash v2 - YOLOv11).
 
 Tính năng chính:
-1. Tự động phân tích cú pháp (AST) để phân loại chính xác tệp ĐÃ CÓ CODE vs tệp VẪN ĐANG TRỐNG (chỉ có docstring).
-2. Kiểm kê nhanh tài nguyên âm thanh (assets/audio), ảnh gốc (data/raw), nhãn YOLO (data/annotations) & metadata.
-3. Xuất báo cáo tổng quan tình hình kèm toàn bộ mã nguồn sạch ra tệp `merged_project_data_final.txt`.
+1. Phân tích cú pháp (AST) để phân loại chính xác tệp ĐÃ CÓ CODE vs tệp VẪN ĐANG TRỐNG (khung skeleton).
+2. Gắn nhãn phân hệ (Stack 01 -> Stack 05) giúp theo dõi tiến độ từng nhóm công việc.
+3. Kiểm kê chi tiết tài nguyên âm thanh (assets/audio), dữ liệu thô & Hard-Case (data/raw/multi_note/{images,labels}),
+   nhãn YOLO (data/annotations), tập dữ liệu đã chia (data/processed/yolo_dataset) và kết quả huấn luyện (artifacts).
+4. Xuất báo cáo tổng quan kèm toàn bộ mã nguồn sạch ra tệp `merged_project_data_final.txt`.
 """
 
 import ast
@@ -13,16 +15,74 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# 1. Cấu hình phạm vi quét chuẩn VNDCash v2 (YOLOv11)
+# 1. Cấu hình phạm vi quét chuẩn cấu trúc VNDCash v2 (YOLOv11)
 TARGET_DIRS = ["configs", "src", "scripts", "app", "tests", "docs", "notebooks"]
 ROOT_FILES = ["README.md", "requirements.txt", "pyproject.toml", ".gitignore", "init_project.py"]
-TARGET_EXTENSIONS = {".py", ".ipynb", ".md", ".yaml", ".yml", ".json", ".txt"}
-IGNORE_DIRS = {"__pycache__", ".ipynb_checkpoints", ".venv", "venv", ".git"}
+TARGET_EXTENSIONS = {".py", ".ipynb", ".md", ".yaml", ".yml", ".json", ".txt", ".toml"}
+IGNORE_DIRS = {"__pycache__", ".ipynb_checkpoints", ".venv", "venv", ".git", ".pytest_cache", ".mypy_cache"}
+IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 OUTPUT_FILE = "merged_project_data_final.txt"
+
+VALID_DENOM_FOLDERS = [
+    "001000", "002000", "005000",
+    "010000", "020000", "050000",
+    "100000", "200000", "500000",
+]
+EXCLUDED_DENOM_FOLDERS = ["000000", "000200", "000500"]
+
+
+def get_stack_tag(rel_path: str) -> str:
+    """Xác định phân hệ (Stack) tương ứng của từng tệp trong VNDCash v2."""
+    if rel_path.startswith("src/vndcash/data/") or rel_path in {
+        "scripts/auto_label.py",
+        "scripts/build_metadata.py",
+        "scripts/create_split.py",
+        "scripts/inspect_dataset.py",
+        "tests/test_data_integrity.py",
+        "notebooks/01_bbox_exploration.ipynb",
+        "docs/dataset_protocol.md",
+    }:
+        return "Stack 01 - Data"
+
+    if (
+        rel_path.startswith("src/vndcash/models/")
+        or rel_path.startswith("src/vndcash/training/")
+        or rel_path in {"scripts/train.py", "scripts/export_model.py"}
+    ):
+        return "Stack 02 - Train/Export"
+
+    if rel_path.startswith("src/vndcash/evaluation/") or rel_path in {
+        "src/vndcash/inference/tracker.py",
+        "scripts/evaluate.py",
+        "notebooks/02_error_analysis.ipynb",
+        "docs/experiment_protocol.md",
+    }:
+        return "Stack 03 - Eval/Track"
+
+    if rel_path in {
+        "src/vndcash/inference/__init__.py",
+        "src/vndcash/inference/detector.py",
+        "src/vndcash/inference/postprocess.py",
+        "src/vndcash/utils/__init__.py",
+        "src/vndcash/utils/visualizer.py",
+        "scripts/predict.py",
+    }:
+        return "Stack 04 - Inference"
+
+    if rel_path in {
+        "src/vndcash/inference/tts_vietnamese.py",
+        "scripts/generate_audio_assets.py",
+        "app/camera_scanner.py",
+        "app/web_app.py",
+        "tests/test_inference_smoke.py",
+    }:
+        return "Stack 05 - TTS/Apps"
+
+    return "Core/Config"
 
 
 def extract_ipynb_content(filepath: Path) -> tuple[str, bool]:
-    """Trích xuất code và markdown từ Jupyter Notebook; trả về (nội dung, is_empty)."""
+    """Trích xuất code và markdown từ Jupyter Notebook (loại bỏ output base64); trả về (nội dung, is_empty)."""
     try:
         with open(filepath, "r", encoding="utf-8") as f:
             data = json.load(f)
@@ -37,7 +97,6 @@ def extract_ipynb_content(filepath: Path) -> tuple[str, bool]:
                     content_blocks.append(f"# --- Cell {idx} ({cell_type}) ---\n{source}")
 
         full_text = "\n\n".join(content_blocks)
-        # Kiểm tra nếu notebook chỉ chứa duy nhất 1 cell tiêu đề mặc định lúc init
         is_empty = len(cells) <= 1 and "Notebook Phân tích" in full_text
         return full_text, is_empty
     except Exception as e:
@@ -55,7 +114,6 @@ def classify_python_file(content: str) -> tuple[str, int]:
 
     try:
         tree = ast.parse(content)
-        # Loại bỏ các node chỉ là chuỗi docstring độc lập
         executable_nodes = [
             node for node in tree.body
             if not (
@@ -75,7 +133,7 @@ def classify_general_file(filepath: Path, ext: str) -> tuple[str, str, int]:
     """Đọc nội dung và phân loại trạng thái tệp: IMPLEMENTED hoặc EMPTY_SKELETON."""
     if ext == ".ipynb":
         content, is_empty = extract_ipynb_content(filepath)
-        line_count = len([l for l in content.splitlines() if l.strip()])
+        line_count = len([line for line in content.splitlines() if line.strip()])
         status = "EMPTY_SKELETON" if is_empty else "IMPLEMENTED"
         return status, content, line_count
 
@@ -88,7 +146,7 @@ def classify_general_file(filepath: Path, ext: str) -> tuple[str, str, int]:
         status, line_count = classify_python_file(content)
         return status, content, line_count
 
-    # Với các tệp .yaml, .md, .txt, .toml, .json
+    # Với các tệp cấu hình & tài liệu (.yaml, .yml, .md, .txt, .toml, .json, .gitignore)
     meaningful_lines = [
         line for line in content.splitlines()
         if line.strip() and not line.strip().startswith("#")
@@ -97,41 +155,59 @@ def classify_general_file(filepath: Path, ext: str) -> tuple[str, str, int]:
     return status, content, len(meaningful_lines)
 
 
+def count_files_by_ext(directory: Path, extensions: set[str], recursive: bool = True) -> int:
+    """Đếm số tệp có phần mở rộng thuộc `extensions` trong thư mục."""
+    if not directory.exists():
+        return 0
+    iterator = directory.rglob("*") if recursive else directory.glob("*")
+    return sum(1 for p in iterator if p.is_file() and p.suffix.lower() in extensions)
+
+
 def audit_assets_and_data(root_dir: Path) -> list[str]:
-    """Kiểm kê tình trạng tài nguyên âm thanh, ảnh gốc, nhãn YOLO & báo cáo (không dump rác)."""
+    """Kiểm kê toàn diện tài nguyên âm thanh, dữ liệu ảnh/nhãn, tập split & kết quả huấn luyện."""
     lines = []
 
-    # 1. Kiểm kê âm thanh tiếng Việt (assets/audio)
-    denom_audio = list((root_dir / "assets/audio/denominations").glob("*.mp3"))
-    syllable_audio = list((root_dir / "assets/audio/syllables").glob("*.mp3"))
+    # 1. Kho âm thanh tiếng Việt (assets/audio)
+    denom_audio = count_files_by_ext(root_dir / "assets/audio/denominations", {".mp3"}, recursive=False)
+    syllable_audio = count_files_by_ext(root_dir / "assets/audio/syllables", {".mp3"}, recursive=False)
     lines.append(
-        f"- Kho âm thanh tiếng Việt (assets/audio/): "
-        f"{len(denom_audio)}/9 file mệnh giá, {len(syllable_audio)}/20 file âm tiết."
+        f"- Âm thanh tiếng Việt (assets/audio/): "
+        f"{denom_audio}/9 file mệnh giá (.mp3), {syllable_audio}/20 file âm tiết (.mp3)."
     )
 
-    # 2. Kiểm kê ảnh gốc (data/raw)
+    # 2. Dữ liệu ảnh gốc & Hard-Case (data/raw)
     raw_dir = root_dir / "data/raw"
     if raw_dir.exists():
-        img_exts = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
-        raw_imgs = [p for p in raw_dir.rglob("*") if p.suffix.lower() in img_exts]
-        multi_imgs = [p for p in (raw_dir / "multi_note").rglob("*") if p.suffix.lower() in img_exts] if (raw_dir / "multi_note").exists() else []
+        valid_single_imgs = sum(
+            count_files_by_ext(raw_dir / folder, IMAGE_EXTENSIONS, recursive=False)
+            for folder in VALID_DENOM_FOLDERS
+        )
+        excluded_imgs = sum(
+            count_files_by_ext(raw_dir / folder, IMAGE_EXTENSIONS, recursive=False)
+            for folder in EXCLUDED_DENOM_FOLDERS
+        )
+        multi_imgs = count_files_by_ext(raw_dir / "multi_note/images", IMAGE_EXTENSIONS, recursive=True)
+        multi_lbls = count_files_by_ext(raw_dir / "multi_note/labels", {".txt"}, recursive=True)
         lines.append(
-            f"- Dữ liệu ảnh gốc (data/raw/): Tổng {len(raw_imgs)} ảnh "
-            f"(trong đó thư mục Hard-Case 'multi_note/' có {len(multi_imgs)} ảnh)."
+            f"- Dữ liệu thô (data/raw/): {valid_single_imgs} ảnh đơn 9 lớp hợp lệ | "
+            f"{excluded_imgs} ảnh 3 lớp ngoại lai (000000/000200/000500)."
+        )
+        lines.append(
+            f"  + Tập Hard-Case (data/raw/multi_note/): {multi_imgs} ảnh (images/) & {multi_lbls} nhãn YOLO (labels/)."
         )
 
-    # 3. Kiểm kê nhãn YOLO (data/annotations)
+    # 3. Nhãn YOLO đã sinh & danh sách cần duyệt tay (data/annotations)
     ann_dir = root_dir / "data/annotations"
     if ann_dir.exists():
-        yolo_txts = list(ann_dir.rglob("*.txt"))
-        lines.append(f"- Nhãn YOLO đã sinh (data/annotations/): {len(yolo_txts)} file .txt.")
+        yolo_txts = count_files_by_ext(ann_dir, {".txt"}, recursive=True)
+        lines.append(f"- Nhãn YOLO đơn ảnh (data/annotations/): {yolo_txts} file .txt.")
         review_csv = ann_dir / "review_needed.csv"
         if review_csv.exists():
             with open(review_csv, "r", encoding="utf-8") as f:
                 rows = list(csv.DictReader(f))
-            lines.append(f"  + Danh sách cần duyệt tay (review_needed.csv): {len(rows)} ảnh.")
+            lines.append(f"  + Danh sách cần hiệu đính tay (review_needed.csv): {len(rows)} ảnh.")
 
-    # 4. Kiểm kê metadata & splits (data/metadata)
+    # 4. Bảng hồ sơ & phân chia tập (data/metadata)
     for meta_name in ["metadata.csv", "splits.csv"]:
         meta_file = root_dir / "data/metadata" / meta_name
         if meta_file.exists():
@@ -141,13 +217,28 @@ def audit_assets_and_data(root_dir: Path) -> list[str]:
         else:
             lines.append(f"- Bảng dữ liệu data/metadata/{meta_name}: CHƯA TẠO.")
 
-    # 5. Kiểm kê kết quả huấn luyện / đánh giá (artifacts)
-    weights = list((root_dir / "artifacts").rglob("*.pt")) if (root_dir / "artifacts").exists() else []
-    reports = list((root_dir / "artifacts/reports").glob("*")) if (root_dir / "artifacts/reports").exists() else []
-    lines.append(
-        f"- Kết quả thực nghiệm (artifacts/): {len(weights)} file trọng số (.pt), "
-        f"{len(reports)} tệp báo cáo trong artifacts/reports/."
-    )
+    # 5. Bộ dữ liệu chuẩn Ultralytics YOLOv11 (data/processed/yolo_dataset)
+    yolo_ds_dir = root_dir / "data/processed/yolo_dataset"
+    if yolo_ds_dir.exists():
+        split_stats = []
+        for split_name in ["train", "val", "test"]:
+            n_img = count_files_by_ext(yolo_ds_dir / "images" / split_name, IMAGE_EXTENSIONS, recursive=False)
+            n_lbl = count_files_by_ext(yolo_ds_dir / "labels" / split_name, {".txt"}, recursive=False)
+            split_stats.append(f"{split_name}: {n_img} ảnh / {n_lbl} nhãn")
+        lines.append(f"- Dataset đóng gói YOLOv11 (data/processed/yolo_dataset/): {', '.join(split_stats)}.")
+
+    # 6. Kết quả huấn luyện, trực quan hóa & xuất mô hình (artifacts)
+    art_dir = root_dir / "artifacts"
+    if art_dir.exists():
+        preview_imgs = count_files_by_ext(art_dir / "figures/auto_label_preview", IMAGE_EXTENSIONS, recursive=True)
+        n_best = "CÓ" if (art_dir / "runs/yolo11n_vndcash/weights/best.pt").exists() else "CHƯA"
+        s_best = "CÓ" if (art_dir / "runs/yolo11s_vndcash/weights/best.pt").exists() else "CHƯA"
+        exported_onnx = count_files_by_ext(art_dir / "exported_models", {".onnx", ".tflite", ".ncnn"}, recursive=True)
+        reports = count_files_by_ext(art_dir / "reports", {".json", ".csv", ".md"}, recursive=True)
+        lines.append(
+            f"- Thực nghiệm & Trọng số (artifacts/): YOLOv11n best.pt [{n_best}] | YOLOv11s best.pt [{s_best}] | "
+            f"Exported models: {exported_onnx} | Reports: {reports} | Preview auto-label: {preview_imgs} ảnh."
+        )
 
     return lines
 
@@ -170,21 +261,22 @@ def merge_files() -> None:
         if not dir_path.exists():
             continue
         for current_root, dirs, files in os.walk(dir_path):
-            # Loại bỏ các thư mục cache/venv ngay trong lúc duyệt
             dirs[:] = sorted([d for d in dirs if d not in IGNORE_DIRS])
             for file in sorted(files):
                 fp = Path(current_root) / file
                 if fp.suffix.lower() in TARGET_EXTENSIONS:
                     candidate_paths.append(fp)
 
-    # Bước 2: Phân tích nội dung và phân loại trạng thái từng tệp
+    # Bước 2: Phân tích nội dung, gắn nhãn Stack và phân loại trạng thái từng tệp
     for fp in candidate_paths:
         rel_path = fp.relative_to(root_dir).as_posix()
         ext = fp.suffix.lower()
         status, content, line_count = classify_general_file(fp, ext)
+        stack_tag = get_stack_tag(rel_path)
 
         record = {
             "rel_path": rel_path,
+            "stack": stack_tag,
             "status": status,
             "content": content,
             "line_count": line_count,
@@ -199,18 +291,18 @@ def merge_files() -> None:
     # Bước 3: Kiểm kê dữ liệu & tài nguyên
     data_audit_lines = audit_assets_and_data(root_dir)
 
-    # Bước 4: Ghi báo cáo tổng hợp & nội dung chi tiết ra file
+    # Bước 4: Ghi báo cáo tổng hợp & nội dung chi tiết ra tệp đầu ra
     output_path = root_dir / OUTPUT_FILE
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
     with open(output_path, "w", encoding="utf-8") as out:
-        out.write("=" * 75 + "\n")
+        out.write("=" * 80 + "\n")
         out.write("BÁO CÁO TỔNG HỢP TIẾN ĐỘ & MÃ NGUỒN DỰ ÁN: VND_Object_Detection (VNDCash v2)\n")
         out.write(f"Thời điểm xuất: {timestamp}\n")
-        out.write("=" * 75 + "\n\n")
+        out.write("=" * 80 + "\n\n")
 
         out.write("I. TỔNG QUAN TÌNH HÌNH DỰ ÁN (PROJECT STATUS DASHBOARD)\n")
-        out.write("-" * 75 + "\n")
+        out.write("-" * 80 + "\n")
         total_files = len(collected_records)
         pct_done = (len(implemented_files) / max(1, total_files)) * 100
         out.write(
@@ -226,42 +318,42 @@ def merge_files() -> None:
 
         out.write("2. Danh sách các tệp ĐÃ KHỞI ĐỘNG / CÓ NỘI DUNG THỰC THI:\n")
         for rec in implemented_files:
-            out.write(f"   [OK] {rec['rel_path']} ({rec['line_count']} dòng)\n")
+            out.write(f"   [OK] [{rec['stack']}] {rec['rel_path']} ({rec['line_count']} dòng)\n")
         out.write("\n")
 
         out.write("3. Danh sách các tệp HIỆN TẠI VẪN ĐANG TRỐNG (Cần tiếp tục triển khai):\n")
         for rec in empty_files:
-            out.write(f"   [TRỐNG] {rec['rel_path']}\n")
+            out.write(f"   [TRỐNG] [{rec['stack']}] {rec['rel_path']}\n")
         out.write("\n")
 
-        out.write("=" * 75 + "\n")
+        out.write("=" * 80 + "\n")
         out.write("II. CHI TIẾT NỘI DUNG CÁC TỆP ĐÃ KHỞI ĐỘNG (IMPLEMENTED FILES)\n")
-        out.write("=" * 75 + "\n")
+        out.write("=" * 80 + "\n")
         for rec in implemented_files:
-            out.write(f"\n{'=' * 60}\n")
-            out.write(f"FILE: {rec['rel_path']}  |  TRẠNG THÁI: {rec['status']}\n")
-            out.write(f"{'=' * 60}\n\n")
+            out.write(f"\n{'=' * 65}\n")
+            out.write(f"FILE: {rec['rel_path']}  |  {rec['stack']}  |  TRẠNG THÁI: {rec['status']}\n")
+            out.write(f"{'=' * 65}\n\n")
             out.write(rec["content"].rstrip() + "\n")
 
-        out.write("\n" + "=" * 75 + "\n")
+        out.write("\n" + "=" * 80 + "\n")
         out.write("III. CHI TIẾT KHUNG GIAO TIẾP CÁC TỆP ĐANG TRỐNG (EMPTY SKELETON FILES)\n")
-        out.write("=" * 75 + "\n")
+        out.write("=" * 80 + "\n")
         for rec in empty_files:
-            out.write(f"\n{'-' * 60}\n")
-            out.write(f"FILE: {rec['rel_path']}  |  TRẠNG THÁI: {rec['status']}\n")
-            out.write(f"{'-' * 60}\n")
+            out.write(f"\n{'-' * 65}\n")
+            out.write(f"FILE: {rec['rel_path']}  |  {rec['stack']}  |  TRẠNG THÁI: {rec['status']}\n")
+            out.write(f"{'-' * 65}\n")
             out.write(rec["content"].rstrip() + "\n")
 
     # In tóm tắt trực tiếp ra màn hình Console
-    print("=" * 65)
+    print("=" * 70)
     print("TỔNG KẾT TÌNH HÌNH DỰ ÁN VND_Object_Detection (VNDCash v2)")
-    print("=" * 65)
+    print("=" * 70)
     print(f"Đã khởi động (Có code/cấu hình): {len(implemented_files)}/{total_files} tệp ({pct_done:.1f}%)")
     print(f"Vẫn đang trống (Khung skeleton): {len(empty_files)}/{total_files} tệp")
-    print("-" * 65)
+    print("-" * 70)
     for line in data_audit_lines:
         print(line)
-    print("=" * 65)
+    print("=" * 70)
     print(f"Đã xuất toàn bộ báo cáo & mã nguồn vào: {OUTPUT_FILE}")
 
 
