@@ -132,32 +132,49 @@ def draw_detections(
             + line_gap * (len(hud_lines) - 1)
         )
 
+        # Đặt HUD ở góc ít đè lên tờ tiền (kể cả dải nhãn phía trên box) nhất; hòa thì ưu tiên góc trên trái
+        label_h = cv2.getTextSize("0", font, font_scale, thickness)[0][1] + 10
+
+        def _overlaps(corner: tuple) -> int:
+            x0, y0 = corner
+            return sum(
+                1 for n in valid_notes
+                if n["bbox"][0] < x0 + box_w and n["bbox"][2] > x0
+                and n["bbox"][1] - label_h < y0 + box_h and n["bbox"][3] > y0
+            )
+
+        hud_x, hud_y = min(
+            [(margin, margin), (w - margin - box_w, margin),
+             (margin, h - margin - box_h), (w - margin - box_w, h - margin - box_h)],
+            key=_overlaps,
+        )
+
         # Nền bán trong suốt tối màu để chữ luôn nổi bật trên mọi phông nền
         overlay = canvas.copy()
         cv2.rectangle(
             overlay,
-            (margin, margin),
-            (margin + box_w, margin + box_h),
+            (hud_x, hud_y),
+            (hud_x + box_w, hud_y + box_h),
             (25, 25, 25),
             -1,
         )
         cv2.addWeighted(overlay, 0.72, canvas, 0.28, 0, canvas)
         cv2.rectangle(
             canvas,
-            (margin, margin),
-            (margin + box_w, margin + box_h),
+            (hud_x, hud_y),
+            (hud_x + box_w, hud_y + box_h),
             (0, 215, 255),
             2,
         )
 
-        cur_y = margin + padding
+        cur_y = hud_y + padding
         for idx, (line, (lh, scale, weight)) in enumerate(zip(hud_lines, line_heights)):
             cur_y += lh
             text_color = (0, 230, 255) if idx == 0 else (240, 240, 240)
             cv2.putText(
                 canvas,
                 line,
-                (margin + padding, cur_y),
+                (hud_x + padding, cur_y),
                 font,
                 scale,
                 text_color,

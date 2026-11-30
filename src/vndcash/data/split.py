@@ -163,3 +163,32 @@ def export_ultralytics_dataset(
         yaml.safe_dump(yaml_content, f, sort_keys=False)
 
     return yaml_file
+
+
+# Ảnh v1 không chứa tờ tiền thuộc 9 lớp: không có tiền, tờ 200đ, tờ 500đ.
+BACKGROUND_FOLDERS = ("000000", "000200", "000500")
+
+
+def add_background_images(
+    project_root: Path,
+    output_dir: Path,
+    folders: tuple = BACKGROUND_FOLDERS,
+    holdout_every: int = 5,
+) -> int:
+    """Chép ảnh nền (nhãn rỗng) vào tập train để model không gán bừa mệnh giá cho giấy giống tiền.
+
+    Ảnh ``<folder>_<i>.png`` với ``i % holdout_every == 0`` được giữ lại, không đưa vào train,
+    để Stack 03 còn tập kiểm thử ngoài phân phối. Trả về số ảnh nền đã thêm.
+    """
+    output_dir = Path(output_dir)
+    added = 0
+    for folder in folders:
+        for img_src in sorted((Path(project_root) / "data" / "raw" / folder).glob("*.png")):
+            if int(img_src.stem.rsplit("_", 1)[1]) % holdout_every == 0:
+                continue
+            img_dst = output_dir / "images" / "train" / f"bg_{img_src.name}"
+            if not img_dst.exists():
+                shutil.copy2(img_src, img_dst)
+            (output_dir / "labels" / "train" / f"bg_{img_src.stem}.txt").touch()
+            added += 1
+    return added

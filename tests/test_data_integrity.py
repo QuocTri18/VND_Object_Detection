@@ -16,7 +16,7 @@ import pandas as pd
 import pytest
 
 from src.vndcash import CLASS_NAMES
-from src.vndcash.data.split import verify_zero_leakage
+from src.vndcash.data.split import add_background_images, verify_zero_leakage
 from src.vndcash.data.validation import validate_yolo_label_file
 
 METADATA_CSV = PROJECT_ROOT / "data" / "metadata" / "metadata.csv"
@@ -129,3 +129,19 @@ def test_yolo_yaml_config():
     names_list = list(data_cfg["names"].values()) if isinstance(data_cfg["names"], dict) else data_cfg["names"]
     assert len(names_list) == 9, f"Expected 9 class names, got {len(names_list)}"
     assert names_list == CLASS_NAMES, f"Class names mismatch: {names_list} vs {CLASS_NAMES}"
+
+
+def test_add_background_images_keeps_holdout(tmp_path):
+    """Ảnh nền vào train với nhãn rỗng; ảnh có chỉ số chia hết cho 5 được giữ lại làm tập kiểm thử."""
+    raw = tmp_path / "data" / "raw" / "000200"
+    raw.mkdir(parents=True)
+    for i in range(6):
+        (raw / f"000200_{i}.png").write_bytes(b"x")
+    out = tmp_path / "yolo"
+    (out / "images" / "train").mkdir(parents=True)
+    (out / "labels" / "train").mkdir(parents=True)
+
+    assert add_background_images(tmp_path, out, folders=("000200",)) == 4
+    imgs = sorted(f.name for f in (out / "images" / "train").iterdir())
+    assert imgs == [f"bg_000200_{i}.png" for i in (1, 2, 3, 4)]
+    assert all(f.read_text() == "" for f in (out / "labels" / "train").iterdir())

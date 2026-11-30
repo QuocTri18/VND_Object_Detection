@@ -30,6 +30,7 @@ from src.vndcash.data.split import (
     stratified_group_split_yolo,
     verify_zero_leakage,
     export_ultralytics_dataset,
+    add_background_images,
 )
 
 
@@ -110,6 +111,8 @@ def create_split(
             class_names=CLASS_NAMES,
         )
         print(f"Ultralytics data.yaml created at: {yaml_path}")
+        n_bg = add_background_images(PROJECT_ROOT, yolo_dataset_dir)
+        print(f"Đã thêm {n_bg} ảnh nền (0đ/200đ/500đ, nhãn rỗng) vào tập train.")
         print("Dataset ready for YOLOv11 training!")
 
     return df_splits

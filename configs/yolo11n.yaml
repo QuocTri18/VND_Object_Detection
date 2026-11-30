@@ -13,3 +13,7 @@ training:
   lr0: 0.001
   seed: 42
   project: "artifacts/runs"
+  # Augmentation bổ sung: model gốc (degrees=0, perspective=0) nhận sai tiền xoay nghiêng/cháy sáng, nhất là 1k/2k/5k
+  degrees: 45.0
+  perspective: 0.0005
+  hsv_v: 0.6
