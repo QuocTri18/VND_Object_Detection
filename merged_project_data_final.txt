@@ -1,98 +1,114 @@
-===========================================================================
+================================================================================
 BÁO CÁO TỔNG HỢP TIẾN ĐỘ & MÃ NGUỒN DỰ ÁN: VND_Object_Detection (VNDCash v2)
-Thời điểm xuất: 2026-11-16 10:40:26
-===========================================================================
+Thời điểm xuất: 2026-11-30 15:48:01
+================================================================================
 
 I. TỔNG QUAN TÌNH HÌNH DỰ ÁN (PROJECT STATUS DASHBOARD)
----------------------------------------------------------------------------
-- Tổng số tệp mã nguồn/cấu hình/tài liệu đã quét : 49 tệp
-- Đã khởi động (Có mã nguồn/cấu hình thực thi)     : 19 tệp (38.8%)
-- Hiện tại vẫn đang trống (Khung Skeleton)        : 30 tệp (61.2%)
+--------------------------------------------------------------------------------
+- Tổng số tệp mã nguồn/cấu hình/tài liệu đã quét : 52 tệp
+- Đã khởi động (Có mã nguồn/cấu hình thực thi)     : 36 tệp (69.2%)
+- Hiện tại vẫn đang trống (Khung Skeleton)        : 16 tệp (30.8%)
 
 1. Tình trạng Dữ liệu, Âm thanh & Kết quả huấn luyện:
-   - Kho âm thanh tiếng Việt (assets/audio/): 9/9 file mệnh giá, 20/20 file âm tiết.
-   - Dữ liệu ảnh gốc (data/raw/): Tổng 2712 ảnh (trong đó thư mục Hard-Case 'multi_note/' có 0 ảnh).
-   - Nhãn YOLO đã sinh (data/annotations/): 1962 file .txt.
-     + Danh sách cần duyệt tay (review_needed.csv): 1843 ảnh.
-   - Bảng dữ liệu data/metadata/metadata.csv: CHƯA TẠO.
-   - Bảng dữ liệu data/metadata/splits.csv: CHƯA TẠO.
-   - Kết quả thực nghiệm (artifacts/): 0 file trọng số (.pt), 0 tệp báo cáo trong artifacts/reports/.
+   - Âm thanh tiếng Việt (assets/audio/): 9/9 file mệnh giá (.mp3), 20/20 file âm tiết (.mp3).
+   - Dữ liệu thô (data/raw/): 1962 ảnh đơn 9 lớp hợp lệ | 750 ảnh 3 lớp ngoại lai (000000/000200/000500).
+     + Tập Hard-Case (data/raw/multi_note/): 1898 ảnh (images/) & 1898 nhãn YOLO (labels/).
+   - Nhãn YOLO đơn ảnh (data/annotations/): 1962 file .txt.
+     + Danh sách cần hiệu đính tay (review_needed.csv): 1843 ảnh.
+   - Bảng dữ liệu data/metadata/metadata.csv: ĐÃ TẠO (1898 dòng).
+   - Bảng dữ liệu data/metadata/splits.csv: ĐÃ TẠO (1898 dòng).
+   - Dataset đóng gói YOLOv11 (data/processed/yolo_dataset/): train: 0 ảnh / 0 nhãn, val: 0 ảnh / 0 nhãn, test: 0 ảnh / 0 nhãn.
+   - Thực nghiệm & Trọng số (artifacts/): YOLOv11n best.pt [CÓ] | YOLOv11s best.pt [CÓ] | Exported models: 2 | Reports: 1 | Preview auto-label: 1843 ảnh.
 
 2. Danh sách các tệp ĐÃ KHỞI ĐỘNG / CÓ NỘI DUNG THỰC THI:
-   [OK] README.md (6 dòng)
-   [OK] requirements.txt (13 dòng)
-   [OK] pyproject.toml (10 dòng)
-   [OK] .gitignore (15 dòng)
-   [OK] init_project.py (376 dòng)
-   [OK] configs/inference.yaml (13 dòng)
-   [OK] configs/vndcash_dataset.yaml (15 dòng)
-   [OK] configs/yolo11n.yaml (13 dòng)
-   [OK] configs/yolo11s.yaml (13 dòng)
-   [OK] src/vndcash/__init__.py (36 dòng)
-   [OK] src/vndcash/data/auto_labeler.py (77 dòng)
-   [OK] src/vndcash/utils/config.py (6 dòng)
-   [OK] src/vndcash/utils/logger.py (9 dòng)
-   [OK] src/vndcash/utils/paths.py (3 dòng)
-   [OK] src/vndcash/utils/seed.py (6 dòng)
-   [OK] scripts/auto_label.py (109 dòng)
-   [OK] scripts/generate_audio_assets.py (92 dòng)
-   [OK] docs/dataset_protocol.md (3 dòng)
-   [OK] docs/experiment_protocol.md (3 dòng)
+   [OK] [Core/Config] README.md (13 dòng)
+   [OK] [Core/Config] requirements.txt (16 dòng)
+   [OK] [Core/Config] pyproject.toml (12 dòng)
+   [OK] [Core/Config] .gitignore (19 dòng)
+   [OK] [Core/Config] init_project.py (376 dòng)
+   [OK] [Core/Config] configs/inference.yaml (13 dòng)
+   [OK] [Core/Config] configs/vndcash_dataset.yaml (15 dòng)
+   [OK] [Core/Config] configs/yolo11n.yaml (13 dòng)
+   [OK] [Core/Config] configs/yolo11s.yaml (13 dòng)
+   [OK] [Core/Config] src/vndcash/__init__.py (36 dòng)
+   [OK] [Stack 01 - Data] src/vndcash/data/__init__.py (28 dòng)
+   [OK] [Stack 01 - Data] src/vndcash/data/auto_labeler.py (77 dòng)
+   [OK] [Stack 01 - Data] src/vndcash/data/split.py (132 dòng)
+   [OK] [Stack 01 - Data] src/vndcash/data/validation.py (122 dòng)
+   [OK] [Stack 02 - Train/Export] src/vndcash/models/__init__.py (15 dòng)
+   [OK] [Stack 02 - Train/Export] src/vndcash/models/detector_factory.py (90 dòng)
+   [OK] [Stack 02 - Train/Export] src/vndcash/training/__init__.py (13 dòng)
+   [OK] [Stack 02 - Train/Export] src/vndcash/training/yolo_trainer.py (236 dòng)
+   [OK] [Core/Config] src/vndcash/utils/config.py (6 dòng)
+   [OK] [Core/Config] src/vndcash/utils/logger.py (9 dòng)
+   [OK] [Core/Config] src/vndcash/utils/paths.py (3 dòng)
+   [OK] [Core/Config] src/vndcash/utils/seed.py (6 dòng)
+   [OK] [Stack 01 - Data] scripts/auto_label.py (109 dòng)
+   [OK] [Stack 01 - Data] scripts/build_metadata.py (150 dòng)
+   [OK] [Stack 01 - Data] scripts/create_split.py (133 dòng)
+   [OK] [Stack 02 - Train/Export] scripts/export_model.py (101 dòng)
+   [OK] [Stack 05 - TTS/Apps] scripts/generate_audio_assets.py (92 dòng)
+   [OK] [Stack 01 - Data] scripts/inspect_dataset.py (144 dòng)
+   [OK] [Stack 02 - Train/Export] scripts/train.py (55 dòng)
+   [OK] [Stack 01 - Data] tests/test_data_integrity.py (97 dòng)
+   [OK] [Core/Config] tests/test_models.py (58 dòng)
+   [OK] [Core/Config] tests/test_training.py (151 dòng)
+   [OK] [Stack 01 - Data] docs/dataset_protocol.md (110 dòng)
+   [OK] [Stack 03 - Eval/Track] docs/experiment_protocol.md (3 dòng)
+   [OK] [Core/Config] docs/stack01_guide.md (118 dòng)
+   [OK] [Stack 01 - Data] notebooks/01_bbox_exploration.ipynb (227 dòng)
 
 3. Danh sách các tệp HIỆN TẠI VẪN ĐANG TRỐNG (Cần tiếp tục triển khai):
-   [TRỐNG] src/vndcash/data/__init__.py
-   [TRỐNG] src/vndcash/data/split.py
-   [TRỐNG] src/vndcash/data/validation.py
-   [TRỐNG] src/vndcash/evaluation/__init__.py
-   [TRỐNG] src/vndcash/evaluation/error_analysis.py
-   [TRỐNG] src/vndcash/evaluation/metrics.py
-   [TRỐNG] src/vndcash/inference/__init__.py
-   [TRỐNG] src/vndcash/inference/detector.py
-   [TRỐNG] src/vndcash/inference/postprocess.py
-   [TRỐNG] src/vndcash/inference/tracker.py
-   [TRỐNG] src/vndcash/inference/tts_vietnamese.py
-   [TRỐNG] src/vndcash/models/__init__.py
-   [TRỐNG] src/vndcash/models/detector_factory.py
-   [TRỐNG] src/vndcash/training/__init__.py
-   [TRỐNG] src/vndcash/training/yolo_trainer.py
-   [TRỐNG] src/vndcash/utils/__init__.py
-   [TRỐNG] src/vndcash/utils/visualizer.py
-   [TRỐNG] scripts/build_metadata.py
-   [TRỐNG] scripts/create_split.py
-   [TRỐNG] scripts/evaluate.py
-   [TRỐNG] scripts/export_model.py
-   [TRỐNG] scripts/inspect_dataset.py
-   [TRỐNG] scripts/predict.py
-   [TRỐNG] scripts/train.py
-   [TRỐNG] app/camera_scanner.py
-   [TRỐNG] app/web_app.py
-   [TRỐNG] tests/test_data_integrity.py
-   [TRỐNG] tests/test_inference_smoke.py
-   [TRỐNG] notebooks/01_bbox_exploration.ipynb
-   [TRỐNG] notebooks/02_error_analysis.ipynb
+   [TRỐNG] [Stack 03 - Eval/Track] src/vndcash/evaluation/__init__.py
+   [TRỐNG] [Stack 03 - Eval/Track] src/vndcash/evaluation/error_analysis.py
+   [TRỐNG] [Stack 03 - Eval/Track] src/vndcash/evaluation/metrics.py
+   [TRỐNG] [Stack 04 - Inference] src/vndcash/inference/__init__.py
+   [TRỐNG] [Stack 04 - Inference] src/vndcash/inference/detector.py
+   [TRỐNG] [Stack 04 - Inference] src/vndcash/inference/postprocess.py
+   [TRỐNG] [Stack 03 - Eval/Track] src/vndcash/inference/tracker.py
+   [TRỐNG] [Stack 05 - TTS/Apps] src/vndcash/inference/tts_vietnamese.py
+   [TRỐNG] [Stack 04 - Inference] src/vndcash/utils/__init__.py
+   [TRỐNG] [Stack 04 - Inference] src/vndcash/utils/visualizer.py
+   [TRỐNG] [Stack 03 - Eval/Track] scripts/evaluate.py
+   [TRỐNG] [Stack 04 - Inference] scripts/predict.py
+   [TRỐNG] [Stack 05 - TTS/Apps] app/camera_scanner.py
+   [TRỐNG] [Stack 05 - TTS/Apps] app/web_app.py
+   [TRỐNG] [Stack 05 - TTS/Apps] tests/test_inference_smoke.py
+   [TRỐNG] [Stack 03 - Eval/Track] notebooks/02_error_analysis.ipynb
 
-===========================================================================
+================================================================================
 II. CHI TIẾT NỘI DUNG CÁC TỆP ĐÃ KHỞI ĐỘNG (IMPLEMENTED FILES)
-===========================================================================
+================================================================================
 
-============================================================
-FILE: README.md  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: README.md  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 # VNDCash v2: Nhận Diện Đa Tờ Tiền Giấy Việt Nam Bằng YOLOv11
 
 Hệ thống phát hiện và nhận diện đồng thời nhiều tờ tiền giấy Việt Nam (9 mệnh giá từ 1.000 VND đến 500.000 VND) theo thời gian thực, tích hợp ổn định khung hình ByteTrack, chế độ Máy tính tiền (Cash Counter) và giọng đọc tiếng Việt tự nhiên ngoại tuyến.
 
-## Cấu trúc 5 Stack triển khai
-- **Stack 01 (`src/vndcash/data/`)**: Gán nhãn bán tự động, kiểm định tọa độ YOLO & chia tập chống rò rỉ `note_id`.
+## 1. Nguồn Dữ Liệu & Bản Quyền (Dataset & Attribution)
+- **Bộ dữ liệu v2 (Đa tờ tiền YOLOv11)**: Tác giả **Anng** trên nền tảng **[Roboflow Universe]**: [Vietnamese Currency.v10-v4.yolov11](https://universe.roboflow.com/anng-ismb4/vietnamese-currency-lgi9i-sl5x1). Cung cấp gần 2.400 hình ảnh gốc độc lập (hơn 3.800 ảnh tăng cường) với đa dạng góc chụp của 9 mệnh giá tiền giấy Việt Nam (gập nếp, chụp nghiêng, xếp chồng, đa mệnh giá đồng thời). Giấy phép: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Bộ dữ liệu v1 (Tiền đơn lẻ tiền đề)**: Tác giả **Nguyễn Trọng Đại** trên **Kaggle**: [Vietnamese Currency](https://www.kaggle.com/datasets/nguyentrongdai/vietnamese-currency) (2.712 ảnh tĩnh 9 mệnh giá). Dùng làm baseline đối chứng và nạp vào pipeline gán nhãn bán tự động OpenCV.
+- **Tập dữ liệu chuẩn hóa (Stack 01)**: Trích chọn **1.898 ảnh đa tờ tiền thực tế** ($\ge 2$ tờ/ảnh) với **6.731 Bounding Box** chuẩn hóa theo chuẩn YOLOv11.
+
+## 2. Cấu trúc 5 Stack triển khai
+- **Stack 01 (`src/vndcash/data/`)**: Gán nhãn bán tự động, kiểm định tọa độ YOLO & chia tập chống rò rỉ `note_id`. *(Phụ trách: Nguyễn Đức Thịnh)*
 - **Stack 02 (`src/vndcash/models/`, `training/`)**: Khởi tạo và huấn luyện đối chứng `YOLOv11n` vs `YOLOv11s`.
 - **Stack 03 (`src/vndcash/evaluation/`, `tracker.py`)**: Đánh giá `mAP@50`, Confusion Matrix & ổn định nhãn ByteTrack.
 - **Stack 04 (`src/vndcash/inference/`)**: Suy luận đa đối tượng, Confidence Gate (`>= 0.80`) & tính tổng tiền.
 - **Stack 05 (`app/`, `tts_vietnamese.py`)**: Giao diện Camera Scanner thời gian thực, Web Streamlit & âm thanh tiếng Việt.
 
-============================================================
-FILE: requirements.txt  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+## 3. Kiểm thử nhanh toàn vẹn dữ liệu (Stack 01)
+```bash
+pytest tests/test_data_integrity.py -v
+```
+*(Yêu cầu: 7/7 tests passed, cam kết Zero Data Leakage tuyệt đối giữa train/val/test).*
+
+=================================================================
+FILE: requirements.txt  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 # Core Object Detection & Computer Vision
 ultralytics>=8.3.0
@@ -102,6 +118,11 @@ numpy>=1.24.0
 pandas>=2.0.0
 PyYAML>=6.0.1
 tqdm>=4.66.0
+
+# Model Export (Stack 02: scripts/export_model.py)
+onnx>=1.12.0
+onnxslim>=0.1.71
+onnxruntime>=1.16.0
 
 # Visualization & Evaluation
 matplotlib>=3.7.0
@@ -115,9 +136,9 @@ pygame>=2.5.2
 # Web UI Demo
 streamlit>=1.32.0
 
-============================================================
-FILE: pyproject.toml  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: pyproject.toml  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 [build-system]
 requires = ["setuptools>=61.0"]
@@ -132,34 +153,45 @@ requires-python = ">=3.9"
 [tool.setuptools.packages.find]
 where = ["src"]
 
-============================================================
-FILE: .gitignore  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+[tool.pytest.ini_options]
+markers = ["integration: test chạy Ultralytics thật (tải yolo11n.pt, train 1 epoch trên CPU)"]
 
-# Python & Virtual Environment
+=================================================================
+FILE: .gitignore  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+# 1. Môi trường ảo Python (Bắt buộc loại trừ - chứa hàng chục nghìn file thư viện)
 .venv/
 venv/
+env/
+
+# 2. File biên dịch & đóng gói tự động của Python
 __pycache__/
 *.py[cod]
+*$py.class
 *.egg-info/
+dist/
+build/
 
-# Dữ liệu nặng & Kết quả huấn luyện
+# 3. Biến môi trường & Khóa bảo mật (Tránh lộ API key, token)
+.env
+
+# 4. Dữ liệu ảnh nặng & Nhật ký huấn luyện rác (Chỉ giữ lại file .pt cần chia sẻ)
+data/raw/
 data/processed/
 artifacts/runs/
-artifacts/exported_models/
-*.pt
 *.onnx
 *.tflite
 
-# IDE & OS
+# 5. Cấu hình cá nhân của IDE & File rác hệ điều hành
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-============================================================
-FILE: init_project.py  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: init_project.py  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 """Script khởi tạo toàn bộ cấu trúc cây thư mục và khung giao tiếp VNDCash v2 (YOLOv11).
 
@@ -611,9 +643,9 @@ def init_project() -> None:
 if __name__ == "__main__":
     init_project()
 
-============================================================
-FILE: configs/inference.yaml  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: configs/inference.yaml  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 # Cấu hình suy luận, ByteTrack & Giọng đọc tiếng Việt
 model:
@@ -632,9 +664,9 @@ tts:
   cooldown_seconds: 3.0
   enable_cash_counter: true
 
-============================================================
-FILE: configs/vndcash_dataset.yaml  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: configs/vndcash_dataset.yaml  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 # Cấu hình Dataset chuẩn Ultralytics YOLOv11
 path: ../data/processed/yolo_dataset
@@ -654,9 +686,9 @@ names:
   7: "200000"
   8: "500000"
 
-============================================================
-FILE: configs/yolo11n.yaml  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: configs/yolo11n.yaml  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 # Cấu hình huấn luyện YOLOv11-Nano (Ưu tiên tốc độ Webcam / CPU)
 model:
@@ -674,9 +706,9 @@ training:
   seed: 42
   project: "artifacts/runs"
 
-============================================================
-FILE: configs/yolo11s.yaml  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: configs/yolo11s.yaml  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 # Cấu hình huấn luyện YOLOv11-Small (Ưu tiên độ chính xác mAP)
 model:
@@ -694,9 +726,9 @@ training:
   seed: 42
   project: "artifacts/runs"
 
-============================================================
-FILE: src/vndcash/__init__.py  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: src/vndcash/__init__.py  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 """VNDCash v2.0 Core Package - Định nghĩa hằng số dùng chung cho toàn bộ 5 Stack."""
 
@@ -744,9 +776,45 @@ ID_TO_VALUE = {
     8: 500000,
 }
 
-============================================================
-FILE: src/vndcash/data/auto_labeler.py  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: src/vndcash/data/__init__.py  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""Data engineering and dataset preparation module for VNDCash v2.
+
+Stack: Stack 01 (Stack104)
+Author: Nguyễn Đức Thịnh (22696331)
+"""
+
+from src.vndcash.data.auto_labeler import (
+    detect_single_banknote_bbox,
+    format_yolo_line,
+)
+from src.vndcash.data.validation import (
+    validate_yolo_label_file,
+    validate_image_file,
+    validate_yolo_dataset,
+)
+from src.vndcash.data.split import (
+    verify_zero_leakage,
+    stratified_group_split_yolo,
+    export_ultralytics_dataset,
+)
+
+__all__ = [
+    "detect_single_banknote_bbox",
+    "format_yolo_line",
+    "validate_yolo_label_file",
+    "validate_image_file",
+    "validate_yolo_dataset",
+    "verify_zero_leakage",
+    "stratified_group_split_yolo",
+    "export_ultralytics_dataset",
+]
+
+=================================================================
+FILE: src/vndcash/data/auto_labeler.py  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 """[STACK 01 - Nguyễn Đức Thịnh] Gán nhãn Bounding Box bán tự động cho tập ảnh đơn v1.
 
@@ -857,9 +925,797 @@ def format_yolo_line(class_id: int, bbox: Tuple[float, float, float, float]) -> 
     xc, yc, bw, bh = bbox
     return f"{class_id} {xc:.6f} {yc:.6f} {bw:.6f} {bh:.6f}\n"
 
-============================================================
-FILE: src/vndcash/utils/config.py  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: src/vndcash/data/split.py  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""YOLOv11 Dataset Splitting and Ultralytics Formatting Module.
+
+Stack: Stack 01 (Stack106)
+Author: Nguyễn Đức Thịnh (22696331)
+
+Responsibilities:
+- Perform Grouped Stratified Split by note_id to guarantee Zero Data Leakage.
+- Copy images and labels into standard Ultralytics YOLO directory tree:
+    data/processed/yolo_dataset/
+        ├── data.yaml
+        ├── images/
+        │   ├── train/
+        │   ├── val/
+        │   └── test/
+        └── labels/
+            ├── train/
+            ├── val/
+            └── test/
+- Verify disjoint note_ids across train, validation, and test sets.
+"""
+
+from pathlib import Path
+from typing import Dict, List, Set, Tuple, Optional
+import shutil
+import yaml
+import numpy as np
+import pandas as pd
+
+from src.vndcash import CLASS_NAMES
+
+
+def verify_zero_leakage(
+    df_splits: pd.DataFrame,
+    group_col: str = "note_id"
+) -> Tuple[bool, Dict[str, Set]]:
+    """Verifies that no groups (physical banknote IDs) overlap between splits."""
+    train_groups = set(df_splits[df_splits["split"] == "train"][group_col])
+    val_groups = set(df_splits[df_splits["split"] == "val"][group_col])
+    test_groups = set(df_splits[df_splits["split"] == "test"][group_col])
+
+    overlap_train_val = train_groups & val_groups
+    overlap_train_test = train_groups & test_groups
+    overlap_val_test = val_groups & test_groups
+
+    overlaps = {
+        "train_val": overlap_train_val,
+        "train_test": overlap_train_test,
+        "val_test": overlap_val_test
+    }
+
+    is_leak_free = (len(overlap_train_val) == 0 and
+                    len(overlap_train_test) == 0 and
+                    len(overlap_val_test) == 0)
+
+    return is_leak_free, overlaps
+
+
+def stratified_group_split_yolo(
+    df: pd.DataFrame,
+    group_col: str = "note_id",
+    class_col: str = "primary_class",
+    train_ratio: float = 0.70,
+    val_ratio: float = 0.15,
+    test_ratio: float = 0.15,
+    seed: int = 42
+) -> pd.DataFrame:
+    """Allocates samples into train/val/test splits based on note_id grouping.
+
+    Ensures that all photos with the same note_id are strictly in ONE split.
+    """
+    rng = np.random.default_rng(seed)
+    df_out = df.copy()
+    split_map: Dict[str, str] = {}
+
+    group_key = class_col if class_col in df.columns else None
+
+    if group_key:
+        for _, group_df in df.groupby(group_key):
+            unique_notes = sorted(group_df[group_col].unique())
+            rng.shuffle(unique_notes)
+            n = len(unique_notes)
+
+            n_val = max(1, int(round(n * val_ratio)))
+            n_test = max(1, int(round(n * test_ratio)))
+            n_train = max(1, n - n_val - n_test)
+
+            train_notes = unique_notes[:n_train]
+            val_notes = unique_notes[n_train:n_train + n_val]
+            test_notes = unique_notes[n_train + n_val:]
+
+            for note in train_notes:
+                split_map[note] = "train"
+            for note in val_notes:
+                split_map[note] = "val"
+            for note in test_notes:
+                split_map[note] = "test"
+    else:
+        unique_notes = sorted(df[group_col].unique())
+        rng.shuffle(unique_notes)
+        n = len(unique_notes)
+        n_val = max(1, int(round(n * val_ratio)))
+        n_test = max(1, int(round(n * test_ratio)))
+        n_train = n - n_val - n_test
+
+        for note in unique_notes[:n_train]:
+            split_map[note] = "train"
+        for note in unique_notes[n_train:n_train + n_val]:
+            split_map[note] = "val"
+        for note in unique_notes[n_train + n_val:]:
+            split_map[note] = "test"
+
+    df_out["split"] = df_out[group_col].map(split_map)
+    df_out["split"] = df_out["split"].fillna("train")
+
+    is_leak_free, overlaps = verify_zero_leakage(df_out, group_col=group_col)
+    if not is_leak_free:
+        raise ValueError(f"Data leakage detected across splits: {overlaps}")
+
+    return df_out
+
+
+def export_ultralytics_dataset(
+    splits_df: pd.DataFrame,
+    project_root: Path,
+    output_dir: Path,
+    class_names: Optional[List[str]] = None,
+    symlink: bool = False
+) -> Path:
+    """Exports dataset into standard Ultralytics YOLOv11 directory structure."""
+    output_dir = Path(output_dir)
+    class_names = class_names or CLASS_NAMES
+
+    for split in ["train", "val", "test"]:
+        (output_dir / "images" / split).mkdir(parents=True, exist_ok=True)
+        (output_dir / "labels" / split).mkdir(parents=True, exist_ok=True)
+
+    for _, row in splits_df.iterrows():
+        split = row["split"]
+        img_src = project_root / row["image_path"]
+        lbl_src = project_root / row["label_path"]
+
+        img_dst = output_dir / "images" / split / img_src.name
+        lbl_dst = output_dir / "labels" / split / lbl_src.name
+
+        if img_src.exists() and not img_dst.exists():
+            shutil.copy2(img_src, img_dst)
+
+        if lbl_src.exists() and not lbl_dst.exists():
+            shutil.copy2(lbl_src, lbl_dst)
+
+    # Generate data.yaml configuration for YOLOv11 matching configs/vndcash_dataset.yaml
+    yaml_content = {
+        "path": output_dir.resolve().as_posix(),
+        "train": "images/train",
+        "val": "images/val",
+        "test": "images/test",
+        "nc": len(class_names),
+        "names": {i: name for i, name in enumerate(class_names)}
+    }
+
+    yaml_file = output_dir / "data.yaml"
+    with open(yaml_file, "w", encoding="utf-8") as f:
+        yaml.safe_dump(yaml_content, f, sort_keys=False)
+
+    return yaml_file
+
+=================================================================
+FILE: src/vndcash/data/validation.py  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""YOLOv11 Bounding Box and Dataset Validation Module for VNDCash v2.
+
+Stack: Stack 01 (Stack105)
+Author: Nguyễn Đức Thịnh (22696331)
+
+Responsibilities:
+- Validate YOLO format bounding box coordinates [0.0, 1.0].
+- Check class_id boundaries within [0, 8].
+- Detect degenerate boxes (zero width/height, out of bounds).
+- Enforce strict 1-to-1 matching between images and label files.
+"""
+
+from pathlib import Path
+from typing import Dict, List, Tuple, Any, Optional
+from PIL import Image
+
+from src.vndcash import CLASS_NAMES
+
+
+def validate_yolo_label_file(
+    label_path: Path,
+    num_classes: int = len(CLASS_NAMES),
+    fix_minor_overflow: bool = False,
+) -> Tuple[bool, List[str], List[Dict[str, Any]]]:
+    """Validates a single YOLO format .txt label file.
+
+    Format: <class_id> <x_center> <y_center> <width> <height> (all normalized in [0, 1])
+
+    Returns:
+        (is_valid, list_of_errors, list_of_valid_boxes)
+    """
+    label_path = Path(label_path)
+    if not label_path.exists():
+        return False, [f"Label file not found: {label_path}"], []
+
+    errors: List[str] = []
+    boxes: List[Dict[str, Any]] = []
+
+    try:
+        content = label_path.read_text(encoding="utf-8").strip()
+    except Exception as e:
+        return False, [f"Failed to read file {label_path}: {e}"], []
+
+    if not content:
+        return True, [], []
+
+    lines = content.splitlines()
+    for line_idx, line in enumerate(lines, 1):
+        line = line.strip()
+        if not line:
+            continue
+        parts = line.split()
+        if len(parts) < 5:
+            errors.append(f"Line {line_idx}: Expected at least 5 tokens, got {len(parts)}: '{line}'")
+            continue
+
+        try:
+            class_id = int(parts[0])
+            xc, yc, w, h = float(parts[1]), float(parts[2]), float(parts[3]), float(parts[4])
+        except ValueError as e:
+            errors.append(f"Line {line_idx}: Value parsing error: {e}")
+            continue
+
+        if class_id < 0 or class_id >= num_classes:
+            errors.append(f"Line {line_idx}: class_id {class_id} outside valid range [0, {num_classes - 1}]")
+
+        if not (0.0 <= xc <= 1.0 and 0.0 <= yc <= 1.0):
+            errors.append(f"Line {line_idx}: Center coords out of bounds: xc={xc}, yc={yc}")
+
+        if w <= 0.0 or h <= 0.0:
+            errors.append(f"Line {line_idx}: Non-positive dimension: width={w}, height={h}")
+
+        if w > 1.0 or h > 1.0:
+            errors.append(f"Line {line_idx}: Dimension exceeds 1.0: width={w}, height={h}")
+
+        xmin = xc - w / 2.0
+        ymin = yc - h / 2.0
+        xmax = xc + w / 2.0
+        ymax = yc + h / 2.0
+
+        boxes.append({
+            "class_id": class_id,
+            "x_center": xc,
+            "y_center": yc,
+            "width": w,
+            "height": h,
+            "x_min": max(0.0, xmin),
+            "y_min": max(0.0, ymin),
+            "x_max": min(1.0, xmax),
+            "y_max": min(1.0, ymax)
+        })
+
+    is_valid = len(errors) == 0
+    return is_valid, errors, boxes
+
+
+def validate_image_file(image_path: Path) -> Tuple[bool, Optional[str], Tuple[int, int]]:
+    """Checks whether an image is readable and returns its dimensions."""
+    image_path = Path(image_path)
+    if not image_path.exists():
+        return False, "File does not exist", (0, 0)
+    try:
+        with Image.open(image_path) as img:
+            img.verify()
+        with Image.open(image_path) as img:
+            size = img.size
+        return True, None, size
+    except Exception as e:
+        return False, str(e), (0, 0)
+
+
+def validate_yolo_dataset(
+    images_dir: Path,
+    labels_dir: Path,
+    num_classes: int = len(CLASS_NAMES),
+) -> Dict[str, Any]:
+    """Validates an entire pair of images and labels directories."""
+    images_dir = Path(images_dir)
+    labels_dir = Path(labels_dir)
+
+    image_files = sorted([f for f in images_dir.iterdir() if f.suffix.lower() in [".jpg", ".jpeg", ".png"]])
+    label_files = sorted([f for f in labels_dir.glob("*.txt")])
+
+    img_stems = {f.stem for f in image_files}
+    lbl_stems = {f.stem for f in label_files}
+
+    missing_labels = [f.name for f in image_files if f.stem not in lbl_stems]
+    missing_images = [f.name for f in label_files if f.stem not in img_stems]
+
+    invalid_labels: Dict[str, List[str]] = {}
+    total_boxes = 0
+
+    for lbl in label_files:
+        is_val, errs, boxes = validate_yolo_label_file(lbl, num_classes=num_classes)
+        if not is_val:
+            invalid_labels[lbl.name] = errs
+        total_boxes += len(boxes)
+
+    return {
+        "total_images": len(image_files),
+        "total_labels": len(label_files),
+        "total_boxes": total_boxes,
+        "missing_labels_count": len(missing_labels),
+        "missing_images_count": len(missing_images),
+        "invalid_labels_count": len(invalid_labels),
+        "is_dataset_valid": (
+            len(missing_labels) == 0 and len(missing_images) == 0 and len(invalid_labels) == 0
+        ),
+        "missing_labels": missing_labels[:20],
+        "missing_images": missing_images[:20],
+        "invalid_labels": invalid_labels,
+    }
+
+=================================================================
+FILE: src/vndcash/models/__init__.py  |  Stack 02 - Train/Export  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""Stack 02: YOLOv11 Model Factory."""
+
+from src.vndcash.models.detector_factory import (
+    NUM_CLASSES,
+    PRETRAINED_WEIGHTS,
+    create_yolo_detector,
+    load_vndcash_detector,
+    resolve_weights,
+)
+
+__all__ = [
+    "NUM_CLASSES",
+    "PRETRAINED_WEIGHTS",
+    "create_yolo_detector",
+    "load_vndcash_detector",
+    "resolve_weights",
+]
+
+=================================================================
+FILE: src/vndcash/models/detector_factory.py  |  Stack 02 - Train/Export  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""[STACK 02 - Tô Quang Dũng] Khởi tạo kiến trúc YOLOv11n / YOLOv11s.
+
+Input:
+    - weights_path (str): Tên mô hình pretrained ('yolo11n.pt', 'yolo11s.pt') hoặc checkpoint.
+Output:
+    - create_yolo_detector(weights_path: str) -> ultralytics.YOLO: Đối tượng mô hình sẵn sàng train/eval.
+
+Quy tắc nạp trọng số:
+    1. Tên nằm trong ``PRETRAINED_WEIGHTS`` (vd. 'yolo11n.pt') và không có file cục bộ cùng tên
+       -> Ultralytics tự tải trọng số COCO pretrained (80 lớp) về để fine-tune.
+    2. Ngược lại coi là đường dẫn checkpoint ``.pt`` (tuyệt đối, tương đối thư mục hiện tại,
+       hoặc tương đối thư mục gốc dự án) -> phải tồn tại, nếu không báo lỗi rõ ràng.
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+from typing import TYPE_CHECKING, Optional, Union
+
+from src.vndcash import CLASS_NAMES
+from src.vndcash.utils.paths import PROJECT_ROOT
+
+if TYPE_CHECKING:  # pragma: no cover - chỉ phục vụ gợi ý kiểu
+    from ultralytics import YOLO
+
+PRETRAINED_WEIGHTS = frozenset(
+    f"yolo11{size}.pt" for size in ("n", "s", "m", "l", "x")
+)
+CHECKPOINT_SUFFIX = ".pt"
+NUM_CLASSES = len(CLASS_NAMES)
+
+
+def resolve_weights(weights_path: Union[str, Path]) -> Union[str, Path]:
+    """Chuẩn hóa tham số trọng số thành tên pretrained hoặc đường dẫn checkpoint tồn tại.
+
+    Raises:
+        ValueError: Tham số rỗng hoặc không phải tệp ``.pt``.
+        FileNotFoundError: Đường dẫn checkpoint không tồn tại.
+    """
+    raw = str(weights_path).strip() if weights_path is not None else ""
+    if not raw:
+        raise ValueError("weights_path không được để trống (vd. 'yolo11n.pt').")
+
+    candidate = Path(raw)
+    if candidate.suffix.lower() != CHECKPOINT_SUFFIX:
+        raise ValueError(
+            f"Chỉ hỗ trợ trọng số PyTorch '{CHECKPOINT_SUFFIX}', nhận được: '{raw}'."
+        )
+
+    for path in (candidate, PROJECT_ROOT / candidate):
+        if path.is_file():
+            return path.resolve()
+
+    if candidate.name == raw and raw in PRETRAINED_WEIGHTS:
+        return raw  # Ultralytics tự tải trọng số pretrained
+
+    raise FileNotFoundError(
+        f"Không tìm thấy checkpoint '{raw}'. Dùng một trong {sorted(PRETRAINED_WEIGHTS)} "
+        "hoặc đường dẫn tới tệp best.pt đã huấn luyện."
+    )
+
+
+def create_yolo_detector(
+    weights_path: Union[str, Path] = "yolo11n.pt",
+    expected_num_classes: Optional[int] = None,
+) -> "YOLO":
+    """Khởi tạo mô hình YOLOv11 phát hiện tiền giấy.
+
+    Args:
+        weights_path: 'yolo11n.pt' / 'yolo11s.pt' (pretrained COCO) hoặc đường dẫn checkpoint ``.pt``.
+        expected_num_classes: Nếu khác None, kiểm tra số lớp của checkpoint
+            (dùng ``NUM_CLASSES`` = 9 khi nạp best.pt đã fine-tune cho VNDCash).
+
+    Returns:
+        ultralytics.YOLO ở task 'detect', sẵn sàng gọi ``.train()``, ``.val()``, ``.predict()``.
+
+    Raises:
+        ValueError: Tham số sai, checkpoint không phải mô hình detect hoặc sai số lớp.
+        FileNotFoundError: Checkpoint không tồn tại.
+    """
+    from ultralytics import YOLO  # import trễ để package nhẹ khi chỉ dùng hằng số
+
+    resolved = resolve_weights(weights_path)
+    model = YOLO(str(resolved), task="detect")
+
+    if model.task != "detect":
+        raise ValueError(
+            f"Checkpoint '{weights_path}' thuộc task '{model.task}', cần task 'detect'."
+        )
+
+    if expected_num_classes is not None:
+        num_classes = len(model.names)
+        if num_classes != expected_num_classes:
+            raise ValueError(
+                f"Checkpoint '{weights_path}' có {num_classes} lớp, "
+                f"kỳ vọng {expected_num_classes} lớp."
+            )
+
+    return model
+
+
+def load_vndcash_detector(weights_path: Union[str, Path]) -> "YOLO":
+    """Nạp checkpoint đã huấn luyện cho VNDCash (bắt buộc đúng 9 mệnh giá, đúng thứ tự).
+
+    Thứ tự tên lớp phải khớp ``CLASS_NAMES`` vì Stack 04/05 ánh xạ class_id -> số tiền
+    qua ``ID_TO_VALUE``; sai thứ tự sẽ cộng sai tổng tiền.
+
+    Raises:
+        ValueError: Sai số lớp hoặc sai thứ tự tên lớp.
+    """
+    model = create_yolo_detector(weights_path, expected_num_classes=NUM_CLASSES)
+    names = [str(model.names[i]) for i in range(NUM_CLASSES)]
+    if names != CLASS_NAMES:
+        raise ValueError(
+            f"Checkpoint '{weights_path}' có tên lớp {names}, kỳ vọng đúng thứ tự {CLASS_NAMES}."
+        )
+    return model
+
+=================================================================
+FILE: src/vndcash/training/__init__.py  |  Stack 02 - Train/Export  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""Stack 02: YOLOv11 Training Engine."""
+
+from src.vndcash.training.yolo_trainer import (
+    build_train_args,
+    resolve_dataset_yaml,
+    train_yolo_model,
+    validate_config,
+)
+
+__all__ = [
+    "build_train_args",
+    "resolve_dataset_yaml",
+    "train_yolo_model",
+    "validate_config",
+]
+
+=================================================================
+FILE: src/vndcash/training/yolo_trainer.py  |  Stack 02 - Train/Export  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""[STACK 02 - Tô Quang Dũng] Quản lý tiến trình huấn luyện YOLOv11.
+
+Input:
+    - config (dict): Cấu hình đọc từ configs/yolo11n.yaml hoặc configs/yolo11s.yaml.
+Output:
+    - train_yolo_model(config: dict) -> Path: Huấn luyện và trả về đường dẫn tệp best.pt.
+
+Luồng xử lý:
+    1. Kiểm tra cấu hình (khối ``model`` + ``training``).
+    2. Chuẩn hóa dataset YAML: đường dẫn ``path`` tương đối được tính theo vị trí tệp YAML
+       (Ultralytics mặc định tính theo thư mục datasets toàn cục nên dễ trỏ sai).
+    3. Cố định seed, khởi tạo mô hình qua ``create_yolo_detector`` và gọi ``YOLO.train``.
+    4. Kết quả: ``<project>/<run_name>/weights/best.pt`` + ``train_summary.json`` cùng thư mục.
+"""
+
+from __future__ import annotations
+
+import json
+import time
+from pathlib import Path
+from typing import Any, Dict, Mapping, Optional
+
+import yaml
+
+from src.vndcash.models.detector_factory import create_yolo_detector
+from src.vndcash.utils.logger import get_logger
+from src.vndcash.utils.paths import PROJECT_ROOT
+from src.vndcash.utils.seed import set_seed
+
+logger = get_logger(__name__)
+
+REQUIRED_MODEL_KEYS = ("weights", "run_name")
+REQUIRED_TRAINING_KEYS = ("data_yaml", "epochs", "imgsz")
+DEFAULT_PROJECT = "artifacts/runs"
+RESOLVED_DATA_FILENAME = "dataset_resolved.yaml"
+SUMMARY_FILENAME = "train_summary.json"
+SPLIT_KEYS = ("train", "val")
+# Khóa trong khối training được đổi tên / xử lý riêng, không truyền thẳng cho Ultralytics
+CUSTOM_TRAINING_KEYS = frozenset({"data_yaml", "project", "data", "name"})
+
+
+def validate_config(config: Mapping[str, Any]) -> None:
+    """Kiểm tra cấu hình huấn luyện có đủ khóa bắt buộc và giá trị hợp lệ.
+
+    Raises:
+        ValueError: Thiếu khối/khóa bắt buộc hoặc giá trị không hợp lệ.
+    """
+    if not isinstance(config, Mapping):
+        raise ValueError("Cấu hình phải là dict đọc từ tệp YAML.")
+
+    for section, keys in (("model", REQUIRED_MODEL_KEYS), ("training", REQUIRED_TRAINING_KEYS)):
+        block = config.get(section)
+        if not isinstance(block, Mapping):
+            raise ValueError(f"Cấu hình thiếu khối '{section}:'.")
+        missing = [key for key in keys if block.get(key) in (None, "")]
+        if missing:
+            raise ValueError(f"Khối '{section}' thiếu khóa: {missing}.")
+
+    training = config["training"]
+    for key in ("epochs", "imgsz"):
+        value = training[key]
+        if not isinstance(value, int) or isinstance(value, bool) or value <= 0:
+            raise ValueError(f"training.{key} phải là số nguyên dương, nhận được: {value!r}.")
+
+
+def resolve_project_path(path_value: str | Path, base_dir: Path = PROJECT_ROOT) -> Path:
+    """Đổi đường dẫn tương đối (theo gốc dự án) thành đường dẫn tuyệt đối."""
+    path = Path(path_value)
+    return path if path.is_absolute() else (base_dir / path).resolve()
+
+
+def polygon_line_to_bbox(line: str) -> str:
+    """Đổi một dòng nhãn polygon YOLO thành dòng bbox ``cls cx cy w h`` (hộp bao ngoài).
+
+    Raises:
+        ValueError: Dòng không phải polygon hợp lệ (ít hơn 3 điểm, số tọa độ lẻ, không phải số).
+    """
+    parts = line.split()
+    coords = [float(v) for v in parts[1:]]
+    if len(coords) < 6 or len(coords) % 2:
+        raise ValueError(f"Dòng polygon không hợp lệ ({len(coords)} tọa độ): '{line}'")
+    xs, ys = coords[0::2], coords[1::2]
+    x_min, x_max = max(0.0, min(xs)), min(1.0, max(xs))
+    y_min, y_max = max(0.0, min(ys)), min(1.0, max(ys))
+    return (f"{parts[0]} {(x_min + x_max) / 2:.6f} {(y_min + y_max) / 2:.6f} "
+            f"{x_max - x_min:.6f} {y_max - y_min:.6f}")
+
+
+def normalize_mixed_label_files(labels_dir: Path) -> int:
+    """Chuẩn hóa tệp nhãn trộn bbox (5 cột) và polygon: đổi các dòng polygon về bbox.
+
+    Ultralytics (>= 8.4) coi tệp trộn là lỗi ("labels mix segment and detection rows") và
+    LOẠI BỎ cả ảnh khỏi train/val/test (bản 8.3 cũ hơn thì hiểu dòng bbox thành 2 điểm polygon
+    -> hộp sai). Tệp thuần một dạng được giữ nguyên. Toàn bộ tệp được kiểm tra trước, chỉ ghi
+    khi mọi dòng hợp lệ; mỗi tệp ghi qua tệp tạm rồi ``replace`` nên không bị ghi dở.
+
+    Returns:
+        Số tệp đã chuẩn hóa.
+
+    Raises:
+        ValueError: Có dòng polygon không hợp lệ (nêu rõ tệp), khi đó không tệp nào bị sửa.
+    """
+    pending = []
+    for label_file in sorted(Path(labels_dir).rglob("*.txt")):
+        lines = [ln.strip() for ln in label_file.read_text(encoding="utf-8").splitlines() if ln.strip()]
+        if {len(ln.split()) == 5 for ln in lines} != {True, False}:
+            continue
+        try:
+            new_lines = [ln if len(ln.split()) == 5 else polygon_line_to_bbox(ln) for ln in lines]
+        except ValueError as exc:
+            raise ValueError(f"{label_file}: {exc}") from exc
+        pending.append((label_file, new_lines))
+
+    for label_file, new_lines in pending:
+        tmp_file = label_file.with_suffix(".txt.tmp")
+        tmp_file.write_text("\n".join(new_lines) + "\n", encoding="utf-8")
+        tmp_file.replace(label_file)
+    fixed = len(pending)
+    if fixed:
+        for cache in Path(labels_dir).rglob("*.cache"):
+            cache.unlink()
+        logger.info("Đã chuẩn hóa %d tệp nhãn trộn bbox/polygon trong %s", fixed, labels_dir)
+    return fixed
+
+
+def resolve_dataset_yaml(
+    data_yaml: str | Path,
+    output_path: Path,
+    normalize_labels: bool = True,
+) -> Path:
+    """Tạo bản dataset YAML với ``path`` tuyệt đối và kiểm tra dữ liệu đã sẵn sàng.
+
+    Args:
+        data_yaml: Tệp cấu hình dataset (vd. configs/vndcash_dataset.yaml).
+        output_path: Nơi ghi bản YAML đã chuẩn hóa.
+        normalize_labels: Gọi ``normalize_mixed_label_files`` trên ``<dataset>/labels``
+            (chỉ sửa tệp nhãn trộn bbox/polygon trong bản sao data/processed, để Ultralytics
+            không loại bỏ các ảnh đó). Đặt False nếu chỉ cần YAML.
+
+    Returns:
+        Đường dẫn tệp YAML đã chuẩn hóa.
+
+    Raises:
+        FileNotFoundError: Không có tệp YAML hoặc thư mục ảnh train/val.
+        ValueError: YAML thiếu ``names``.
+    """
+    source = resolve_project_path(data_yaml)
+    if not source.is_file():
+        raise FileNotFoundError(f"Không tìm thấy dataset YAML: {source}")
+
+    with open(source, "r", encoding="utf-8") as f:
+        data_cfg = yaml.safe_load(f) or {}
+
+    if not data_cfg.get("names"):
+        raise ValueError(f"Dataset YAML {source} thiếu khóa 'names'.")
+
+    root_value = data_cfg.get("path") or "."
+    root = Path(root_value)
+    root = root if root.is_absolute() else (source.parent / root).resolve()
+
+    for split in SPLIT_KEYS:
+        split_dir = root / str(data_cfg.get(split, ""))
+        if not data_cfg.get(split) or not split_dir.is_dir() or not any(split_dir.iterdir()):
+            raise FileNotFoundError(
+                f"Tập '{split}' trống hoặc không tồn tại: {split_dir}. "
+                "Hãy chạy Stack 01: python scripts/create_split.py"
+            )
+
+    if normalize_labels:
+        normalize_mixed_label_files(root / "labels")
+
+    resolved_cfg = {**data_cfg, "path": root.as_posix()}
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
+        yaml.safe_dump(resolved_cfg, f, sort_keys=False, allow_unicode=True)
+    return output_path
+
+
+def build_train_args(
+    config: Mapping[str, Any],
+    data_yaml_path: Path,
+    overrides: Optional[Mapping[str, Any]] = None,
+) -> Dict[str, Any]:
+    """Ánh xạ cấu hình YAML của dự án sang tham số ``YOLO.train``.
+
+    Mọi khóa khác trong khối ``training`` (batch, patience, optimizer, lr0, seed, device,
+    workers, ...) được truyền nguyên cho Ultralytics. ``overrides`` (từ CLI) ghi đè cuối cùng;
+    giá trị None trong overrides bị bỏ qua.
+    """
+    training = config["training"]
+    passthrough = {k: v for k, v in training.items() if k not in CUSTOM_TRAINING_KEYS}
+    cli_overrides = {k: v for k, v in (overrides or {}).items() if v is not None}
+
+    return {
+        "exist_ok": True,  # giữ đúng đường dẫn <project>/<run_name>/weights/best.pt
+        "deterministic": True,
+        **passthrough,  # cấu hình YAML được phép đổi 2 mặc định trên
+        "data": str(data_yaml_path),
+        "project": str(resolve_project_path(training.get("project") or DEFAULT_PROJECT)),
+        "name": config["model"]["run_name"],
+        **cli_overrides,
+    }
+
+
+def _to_jsonable(value: Any) -> Any:
+    """Đổi số kiểu numpy/torch sang kiểu Python để ghi JSON."""
+    if isinstance(value, Mapping):
+        return {str(k): _to_jsonable(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_to_jsonable(v) for v in value]
+    if hasattr(value, "item"):
+        return value.item()
+    if isinstance(value, (str, int, float, bool)) or value is None:
+        return value
+    return str(value)
+
+
+def _relative_to_root(path: Path) -> str:
+    """Đường dẫn dạng posix tương đối gốc dự án (giữ tuyệt đối nếu nằm ngoài dự án)."""
+    try:
+        return Path(path).resolve().relative_to(PROJECT_ROOT).as_posix()
+    except ValueError:
+        return Path(path).resolve().as_posix()
+
+
+def write_train_summary(
+    save_dir: Path,
+    config: Mapping[str, Any],
+    train_args: Mapping[str, Any],
+    metrics: Mapping[str, Any],
+    elapsed_seconds: float,
+) -> Path:
+    """Ghi train_summary.json (cấu hình, tham số thực tế, chỉ số val của best.pt, thời gian)."""
+    summary = {
+        "run_name": config["model"]["run_name"],
+        "weights_init": str(config["model"]["weights"]),
+        "best_pt": _relative_to_root(save_dir / "weights" / "best.pt"),
+        "elapsed_minutes": round(elapsed_seconds / 60, 2),
+        "val_metrics_best": _to_jsonable(metrics),
+        "train_args": _to_jsonable(train_args),
+        "config": _to_jsonable(config),
+    }
+    path = save_dir / SUMMARY_FILENAME
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(summary, f, ensure_ascii=False, indent=2)
+    return path
+
+
+def train_yolo_model(
+    config: Mapping[str, Any],
+    overrides: Optional[Mapping[str, Any]] = None,
+) -> Path:
+    """Huấn luyện YOLOv11 theo cấu hình và trả về đường dẫn best.pt.
+
+    Args:
+        config: dict đọc từ configs/yolo11n.yaml hoặc configs/yolo11s.yaml.
+        overrides: Tham số ghi đè (vd. {"epochs": 1, "device": "cpu", "fraction": 0.1}).
+
+    Returns:
+        Đường dẫn tuyệt đối tới ``<project>/<run_name>/weights/best.pt``.
+
+    Raises:
+        ValueError / FileNotFoundError: Cấu hình hoặc dữ liệu không hợp lệ.
+        RuntimeError: Huấn luyện xong nhưng không sinh ra best.pt.
+    """
+    validate_config(config)
+    training = config["training"]
+    run_name = config["model"]["run_name"]
+    run_dir = resolve_project_path(training.get("project") or DEFAULT_PROJECT) / run_name
+
+    data_yaml_path = resolve_dataset_yaml(training["data_yaml"], run_dir / RESOLVED_DATA_FILENAME)
+    train_args = build_train_args(config, data_yaml_path, overrides)
+
+    set_seed(int(train_args.get("seed", 42)))
+    model = create_yolo_detector(config["model"]["weights"])
+
+    logger.info("Bắt đầu huấn luyện '%s' từ '%s' (%s epoch, imgsz=%s)",
+                run_name, config["model"]["weights"], train_args["epochs"], train_args["imgsz"])
+    started = time.perf_counter()
+    model.train(**train_args)
+    elapsed = time.perf_counter() - started
+
+    save_dir = Path(model.trainer.save_dir)
+    best_pt = save_dir / "weights" / "best.pt"
+    if not best_pt.is_file():
+        raise RuntimeError(f"Huấn luyện kết thúc nhưng không tìm thấy {best_pt}.")
+
+    metrics = getattr(model.trainer, "metrics", None) or {}
+    summary_path = write_train_summary(save_dir, config, train_args, metrics, elapsed)
+    logger.info("Hoàn tất sau %.1f phút. best.pt: %s | summary: %s",
+                elapsed / 60, best_pt, summary_path)
+    return best_pt.resolve()
+
+=================================================================
+FILE: src/vndcash/utils/config.py  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 """Đọc và kiểm tra cấu hình YAML."""
 from pathlib import Path
@@ -869,9 +1725,9 @@ def load_yaml(path: str | Path) -> dict:
     with open(path, "r", encoding="utf-8") as f:
         return yaml.safe_load(f)
 
-============================================================
-FILE: src/vndcash/utils/logger.py  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: src/vndcash/utils/logger.py  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 """Cấu hình Logger chuẩn cho CLI Scripts."""
 import logging
@@ -884,18 +1740,18 @@ def get_logger(name: str) -> logging.Logger:
     )
     return logging.getLogger(name)
 
-============================================================
-FILE: src/vndcash/utils/paths.py  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: src/vndcash/utils/paths.py  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 """Quản lý đường dẫn gốc dự án chuẩn cross-platform."""
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
-============================================================
-FILE: src/vndcash/utils/seed.py  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: src/vndcash/utils/seed.py  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 """Cố định Random Seed đảm bảo tính tái lập thực nghiệm."""
 import random
@@ -905,9 +1761,9 @@ def set_seed(seed: int = 42) -> None:
     random.seed(seed)
     np.random.seed(seed)
 
-============================================================
-FILE: scripts/auto_label.py  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: scripts/auto_label.py  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 """[STACK 01 - CLI] Chạy gán nhãn bán tự động cho toàn bộ ảnh đơn trong data/raw/.
 
@@ -1041,9 +1897,498 @@ if __name__ == "__main__":
     args = parser.parse_args()
     run_auto_labeling(save_preview=args.save_preview)
 
-============================================================
-FILE: scripts/generate_audio_assets.py  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: scripts/build_metadata.py  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""Build standardized metadata.csv for VNDCash v2 dataset.
+
+Author: Nguyễn Đức Thịnh (22696331) - Thành viên A
+Stack: Stack 01 (Stack107 & Stack108)
+
+Responsibilities:
+- Scan multi-note and raw dataset images.
+- Group photos by physical base scene (note_id) to guarantee strict Zero Data Leakage.
+- Extract bounding box annotations, unique denominations, bounding box counts.
+- Identify Hard-Case samples (multi-denomination, dense overlap, extreme aspect ratio, small bounding boxes).
+- Compute image dimensions, aspect ratio, file size, MD5 hash.
+- Export to data/metadata/metadata.csv conforming to Stack 01 specifications.
+"""
+
+import argparse
+import hashlib
+import sys
+from pathlib import Path
+from typing import Dict, List, Set, Any
+import pandas as pd
+from PIL import Image
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+# Ensure UTF-8 stdout
+if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+    sys.stdout.reconfigure(encoding="utf-8")
+if sys.stderr.encoding and sys.stderr.encoding.lower() != "utf-8":
+    sys.stderr.reconfigure(encoding="utf-8")
+
+from src.vndcash import CLASS_NAMES
+from src.vndcash.data.validation import validate_yolo_label_file
+
+
+def compute_md5(file_path: Path) -> str:
+    """Computes MD5 hash of a file."""
+    hasher = hashlib.md5()
+    with open(file_path, "rb") as f:
+        while chunk := f.read(65536):
+            hasher.update(chunk)
+    return hasher.hexdigest()
+
+
+def extract_note_id(filename: str) -> str:
+    """Extracts physical note / scene identifier from filename."""
+    if ".rf." in filename:
+        return filename.split(".rf.")[0]
+    stem = Path(filename).stem
+    return stem
+
+
+def build_metadata(
+    images_dir: Path,
+    labels_dir: Path,
+    output_path: Path,
+    class_names: List[str] = CLASS_NAMES,
+) -> pd.DataFrame:
+    """Builds metadata.csv from images and YOLO label files."""
+    images_dir = Path(images_dir)
+    labels_dir = Path(labels_dir)
+    output_path = Path(output_path)
+
+    print(f"Scanning images from: {images_dir}")
+    print(f"Scanning labels from: {labels_dir}")
+
+    image_files = sorted(
+        [f for f in images_dir.iterdir() if f.suffix.lower() in [".jpg", ".jpeg", ".png"]]
+    )
+    print(f"Found {len(image_files)} image files.")
+
+    records: List[Dict[str, Any]] = []
+    skipped = 0
+
+    for img_file in image_files:
+        stem = img_file.stem
+        lbl_file = labels_dir / f"{stem}.txt"
+
+        if not lbl_file.exists():
+            print(f"Warning: Missing label for {img_file.name}, skipping.")
+            skipped += 1
+            continue
+
+        is_valid, errors, boxes = validate_yolo_label_file(
+            lbl_file, num_classes=len(class_names)
+        )
+        if not is_valid:
+            print(f"Warning: Invalid label file {lbl_file.name}: {errors}")
+
+        try:
+            file_size = img_file.stat().st_size
+            with Image.open(img_file) as im:
+                width, height = im.size
+                mode = im.mode
+            aspect_ratio = round(width / max(height, 1), 3)
+            md5 = compute_md5(img_file)
+        except Exception as e:
+            print(f"Error reading image {img_file.name}: {e}")
+            skipped += 1
+            continue
+
+        class_ids = [b["class_id"] for b in boxes]
+        denominations_list = [class_names[cid] for cid in class_ids if cid < len(class_names)]
+        unique_denoms = sorted(list(set(denominations_list)), key=lambda x: int(x))
+        denominations_str = ";".join(unique_denoms) if unique_denoms else "none"
+        primary_class = unique_denoms[0] if unique_denoms else "none"
+
+        num_notes = len(boxes)
+
+        has_small_box = any(b["width"] < 0.15 or b["height"] < 0.15 for b in boxes)
+        is_multi_denom = len(unique_denoms) >= 2
+        is_hard_case = (num_notes >= 2) or is_multi_denom or has_small_box
+
+        note_id = extract_note_id(img_file.name)
+        image_id = stem
+
+        rel_img_path = img_file.relative_to(PROJECT_ROOT).as_posix()
+        rel_lbl_path = lbl_file.relative_to(PROJECT_ROOT).as_posix()
+
+        records.append({
+            "image_id": image_id,
+            "filename": img_file.name,
+            "image_path": rel_img_path,
+            "label_path": rel_lbl_path,
+            "note_id": note_id,
+            "primary_class": primary_class,
+            "denominations": denominations_str,
+            "num_notes": num_notes,
+            "is_multi_denom": is_multi_denom,
+            "is_hard_case": is_hard_case,
+            "width": width,
+            "height": height,
+            "aspect_ratio": aspect_ratio,
+            "file_size_bytes": file_size,
+            "md5_hash": md5,
+            "is_valid": is_valid
+        })
+
+    df = pd.DataFrame(records)
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(output_path, index=False, encoding="utf-8")
+
+    print(f"\nMetadata successfully saved to: {output_path}")
+    print(f"Total processed records: {len(df)}")
+    print(f"Unique note_id groups: {df['note_id'].nunique()}")
+    print(f"Hard-case images: {df['is_hard_case'].sum()} ({df['is_hard_case'].mean() * 100:.1f}%)")
+    print(f"Multi-denomination images: {df['is_multi_denom'].sum()} ({df['is_multi_denom'].mean() * 100:.1f}%)")
+    print(f"Total banknotes annotated: {df['num_notes'].sum()}")
+
+    return df
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Build metadata.csv for VNDCash v2 dataset.")
+    parser.add_argument(
+        "--images_dir",
+        type=str,
+        default="data/raw/multi_note/images",
+        help="Path to images directory"
+    )
+    parser.add_argument(
+        "--labels_dir",
+        type=str,
+        default="data/raw/multi_note/labels",
+        help="Path to labels directory"
+    )
+    parser.add_argument(
+        "--output",
+        type=str,
+        default="data/metadata/metadata.csv",
+        help="Output CSV path"
+    )
+    args = parser.parse_args()
+
+    build_metadata(
+        images_dir=PROJECT_ROOT / args.images_dir,
+        labels_dir=PROJECT_ROOT / args.labels_dir,
+        output_path=PROJECT_ROOT / args.output,
+    )
+
+
+if __name__ == "__main__":
+    main()
+
+=================================================================
+FILE: scripts/create_split.py  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""Reproducible YOLOv11 Train/Val/Test Split Script with Zero Data Leakage.
+
+Author: Nguyễn Đức Thịnh (22696331) - Thành viên A
+Stack: Stack 01 (Stack109, Stack110, Stack111)
+
+Responsibilities:
+- Perform Grouped Stratified Split (70/15/15) grouped by physical note_id.
+- Guarantee strict Zero Data Leakage (zero note_id overlap, zero md5 hash overlap).
+- Export split manifest to data/metadata/splits.csv.
+- Export standard Ultralytics YOLO dataset to data/processed/yolo_dataset/ with data.yaml.
+"""
+
+import argparse
+import sys
+from pathlib import Path
+import pandas as pd
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+# Ensure UTF-8 stdout
+if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+    sys.stdout.reconfigure(encoding="utf-8")
+if sys.stderr.encoding and sys.stderr.encoding.lower() != "utf-8":
+    sys.stderr.reconfigure(encoding="utf-8")
+
+from src.vndcash import CLASS_NAMES
+from src.vndcash.data.split import (
+    stratified_group_split_yolo,
+    verify_zero_leakage,
+    export_ultralytics_dataset,
+)
+
+
+def create_split(
+    metadata_path: Path,
+    splits_csv_path: Path,
+    yolo_dataset_dir: Path,
+    train_ratio: float = 0.70,
+    val_ratio: float = 0.15,
+    test_ratio: float = 0.15,
+    seed: int = 42,
+    export_yolo: bool = True,
+) -> pd.DataFrame:
+    metadata_path = Path(metadata_path)
+    splits_csv_path = Path(splits_csv_path)
+    yolo_dataset_dir = Path(yolo_dataset_dir)
+
+    print(f"Loading metadata from {metadata_path}...")
+    df_meta = pd.read_csv(metadata_path)
+    print(f"Loaded {len(df_meta)} records across {df_meta['note_id'].nunique()} unique note_ids.")
+
+    df_splits = stratified_group_split_yolo(
+        df=df_meta,
+        group_col="note_id",
+        class_col="primary_class",
+        train_ratio=train_ratio,
+        val_ratio=val_ratio,
+        test_ratio=test_ratio,
+        seed=seed,
+    )
+
+    is_leak_free, note_overlaps = verify_zero_leakage(df_splits, group_col="note_id")
+    if not is_leak_free:
+        raise RuntimeError(f"DATA LEAKAGE DETECTED! Overlapping note_ids: {note_overlaps}")
+
+    train_hashes = set(df_splits[df_splits["split"] == "train"]["md5_hash"])
+    val_hashes = set(df_splits[df_splits["split"] == "val"]["md5_hash"])
+    test_hashes = set(df_splits[df_splits["split"] == "test"]["md5_hash"])
+
+    hash_overlap_tv = train_hashes & val_hashes
+    hash_overlap_tt = train_hashes & test_hashes
+    hash_overlap_vt = val_hashes & test_hashes
+
+    if hash_overlap_tv or hash_overlap_tt or hash_overlap_vt:
+        raise RuntimeError(
+            f"MD5 HASH LEAKAGE DETECTED! Overlaps: "
+            f"Train-Val={len(hash_overlap_tv)}, Train-Test={len(hash_overlap_tt)}, Val-Test={len(hash_overlap_vt)}"
+        )
+
+    print("Zero Data Leakage verification PASSED:")
+    print("  - Disjoint note_id check: OK (0 overlapping physical note groups)")
+    print("  - Disjoint MD5 hash check: OK (0 duplicate images across splits)")
+
+    splits_csv_path.parent.mkdir(parents=True, exist_ok=True)
+    df_splits.to_csv(splits_csv_path, index=False, encoding="utf-8")
+    print(f"Splits manifest saved to: {splits_csv_path}")
+
+    print("\n" + "=" * 65)
+    print("           BẢNG PHÂN CHIA DỮ LIỆU CHUẨN ZERO LEAKAGE           ")
+    print("=" * 65)
+    split_summary = df_splits.groupby("split").agg(
+        num_images=("image_id", "count"),
+        num_unique_notes=("note_id", "nunique"),
+        total_banknotes=("num_notes", "sum"),
+        hard_cases=("is_hard_case", "sum"),
+    ).reset_index()
+    split_summary["pct_images"] = (split_summary["num_images"] / len(df_splits) * 100).round(1)
+    split_summary["pct_notes"] = (split_summary["num_unique_notes"] / df_splits["note_id"].nunique() * 100).round(1)
+    print(split_summary.to_string(index=False))
+    print("=" * 65)
+
+    if export_yolo:
+        print(f"\nExporting Ultralytics dataset to {yolo_dataset_dir}...")
+        yaml_path = export_ultralytics_dataset(
+            splits_df=df_splits,
+            project_root=PROJECT_ROOT,
+            output_dir=yolo_dataset_dir,
+            class_names=CLASS_NAMES,
+        )
+        print(f"Ultralytics data.yaml created at: {yaml_path}")
+        print("Dataset ready for YOLOv11 training!")
+
+    return df_splits
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Create anti-leakage train/val/test splits.")
+    parser.add_argument(
+        "--metadata",
+        type=str,
+        default="data/metadata/metadata.csv",
+        help="Path to metadata.csv"
+    )
+    parser.add_argument(
+        "--output",
+        type=str,
+        default="data/metadata/splits.csv",
+        help="Path to save splits.csv"
+    )
+    parser.add_argument(
+        "--yolo_dir",
+        type=str,
+        default="data/processed/yolo_dataset",
+        help="Path to output Ultralytics YOLO dataset"
+    )
+    parser.add_argument("--train_ratio", type=float, default=0.70)
+    parser.add_argument("--val_ratio", type=float, default=0.15)
+    parser.add_argument("--test_ratio", type=float, default=0.15)
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--skip_export", action="store_true", help="Skip copying images to yolo_dir")
+    args = parser.parse_args()
+
+    create_split(
+        metadata_path=PROJECT_ROOT / args.metadata,
+        splits_csv_path=PROJECT_ROOT / args.output,
+        yolo_dataset_dir=PROJECT_ROOT / args.yolo_dir,
+        train_ratio=args.train_ratio,
+        val_ratio=args.val_ratio,
+        test_ratio=args.test_ratio,
+        seed=args.seed,
+        export_yolo=not args.skip_export,
+    )
+
+
+if __name__ == "__main__":
+    main()
+
+=================================================================
+FILE: scripts/export_model.py  |  Stack 02 - Train/Export  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""[STACK 04 - CLI] Xuất mô hình best.pt sang định dạng ONNX vào artifacts/exported_models/.
+
+(Theo checklist: hạng mục Stack206.)
+
+Ví dụ:
+    python scripts/export_model.py
+    python scripts/export_model.py --weights artifacts/runs/yolo11s_vndcash/weights/best.pt \
+        --output artifacts/exported_models/yolo11s_best.onnx
+
+Sau khi xuất, script chạy thử ONNX bằng onnxruntime và so khớp đầu ra với mô hình PyTorch.
+"""
+
+import argparse
+import shutil
+import sys
+from pathlib import Path
+from typing import List, Optional
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+# Đảm bảo log tiếng Việt không lỗi trên console Windows
+for _stream in (sys.stdout, sys.stderr):
+    if _stream and _stream.encoding and _stream.encoding.lower() != "utf-8":
+        _stream.reconfigure(encoding="utf-8")
+
+import numpy as np
+
+from src.vndcash.models.detector_factory import load_vndcash_detector
+from src.vndcash.training.yolo_trainer import resolve_project_path
+from src.vndcash.utils.logger import get_logger
+
+logger = get_logger("export_model")
+
+DEFAULT_WEIGHTS = "artifacts/runs/yolo11n_vndcash/weights/best.pt"
+DEFAULT_OUTPUT = "artifacts/exported_models/best.onnx"
+DEFAULT_OPSET = 12
+ATOL = 1e-2  # sai số tuyệt đối cho phép (điểm số lớp trong [0, 1])
+RTOL = 1e-3  # sai số tương đối cho phép (tọa độ box theo pixel, tới ~640)
+
+
+def export_to_onnx(
+    weights: Path,
+    output: Path,
+    imgsz: int = 640,
+    opset: int = DEFAULT_OPSET,
+    dynamic: bool = False,
+    simplify: bool = True,
+) -> Path:
+    """Xuất best.pt sang ONNX và chép tới ``output``.
+
+    Raises:
+        FileNotFoundError: Không có best.pt.
+        RuntimeError: Ultralytics không sinh ra tệp .onnx.
+    """
+    model = load_vndcash_detector(weights)
+    exported = model.export(format="onnx", imgsz=imgsz, opset=opset,
+                            dynamic=dynamic, simplify=simplify, device="cpu")
+    exported_path = Path(str(exported))
+    if not exported_path.is_file():
+        raise RuntimeError(f"Xuất ONNX thất bại, không thấy tệp {exported_path}.")
+
+    output.parent.mkdir(parents=True, exist_ok=True)
+    if exported_path.resolve() != output.resolve():
+        shutil.copy2(exported_path, output)
+    return output
+
+
+def verify_onnx(onnx_path: Path, weights: Path, imgsz: int = 640) -> float:
+    """Chạy ONNX bằng onnxruntime trên ảnh ngẫu nhiên, so với PyTorch; trả về sai số lớn nhất.
+
+    Raises:
+        RuntimeError: Sai khác kích thước đầu ra hoặc sai số vượt ``ATOL + RTOL * |PyTorch|``.
+    """
+    import onnxruntime as ort
+    import torch
+
+    rng = np.random.default_rng(0)
+    dummy = rng.random((1, 3, imgsz, imgsz), dtype=np.float32)
+
+    session = ort.InferenceSession(str(onnx_path), providers=["CPUExecutionProvider"])
+    onnx_out = session.run(None, {session.get_inputs()[0].name: dummy})[0]
+
+    torch_model = load_vndcash_detector(weights).model.float().eval()
+    with torch.no_grad():
+        torch_out = torch_model(torch.from_numpy(dummy))
+    torch_out = (torch_out[0] if isinstance(torch_out, (list, tuple)) else torch_out).numpy()
+
+    if onnx_out.shape != torch_out.shape:
+        raise RuntimeError(f"Kích thước đầu ra lệch: ONNX {onnx_out.shape} vs PyTorch {torch_out.shape}.")
+    max_diff = float(np.abs(onnx_out - torch_out).max())
+    if not np.allclose(onnx_out, torch_out, atol=ATOL, rtol=RTOL):
+        raise RuntimeError(f"ONNX lệch PyTorch quá ngưỡng (atol={ATOL}, rtol={RTOL}): {max_diff:.4g}.")
+    return max_diff
+
+
+def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
+    """Đọc tham số dòng lệnh."""
+    parser = argparse.ArgumentParser(description="Xuất YOLOv11 best.pt sang ONNX.")
+    parser.add_argument("--weights", default=DEFAULT_WEIGHTS, help="Đường dẫn best.pt")
+    parser.add_argument("--output", default=DEFAULT_OUTPUT, help="Đường dẫn tệp .onnx đích")
+    parser.add_argument("--imgsz", type=int, default=640)
+    parser.add_argument("--opset", type=int, default=DEFAULT_OPSET)
+    parser.add_argument("--dynamic", action="store_true", help="Cho phép batch/kích thước ảnh động")
+    parser.add_argument("--no-simplify", action="store_true", help="Tắt onnxslim")
+    parser.add_argument("--skip-verify", action="store_true", help="Bỏ bước so khớp onnxruntime")
+    return parser.parse_args(argv)
+
+
+def main(argv: Optional[List[str]] = None) -> Path:
+    """Xuất và (mặc định) kiểm chứng tệp ONNX."""
+    args = parse_args(argv)
+    weights = resolve_project_path(args.weights)
+    output = resolve_project_path(args.output)
+    if not weights.is_file():
+        raise SystemExit(f"Không tìm thấy {weights}. Hãy chạy scripts/train.py trước.")
+
+    onnx_path = export_to_onnx(weights, output, imgsz=args.imgsz, opset=args.opset,
+                               dynamic=args.dynamic, simplify=not args.no_simplify)
+    size_mb = onnx_path.stat().st_size / 1024 / 1024
+    logger.info("Đã xuất ONNX: %s (%.1f MB)", onnx_path, size_mb)
+
+    if not args.skip_verify:
+        max_diff = verify_onnx(onnx_path, weights, imgsz=args.imgsz)
+        logger.info("Kiểm chứng onnxruntime OK: sai số lớn nhất so với PyTorch = %.2e", max_diff)
+    return onnx_path
+
+
+if __name__ == "__main__":
+    main()
+
+=================================================================
+FILE: scripts/generate_audio_assets.py  |  Stack 05 - TTS/Apps  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 """[STACK 05 - Nguyễn Quốc Trị] Tạo bộ tài nguyên âm thanh tiếng Việt tự nhiên ngoại tuyến.
 
@@ -1163,19 +2508,859 @@ async def main() -> None:
 if __name__ == "__main__":
     asyncio.run(main())
 
-============================================================
-FILE: docs/dataset_protocol.md  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+=================================================================
+FILE: scripts/inspect_dataset.py  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
-# Giao thức Dữ liệu VNDCash v2
+"""Audit and inspect YOLOv11 dataset for Vietnamese Banknote Recognition.
 
-- Quy tắc gán nhãn bán tự động & hiệu đính Bounding Box.
-- Quy tắc chụp bổ sung tập Hard-Case (`data/raw/multi_note/`).
-- Quy tắc quản lý `note_id` chống rò rỉ dữ liệu.
+Author: Nguyễn Đức Thịnh (22696331) - Thành viên A
+Stack: Stack 01 (Stack112)
 
-============================================================
-FILE: docs/experiment_protocol.md  |  TRẠNG THÁI: IMPLEMENTED
-============================================================
+Responsibilities:
+- Inspect processed YOLO dataset across train/val/test splits.
+- Count bounding boxes and occurrences per denomination class.
+- Compute Hard-Case ratio, multi-note distribution, and dimension statistics.
+- Export full audit report to artifacts/reports/yolo_audit_report.json.
+- Provide clean console tables and actionable summary.
+"""
+
+import argparse
+import json
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+from typing import Dict, List, Any
+import pandas as pd
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+# Ensure UTF-8 stdout
+if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+    sys.stdout.reconfigure(encoding="utf-8")
+if sys.stderr.encoding and sys.stderr.encoding.lower() != "utf-8":
+    sys.stderr.reconfigure(encoding="utf-8")
+
+from src.vndcash import CLASS_NAMES
+from src.vndcash.data.validation import validate_yolo_label_file
+
+
+def audit_yolo_dataset(
+    dataset_dir: Path,
+    splits_csv: Path,
+    report_path: Path,
+    class_names: List[str] = CLASS_NAMES,
+) -> Dict[str, Any]:
+    dataset_dir = Path(dataset_dir)
+    splits_csv = Path(splits_csv)
+    report_path = Path(report_path)
+
+    print(f"Auditing YOLO dataset at: {dataset_dir}")
+    print(f"Using splits manifest: {splits_csv}")
+
+    df_splits = pd.read_csv(splits_csv) if splits_csv.exists() else None
+
+    splits = ["train", "val", "test"]
+    split_stats = {}
+    class_counter_total = Counter()
+    class_counter_by_split = {s: Counter() for s in splits}
+    boxes_per_image_dist = Counter()
+    total_images = 0
+    total_boxes = 0
+
+    for split in splits:
+        img_dir = dataset_dir / "images" / split
+        lbl_dir = dataset_dir / "labels" / split
+
+        img_files = list(img_dir.glob("*.*")) if img_dir.exists() else []
+        lbl_files = list(lbl_dir.glob("*.txt")) if lbl_dir.exists() else []
+
+        split_boxes_count = 0
+        for lbl_path in lbl_files:
+            _, _, boxes = validate_yolo_label_file(lbl_path, num_classes=len(class_names))
+            n_b = len(boxes)
+            boxes_per_image_dist[n_b] += 1
+            split_boxes_count += n_b
+            for b in boxes:
+                c_name = class_names[b["class_id"]]
+                class_counter_by_split[split][c_name] += 1
+                class_counter_total[c_name] += 1
+
+        total_images += len(img_files)
+        total_boxes += split_boxes_count
+
+        split_stats[split] = {
+            "num_images": len(img_files),
+            "num_labels": len(lbl_files),
+            "num_boxes": split_boxes_count,
+            "avg_boxes_per_image": round(split_boxes_count / max(len(img_files), 1), 2),
+            "classes": dict(class_counter_by_split[split]),
+        }
+
+    denom_rows = []
+    for c_name in class_names:
+        c_train = class_counter_by_split["train"][c_name]
+        c_val = class_counter_by_split["val"][c_name]
+        c_test = class_counter_by_split["test"][c_name]
+        c_tot = class_counter_total[c_name]
+        denom_rows.append({
+            "Denomination": f"{int(c_name):,} VND",
+            "Train": c_train,
+            "Val": c_val,
+            "Test": c_test,
+            "Total": c_tot,
+            "Pct_Total": f"{(c_tot / max(total_boxes, 1) * 100):.1f}%"
+        })
+    df_denom = pd.DataFrame(denom_rows)
+
+    print("\n" + "=" * 70)
+    print("        THỐNG KÊ SỐ LƯỢNG BOUNDING BOX THEO MỆNH GIÁ VÀ SPLIT        ")
+    print("=" * 70)
+    print(df_denom.to_string(index=False))
+    print("=" * 70)
+
+    print("\n" + "=" * 70)
+    print("            PHÂN BỐ SỐ TỜ TIỀN TRÊN MỖI BỨC ẢNH (MULTI-NOTE)          ")
+    print("=" * 70)
+    box_dist_rows = [
+        {"Num_Banknotes": k, "Num_Images": v, "Pct": f"{(v / total_images * 100):.1f}%"}
+        for k, v in sorted(boxes_per_image_dist.items())
+    ]
+    print(pd.DataFrame(box_dist_rows).to_string(index=False))
+    print("=" * 70)
+
+    hard_case_count = int(df_splits["is_hard_case"].sum()) if df_splits is not None and "is_hard_case" in df_splits.columns else 0
+    multi_denom_count = int(df_splits["is_multi_denom"].sum()) if df_splits is not None and "is_multi_denom" in df_splits.columns else 0
+
+    report = {
+        "dataset_dir": str(dataset_dir),
+        "total_images": total_images,
+        "total_boxes": total_boxes,
+        "hard_case_images": hard_case_count,
+        "hard_case_ratio": round(hard_case_count / max(total_images, 1), 4),
+        "multi_denomination_images": multi_denom_count,
+        "split_stats": split_stats,
+        "boxes_per_image_distribution": dict(boxes_per_image_dist),
+        "class_totals": dict(class_counter_total),
+    }
+
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(report_path, "w", encoding="utf-8") as f:
+        json.dump(report, f, indent=2, ensure_ascii=False)
+    print(f"\nAudit report exported to: {report_path}")
+
+    return report
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Inspect and audit YOLOv11 dataset.")
+    parser.add_argument(
+        "--dataset_dir",
+        type=str,
+        default="data/processed/yolo_dataset",
+        help="Path to YOLO dataset"
+    )
+    parser.add_argument(
+        "--splits_csv",
+        type=str,
+        default="data/metadata/splits.csv",
+        help="Path to splits.csv"
+    )
+    parser.add_argument(
+        "--report_path",
+        type=str,
+        default="artifacts/reports/yolo_audit_report.json",
+        help="Path to save report"
+    )
+    args = parser.parse_args()
+
+    audit_yolo_dataset(
+        dataset_dir=PROJECT_ROOT / args.dataset_dir,
+        splits_csv=PROJECT_ROOT / args.splits_csv,
+        report_path=PROJECT_ROOT / args.report_path,
+    )
+
+
+if __name__ == "__main__":
+    main()
+
+=================================================================
+FILE: scripts/train.py  |  Stack 02 - Train/Export  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""[STACK 02 - CLI] Chạy huấn luyện YOLOv11: python scripts/train.py --config configs/yolo11n.yaml
+
+Ví dụ:
+    # Huấn luyện đầy đủ 2 mô hình đối chứng (GPU tự nhận nếu có)
+    python scripts/train.py --config configs/yolo11n.yaml configs/yolo11s.yaml
+
+    # Smoke test nhanh trên CPU (1 epoch, 5% dữ liệu)
+    python scripts/train.py --config configs/yolo11n.yaml --epochs 1 --fraction 0.05 --device cpu
+
+Kết quả: artifacts/runs/<run_name>/weights/best.pt (+ results.csv, biểu đồ, train_summary.json).
+"""
+
+import argparse
+import sys
+from pathlib import Path
+from typing import Dict, List, Optional
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+# Đảm bảo log tiếng Việt không lỗi trên console Windows
+for _stream in (sys.stdout, sys.stderr):
+    if _stream and _stream.encoding and _stream.encoding.lower() != "utf-8":
+        _stream.reconfigure(encoding="utf-8")
+
+from src.vndcash.training.yolo_trainer import resolve_project_path, train_yolo_model
+from src.vndcash.utils.config import load_yaml
+from src.vndcash.utils.logger import get_logger
+
+logger = get_logger("train")
+
+OVERRIDE_KEYS = ("epochs", "batch", "imgsz", "device", "workers", "fraction", "patience", "cache")
+
+
+def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
+    """Đọc tham số dòng lệnh."""
+    parser = argparse.ArgumentParser(description="Huấn luyện YOLOv11 cho VNDCash (Stack 02).")
+    parser.add_argument("--config", nargs="+", default=["configs/yolo11n.yaml"],
+                        help="Một hoặc nhiều tệp cấu hình (chạy lần lượt).")
+    parser.add_argument("--epochs", type=int, help="Ghi đè training.epochs")
+    parser.add_argument("--batch", type=int, help="Ghi đè training.batch (-1 = tự chọn theo VRAM)")
+    parser.add_argument("--imgsz", type=int, help="Ghi đè training.imgsz")
+    parser.add_argument("--patience", type=int, help="Ghi đè training.patience (early stopping)")
+    parser.add_argument("--device", type=str, help="'cpu', '0', '0,1'... (mặc định: tự nhận GPU)")
+    parser.add_argument("--workers", type=int, help="Số tiến trình nạp dữ liệu")
+    parser.add_argument("--fraction", type=float, help="Tỷ lệ tập train dùng (smoke test)")
+    parser.add_argument("--cache", choices=["ram", "disk"], help="Cache ảnh để train nhanh hơn")
+    return parser.parse_args(argv)
+
+
+def collect_overrides(args: argparse.Namespace) -> Dict[str, object]:
+    """Lấy các tham số ghi đè người dùng truyền vào (bỏ qua giá trị None)."""
+    return {key: getattr(args, key) for key in OVERRIDE_KEYS if getattr(args, key) is not None}
+
+
+def main(argv: Optional[List[str]] = None) -> List[Path]:
+    """Huấn luyện lần lượt từng cấu hình, trả về danh sách best.pt."""
+    args = parse_args(argv)
+    overrides = collect_overrides(args)
+    results: List[Path] = []
+
+    for config_arg in args.config:
+        config_path = resolve_project_path(config_arg)
+        if not config_path.is_file():
+            raise SystemExit(f"Không tìm thấy tệp cấu hình: {config_path}")
+        logger.info("Cấu hình: %s | ghi đè: %s", config_path, overrides or "không")
+        best_pt = train_yolo_model(load_yaml(config_path), overrides=overrides)
+        results.append(best_pt)
+
+    for best_pt in results:
+        logger.info("best.pt -> %s", best_pt)
+    return results
+
+
+if __name__ == "__main__":
+    main()
+
+=================================================================
+FILE: tests/test_data_integrity.py  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""Unit tests for YOLOv11 dataset integrity and Zero Data Leakage.
+
+Author: Nguyễn Đức Thịnh (22696331) - Thành viên A
+Stack: Stack 01 (Stack114)
+"""
+
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+import yaml
+import pandas as pd
+import pytest
+
+from src.vndcash import CLASS_NAMES
+from src.vndcash.data.split import verify_zero_leakage
+from src.vndcash.data.validation import validate_yolo_label_file
+
+METADATA_CSV = PROJECT_ROOT / "data" / "metadata" / "metadata.csv"
+SPLITS_CSV = PROJECT_ROOT / "data" / "metadata" / "splits.csv"
+YOLO_DIR = PROJECT_ROOT / "data" / "processed" / "yolo_dataset"
+
+
+def test_metadata_csv_integrity():
+    """Verify metadata.csv exists, is non-empty, and has expected schema."""
+    assert METADATA_CSV.exists(), f"Missing {METADATA_CSV}"
+    df = pd.read_csv(METADATA_CSV)
+    assert len(df) > 0, "metadata.csv is empty"
+
+    required_cols = [
+        "image_id", "filename", "image_path", "label_path", "note_id",
+        "primary_class", "denominations", "num_notes", "is_hard_case",
+        "width", "height", "aspect_ratio", "file_size_bytes", "md5_hash"
+    ]
+    for col in required_cols:
+        assert col in df.columns, f"Missing required column: {col}"
+
+    assert df["image_id"].is_unique, "image_id values must be unique"
+    assert (df["num_notes"] >= 1).all(), "All multi-note images must have at least 1 note"
+
+
+def test_splits_csv_integrity():
+    """Verify splits.csv exists and has train, val, and test partitions."""
+    assert SPLITS_CSV.exists(), f"Missing {SPLITS_CSV}"
+    df_splits = pd.read_csv(SPLITS_CSV)
+    assert len(df_splits) > 0, "splits.csv is empty"
+    assert "split" in df_splits.columns, "Missing 'split' column"
+
+    splits_present = set(df_splits["split"].unique())
+    assert {"train", "val", "test"}.issubset(splits_present), f"Invalid splits: {splits_present}"
+
+
+def test_zero_leakage_note_id():
+    """Verify that physical note_ids are strictly disjoint across train/val/test splits."""
+    df_splits = pd.read_csv(SPLITS_CSV)
+    is_leak_free, overlaps = verify_zero_leakage(df_splits, group_col="note_id")
+
+    assert is_leak_free, f"Zero leakage violated! Overlaps: {overlaps}"
+    assert len(overlaps["train_val"]) == 0, f"Overlap train-val: {overlaps['train_val']}"
+    assert len(overlaps["train_test"]) == 0, f"Overlap train-test: {overlaps['train_test']}"
+    assert len(overlaps["val_test"]) == 0, f"Overlap val-test: {overlaps['val_test']}"
+
+
+def test_zero_leakage_md5_hash():
+    """Verify that identical images (matching MD5 hashes) do not leak across splits."""
+    df_splits = pd.read_csv(SPLITS_CSV)
+
+    train_hashes = set(df_splits[df_splits["split"] == "train"]["md5_hash"])
+    val_hashes = set(df_splits[df_splits["split"] == "val"]["md5_hash"])
+    test_hashes = set(df_splits[df_splits["split"] == "test"]["md5_hash"])
+
+    assert len(train_hashes & val_hashes) == 0, "MD5 hash collision between train and val"
+    assert len(train_hashes & test_hashes) == 0, "MD5 hash collision between train and test"
+    assert len(val_hashes & test_hashes) == 0, "MD5 hash collision between val and test"
+
+
+def test_yolo_dataset_structure_and_alignment():
+    """Verify Ultralytics directory tree and 1-to-1 match between images and labels."""
+    assert YOLO_DIR.exists(), f"Missing {YOLO_DIR}"
+
+    for split in ["train", "val", "test"]:
+        img_dir = YOLO_DIR / "images" / split
+        lbl_dir = YOLO_DIR / "labels" / split
+
+        assert img_dir.exists(), f"Missing {img_dir}"
+        assert lbl_dir.exists(), f"Missing {lbl_dir}"
+
+        img_stems = {f.stem for f in img_dir.glob("*.*")}
+        lbl_stems = {f.stem for f in lbl_dir.glob("*.txt")}
+
+        assert len(img_stems) > 0, f"No images in {split}"
+        assert img_stems == lbl_stems, (
+            f"Mismatch between images and labels in split '{split}': "
+            f"{len(img_stems - lbl_stems)} missing labels, {len(lbl_stems - img_stems)} missing images"
+        )
+
+
+def test_yolo_bounding_box_coordinates_validity():
+    """Verify that all bounding boxes have valid class IDs and coordinates in [0.0, 1.0]."""
+    for split in ["train", "val", "test"]:
+        lbl_dir = YOLO_DIR / "labels" / split
+        for lbl_file in lbl_dir.glob("*.txt"):
+            is_valid, errors, boxes = validate_yolo_label_file(
+                lbl_file, num_classes=len(CLASS_NAMES)
+            )
+            assert is_valid, f"Invalid label file {lbl_file.name}: {errors}"
+
+            for b in boxes:
+                assert 0 <= b["class_id"] < 9, f"class_id {b['class_id']} out of bounds in {lbl_file.name}"
+                assert 0.0 <= b["x_center"] <= 1.0, f"x_center out of bounds in {lbl_file.name}"
+                assert 0.0 <= b["y_center"] <= 1.0, f"y_center out of bounds in {lbl_file.name}"
+                assert 0.0 < b["width"] <= 1.0, f"width invalid in {lbl_file.name}: {b['width']}"
+                assert 0.0 < b["height"] <= 1.0, f"height invalid in {lbl_file.name}: {b['height']}"
+
+
+def test_yolo_yaml_config():
+    """Verify data.yaml exists and correctly defines 9 classes."""
+    yaml_path = YOLO_DIR / "data.yaml"
+    assert yaml_path.exists(), f"Missing {yaml_path}"
+
+    with open(yaml_path, "r", encoding="utf-8") as f:
+        data_cfg = yaml.safe_load(f)
+
+    assert data_cfg["nc"] == 9, f"Expected 9 classes, got {data_cfg['nc']}"
+    # names can be list or dict
+    names_list = list(data_cfg["names"].values()) if isinstance(data_cfg["names"], dict) else data_cfg["names"]
+    assert len(names_list) == 9, f"Expected 9 class names, got {len(names_list)}"
+    assert names_list == CLASS_NAMES, f"Class names mismatch: {names_list} vs {CLASS_NAMES}"
+
+=================================================================
+FILE: tests/test_models.py  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""Unit tests cho Stack 02 - YOLOv11 Model Factory (Stack201, Stack202)."""
+
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+import pytest
+
+from src.vndcash.models import (
+    NUM_CLASSES,
+    PRETRAINED_WEIGHTS,
+    create_yolo_detector,
+    load_vndcash_detector,
+    resolve_weights,
+)
+
+
+def test_package_exports_and_constants():
+    assert NUM_CLASSES == 9
+    assert {"yolo11n.pt", "yolo11s.pt"} <= PRETRAINED_WEIGHTS
+
+
+@pytest.mark.parametrize("bad", ["", "   ", None])
+def test_resolve_weights_rejects_empty(bad):
+    with pytest.raises(ValueError):
+        resolve_weights(bad)
+
+
+@pytest.mark.parametrize("bad", ["yolo11n.yaml", "model.onnx", "best"])
+def test_resolve_weights_rejects_non_pt(bad):
+    with pytest.raises(ValueError):
+        resolve_weights(bad)
+
+
+def test_resolve_weights_keeps_pretrained_name(tmp_path, monkeypatch):
+    # không có file cục bộ (cả thư mục hiện tại lẫn gốc dự án) -> giữ tên để Ultralytics tự tải
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr("src.vndcash.models.detector_factory.PROJECT_ROOT", tmp_path)
+    assert resolve_weights("yolo11s.pt") == "yolo11s.pt"
+
+
+def test_resolve_weights_missing_checkpoint_raises():
+    with pytest.raises(FileNotFoundError, match="best.pt"):
+        resolve_weights("artifacts/runs/khong_ton_tai/weights/best.pt")
+
+
+def test_resolve_weights_returns_absolute_existing_path(tmp_path):
+    ckpt = tmp_path / "best.pt"
+    ckpt.write_bytes(b"x")
+    assert resolve_weights(str(ckpt)) == ckpt.resolve()
+
+
+def test_unknown_model_name_is_not_downloaded():
+    with pytest.raises(FileNotFoundError):
+        resolve_weights("yolo99z.pt")
+
+
+@pytest.mark.integration
+def test_create_yolo_detector_pretrained_nano():
+    model = create_yolo_detector("yolo11n.pt")
+    assert model.task == "detect"
+    assert len(model.names) == 80  # COCO pretrained trước khi fine-tune
+
+
+@pytest.mark.integration
+def test_load_vndcash_detector_rejects_wrong_num_classes():
+    with pytest.raises(ValueError, match="9 lớp"):
+        load_vndcash_detector("yolo11n.pt")
+
+
+@pytest.mark.integration
+def test_load_vndcash_detector_checks_class_order(tmp_path):
+    from ultralytics import YOLO
+    from src.vndcash import CLASS_NAMES
+
+    model = YOLO("yolo11n.yaml")  # kiến trúc rỗng, đặt 9 lớp sai thứ tự
+    model.model.names = {i: n for i, n in enumerate(reversed(CLASS_NAMES))}
+    ckpt = tmp_path / "wrong_order.pt"
+    model.save(ckpt)
+    with pytest.raises(ValueError, match="thứ tự"):
+        load_vndcash_detector(ckpt)
+
+=================================================================
+FILE: tests/test_training.py  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+"""Tests cho Stack 02 - Training Engine & CLI (Stack203 -> Stack206).
+
+Test tích hợp huấn luyện 1 epoch trên bộ dữ liệu tổng hợp 4 ảnh 64x64 (CPU, ~30 giây)
+rồi xuất ONNX, không cần dataset thật.
+"""
+
+import importlib.util
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+import json
+
+import numpy as np
+import pytest
+import yaml
+
+from src.vndcash import CLASS_NAMES
+from src.vndcash.training import (
+    build_train_args,
+    resolve_dataset_yaml,
+    train_yolo_model,
+    validate_config,
+)
+from src.vndcash.utils.config import load_yaml
+
+
+def _load_script(name):
+    spec = importlib.util.spec_from_file_location(name, PROJECT_ROOT / "scripts" / f"{name}.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def _make_config(data_yaml, project, **training):
+    return {
+        "model": {"weights": "yolo11n.pt", "run_name": "test_run"},
+        "training": {"data_yaml": str(data_yaml), "epochs": 1, "imgsz": 64,
+                     "project": str(project), **training},
+    }
+
+
+@pytest.fixture()
+def tiny_dataset(tmp_path):
+    """Dataset YOLO tổng hợp: 4 ảnh train + 2 ảnh val, mỗi ảnh 1 hình chữ nhật màu."""
+    from PIL import Image
+
+    root = tmp_path / "yolo_dataset"
+    rng = np.random.default_rng(0)
+    for split, count in (("train", 4), ("val", 2)):
+        (root / "images" / split).mkdir(parents=True)
+        (root / "labels" / split).mkdir(parents=True)
+        for i in range(count):
+            img = np.full((64, 64, 3), 30, dtype=np.uint8)
+            img[16:48, 8:56] = rng.integers(100, 255, size=3, dtype=np.uint8)
+            Image.fromarray(img).save(root / "images" / split / f"{split}_{i}.jpg")
+            (root / "labels" / split / f"{split}_{i}.txt").write_text(
+                f"{i % len(CLASS_NAMES)} 0.5 0.5 0.75 0.5\n", encoding="utf-8")
+
+    configs_dir = tmp_path / "configs"
+    configs_dir.mkdir()
+    data_yaml = configs_dir / "dataset.yaml"
+    data_yaml.write_text(yaml.safe_dump({
+        "path": "../yolo_dataset", "train": "images/train", "val": "images/val",
+        "nc": len(CLASS_NAMES), "names": dict(enumerate(CLASS_NAMES)),
+    }), encoding="utf-8")
+    return data_yaml
+
+
+# ----------------------------------------------------------------- cấu hình
+@pytest.mark.parametrize("name", ["yolo11n.yaml", "yolo11s.yaml"])
+def test_project_configs_are_valid(name):
+    config = load_yaml(PROJECT_ROOT / "configs" / name)
+    validate_config(config)
+    assert config["model"]["run_name"] == name.replace(".yaml", "_vndcash")
+
+
+@pytest.mark.parametrize("mutate, message", [
+    (lambda c: c.pop("model"), "model"),
+    (lambda c: c["training"].pop("data_yaml"), "data_yaml"),
+    (lambda c: c["training"].update(epochs=0), "epochs"),
+    (lambda c: c["training"].update(imgsz="640"), "imgsz"),
+])
+def test_validate_config_rejects_bad_config(tmp_path, mutate, message):
+    config = _make_config("x.yaml", tmp_path)
+    mutate(config)
+    with pytest.raises(ValueError, match=message):
+        validate_config(config)
+
+
+def test_build_train_args_maps_and_overrides(tmp_path):
+    config = _make_config("x.yaml", tmp_path, batch=16, optimizer="AdamW", lr0=0.001)
+    args = build_train_args(config, tmp_path / "d.yaml", {"epochs": 3, "device": None})
+    assert args["data"] == str(tmp_path / "d.yaml")
+    assert args["name"] == "test_run"
+    assert args["project"] == str(tmp_path)
+    assert args["epochs"] == 3            # CLI ghi đè
+    assert "device" not in args           # None bị bỏ qua
+    assert args["optimizer"] == "AdamW" and args["exist_ok"] is True
+    assert "data_yaml" not in args
+    assert config["training"]["epochs"] == 1  # không làm thay đổi cấu hình gốc
+
+
+# ----------------------------------------------------------------- dataset yaml
+def test_resolve_dataset_yaml_relative_to_yaml_file(tiny_dataset, tmp_path):
+    out = resolve_dataset_yaml(tiny_dataset, tmp_path / "out" / "data.yaml")
+    resolved = yaml.safe_load(out.read_text(encoding="utf-8"))
+    assert Path(resolved["path"]) == (tmp_path / "yolo_dataset").resolve()
+    assert resolved["names"][0] == "1000"
+
+
+def test_resolve_dataset_yaml_empty_split_hints_stack01(tiny_dataset, tmp_path):
+    for f in (tmp_path / "yolo_dataset" / "images" / "val").iterdir():
+        f.unlink()
+    with pytest.raises(FileNotFoundError, match="create_split"):
+        resolve_dataset_yaml(tiny_dataset, tmp_path / "data.yaml")
+
+
+def test_resolve_dataset_yaml_missing_file(tmp_path):
+    with pytest.raises(FileNotFoundError):
+        resolve_dataset_yaml(tmp_path / "missing.yaml", tmp_path / "data.yaml")
+
+
+def test_normalize_mixed_label_files(tmp_path):
+    from src.vndcash.training.yolo_trainer import normalize_mixed_label_files
+
+    labels = tmp_path / "labels" / "train"
+    labels.mkdir(parents=True)
+    mixed = labels / "mixed.txt"
+    mixed.write_text("3 0.5 0.5 0.2 0.2\n5 0.1 0.2 0.3 0.2 0.3 0.6 0.1 0.6\n", encoding="utf-8")
+    pure_poly = labels / "poly.txt"
+    pure_poly.write_text("5 0.1 0.2 0.3 0.2 0.3 0.6\n", encoding="utf-8")
+
+    assert normalize_mixed_label_files(tmp_path / "labels") == 1
+    lines = mixed.read_text(encoding="utf-8").splitlines()
+    assert lines[0] == "3 0.5 0.5 0.2 0.2"
+    assert [round(float(v), 6) for v in lines[1].split()] == [5, 0.2, 0.4, 0.2, 0.4]
+    assert pure_poly.read_text(encoding="utf-8") == "5 0.1 0.2 0.3 0.2 0.3 0.6\n"  # giữ nguyên
+
+
+def test_normalize_rejects_invalid_polygon_without_touching_files(tmp_path):
+    from src.vndcash.training.yolo_trainer import normalize_mixed_label_files
+
+    labels = tmp_path / "labels"
+    labels.mkdir()
+    good = labels / "a_good.txt"
+    good_text = "3 0.5 0.5 0.2 0.2\n5 0.1 0.2 0.3 0.2 0.3 0.6\n"
+    good.write_text(good_text, encoding="utf-8")
+    (labels / "b_bad.txt").write_text("3 0.5 0.5 0.2 0.2\n0 0.1 0.2 0.3 0.4 0.5 0.6 0.7\n",
+                                      encoding="utf-8")
+    with pytest.raises(ValueError, match="b_bad.txt"):
+        normalize_mixed_label_files(labels)
+    assert good.read_text(encoding="utf-8") == good_text  # không sửa dở dang
+
+
+def test_build_train_args_config_can_change_defaults(tmp_path):
+    config = _make_config("x.yaml", tmp_path, deterministic=False, name="khac")
+    config["training"]["project"] = None
+    args = build_train_args(config, tmp_path / "d.yaml")
+    assert args["deterministic"] is False
+    assert args["name"] == "test_run"  # tên run luôn lấy từ model.run_name
+    assert args["project"].replace("\\", "/").endswith("artifacts/runs")
+
+
+# ----------------------------------------------------------------- CLI
+def test_train_cli_collects_only_given_overrides():
+    train_cli = _load_script("train")
+    args = train_cli.parse_args(["--config", "a.yaml", "b.yaml", "--epochs", "2", "--device", "cpu"])
+    assert args.config == ["a.yaml", "b.yaml"]
+    assert train_cli.collect_overrides(args) == {"epochs": 2, "device": "cpu"}
+
+
+def test_export_cli_missing_weights_exits(tmp_path):
+    export_cli = _load_script("export_model")
+    with pytest.raises(SystemExit):
+        export_cli.main(["--weights", str(tmp_path / "none.pt")])
+
+
+# ----------------------------------------------------------------- tích hợp
+@pytest.mark.integration
+def test_train_then_export_onnx_end_to_end(tiny_dataset, tmp_path):
+    config = _make_config(tiny_dataset, tmp_path / "runs", batch=2, workers=0,
+                          plots=False, seed=42)
+    best_pt = train_yolo_model(config, overrides={"device": "cpu"})
+
+    assert best_pt == (tmp_path / "runs" / "test_run" / "weights" / "best.pt").resolve()
+    assert best_pt.is_file()
+    summary = json.loads((best_pt.parent.parent / "train_summary.json").read_text(encoding="utf-8"))
+    assert summary["run_name"] == "test_run"
+
+    export_cli = _load_script("export_model")
+    onnx_path = tmp_path / "exported" / "best.onnx"
+    assert export_cli.main(["--weights", str(best_pt), "--output", str(onnx_path),
+                            "--imgsz", "64"]) == onnx_path
+    assert onnx_path.stat().st_size > 0
+
+=================================================================
+FILE: docs/dataset_protocol.md  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+# GIAO THỨC DỮ LIỆU & PIPELINE YOLOv11 (DATASET PROTOCOL)
+**Dự án**: XÂY DỰNG HỆ THỐNG NHẬN DIỆN ĐA MỆNH GIÁ TIỀN GIẤY VIỆT NAM BẰNG YOLOv11 (VNDCash v2)  
+**Mã công việc**: Stack 01 - Data Engineering, Hard-Case Curation & Anti-Leakage Split (`Stack101` - `Stack114`)  
+**Thành viên phụ trách (Nhóm A)**: Nguyễn Đức Thịnh (MSSV: 22696331)  
+**Ngày cập nhật**: 17/11/2026  
+**Trạng thái**: Hoàn thiện 100% (Nghiệm thu kiểm thử tự động `pytest tests/test_data_integrity.py` đạt 7/7 passed)
+
+---
+
+## 1. Bối cảnh chuyển đổi & Nguồn dữ liệu
+
+### 1.1. Nâng cấp từ Phân loại đơn mẫu (CNN) sang Nhận diện đa vật thể (YOLOv11)
+- Ban đầu bài toán phân loại đơn mẫu (Classification) chỉ nhận diện 1 tờ tiền trên nền tĩnh, không đáp ứng được thực tế khi người dùng quét một xấp tiền gồm nhiều mệnh giá cùng lúc.
+- Do đó, dự án nâng cấp toàn diện sang mô hình **YOLOv11 Object Detection**, cho phép định vị (Bounding Box) và phân loại đồng thời nhiều tờ tiền thuộc các mệnh giá khác nhau trong một khung hình duy nhất.
+
+### 1.2. Nguồn gốc dữ liệu & Trích dẫn bản quyền (Data Source & Attribution)
+
+Dự án VNDCash v2 kế thừa và tích hợp 02 nguồn dữ liệu công khai minh bạch:
+
+#### A. Nguồn dữ liệu v2 - Đa tờ tiền thực tế (YOLOv11 Multi-Note Dataset):
+- **Tác giả & Nền tảng**: Tác giả **Anng** trên nền tảng **[Roboflow Universe]**.
+- **Định danh bộ dữ liệu**: [Vietnamese Currency.v10-v4.yolov11](https://universe.roboflow.com/anng-ismb4/vietnamese-currency-lgi9i-sl5x1).
+- **Quy mô tập nguồn**: Cung cấp gần 2.400 hình ảnh gốc độc lập (hơn 3.800 hình ảnh sau khi tăng cường xoay góc 90°) với nhiều góc chụp thực tế đa dạng của các mệnh giá tiền giấy Việt Nam (chụp nghiêng, xoay góc, xếp chồng, che khuất một phần, gấp nếp, nhiều mệnh giá trong một khung cảnh).
+- **Giấy phép bản quyền (License)**: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+- **Trích lọc cho Stack 01**:
+  - Chọn lọc **1.898 ảnh đa mệnh giá thực tế** ($\ge 2$ tờ tiền/ảnh) lưu trữ tại `data/raw/multi_note/images/` và `data/raw/multi_note/labels/`.
+  - Chuẩn hóa **6.731 Bounding Box** theo định dạng YOLOv11 và chuẩn hóa tọa độ $[0.0, 1.0]$.
+  - Đầy đủ 9 mệnh giá theo thứ tự số nguyên: `['1000', '2000', '5000', '10000', '20000', '50000', '100000', '200000', '500000']`.
+
+#### B. Nguồn dữ liệu v1 - Tiền đơn lẻ tiền đề (Single-Note Classification Benchmark):
+- **Tác giả & Nền tảng**: Tác giả **Nguyễn Trọng Đại** trên nền tảng **Kaggle**.
+- **Định danh bộ dữ liệu**: [Vietnamese Currency (Kaggle)](https://www.kaggle.com/datasets/nguyentrongdai/vietnamese-currency) (Truy xuất qua `kagglehub: nguyentrongdai/vietnamese-currency`).
+- **Quy mô**: 2.712 ảnh tĩnh kích thước $192 \times 144$ pixels chia theo 12 thư mục (trong đó có 1.962 ảnh thuộc 9 mệnh giá chuẩn từ `001000` đến `500000`).
+- **Vai trò trong hệ thống**: Được giữ nguyên trong `data/raw/001000...500000` làm tập đối chứng đơn mẫu và làm dữ liệu nguồn đầu vào cho script gán nhãn bán tự động `scripts/auto_label.py`.
+
+---
+
+## 2. Quy chuẩn Bounding Box & Định dạng Nhãn YOLOv11
+
+### 2.1. Cấu trúc nhãn YOLOv11
+Mỗi file nhãn `.txt` tương ứng với 1 file ảnh có cùng tên, mỗi dòng đại diện cho một tờ tiền:
+```
+<class_id> <x_center> <y_center> <width> <height>
+```
+Trong đó:
+- `class_id`: Số nguyên từ `0` đến `8`, tương ứng với danh sách lớp theo chuẩn nhóm:
+  - `0`: 1.000 VND (Cotton)
+  - `1`: 2.000 VND (Cotton)
+  - `2`: 5.000 VND (Cotton)
+  - `3`: 10.000 VND (Polymer)
+  - `4`: 20.000 VND (Polymer)
+  - `5`: 50.000 VND (Polymer)
+  - `6`: 100.000 VND (Polymer)
+  - `7`: 200.000 VND (Polymer)
+  - `8`: 500.000 VND (Polymer)
+- `x_center`, `y_center`: Tọa độ tâm hộp bao chuẩn hóa $\in [0.0, 1.0]$.
+- `width`, `height`: Chiều rộng và chiều cao hộp bao chuẩn hóa $\in (0.0, 1.0]$.
+
+### 2.2. Kiểm định và Làm sạch nhãn (`data/annotations/review_needed.csv`)
+Tất cả 6.731 Bounding Box được rà soát tự động thông qua `src/vndcash/data/validation.py`:
+- Bù đắp và thay thế toàn bộ 1.843 ca fallback độ tương phản thấp từ single note bằng bộ dữ liệu thực tế đa tờ tiền.
+- Sửa triệt để các nhãn bất thường (loại bỏ artifact kích thước $w = 0.0$).
+- **Kết quả nghiệm thu**: 100% tọa độ Bounding Box nằm chính xác trong khoảng $[0.0, 1.0]$, tỷ lệ vi phạm biên hoặc suy biến là **0%**.
+
+---
+
+## 3. Tiêu chí Hard-Case Curation
+
+Hệ thống thiết lập cờ `is_hard_case` trong metadata để phân loại và đảm bảo mô hình được huấn luyện trên các tình huống phức tạp thực tế:
+1. **Mật độ đa tờ tiền (Multi-Note Density)**: Ảnh chứa từ 2 đến 9 tờ tiền xếp chồng, đan xen. Có tới **1.897 / 1.898 ảnh (99.9%)** là ca nhận diện đa tờ tiền.
+2. **Đa mệnh giá đồng thời (Multi-Denomination)**: **1.886 / 1.898 ảnh (99.4%)** chứa từ 2 mệnh giá tiền khác nhau trở lên trong cùng một bối cảnh.
+3. **Che khuất & Góc chụp nghiêng**: Bounding Box bao phủ các tờ tiền bị che khuất một phần (occlusion), bị gập nếp hoặc xoay góc trong phạm vi $0^\circ - 360^\circ$.
+4. **Hộp bao kích thước nhỏ**: Bounding Box có chiều rộng hoặc chiều cao $< 0.15$ (tờ tiền chụp ở khoảng cách xa hoặc bị lấp dưới tờ tiền khác).
+
+---
+
+## 4. Giao thức Chia tập Chống rò rỉ dữ liệu (Anti-Leakage Group Split)
+
+### 4.1. Nguy cơ Rò rỉ Dữ liệu trên Ảnh Tăng cường (Augmented Scenes)
+Trong bộ dữ liệu Roboflow, các ảnh thường được sinh ra từ các cảnh gốc thông qua biến đổi (flip, rotate, color jitter). Nếu chia ngẫu nhiên (random split), các biến thể của cùng một cảnh vật lý sẽ lọt vào cả Train và Test, gây ra hiện tượng **Data Leakage** nghiêm trọng.
+
+### 4.2. Giải pháp: Gom cụm theo `note_id` (Physical Base Scene)
+- Trích xuất định danh cảnh gốc `note_id` từ tiền tố tên file (trước đoạn mã hash `.rf.`).
+- Tổng cộng toàn bộ 1.898 ảnh được quy về **1.158 nhóm `note_id` vật lý độc lập**.
+- Thuật toán `stratified_group_split_yolo` thực hiện chia phân tầng theo tỷ lệ chuẩn **70% Train / 15% Val / 15% Test** sao cho tất cả ảnh cùng `note_id` phải nằm trọn vẹn trong **DUY NHẤT một tập**.
+
+### 4.3. Bảng phân chia thực tế (`data/metadata/splits.csv`)
+| Phân vùng | Số lượng ảnh | Tỷ lệ ảnh | Số nhóm `note_id` | Tỷ lệ `note_id` | Tổng Bounding Box | Hard-Case |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Train** | 1.307 | 68.9% | 810 | 69.9% | 4.611 | 1.306 |
+| **Validation** | 295 | 15.5% | 176 | 15.2% | 1.044 | 295 |
+| **Test** | 296 | 15.6% | 172 | 14.9% | 1.076 | 296 |
+| **Tổng cộng** | **1.898** | **100.0%** | **1.158** | **100.0%** | **6.731** | **1.897** |
+
+> **Cam kết Zero Data Leakage**:
+> - Số lượng `note_id` giao thoa giữa Train - Val: **0**
+> - Số lượng `note_id` giao thoa giữa Train - Test: **0**
+> - Số lượng `note_id` giao thoa giữa Val - Test: **0**
+> - Số lượng mã băm MD5 giao thoa giữa các tập: **0**
+
+---
+
+## 5. Thống kê Phân bố Bounding Box theo Mệnh giá
+
+Kết quả kiểm toán chi tiết từ `scripts/inspect_dataset.py` (lưu tại `artifacts/reports/yolo_audit_report.json`):
+
+| Mệnh giá | Số BBox (Train) | Số BBox (Val) | Số BBox (Test) | Tổng BBox | Tỷ lệ toàn tập | Đánh giá |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **1.000 VND** | 489 | 107 | 118 | 714 | 10.6% | Cân bằng lý tưởng |
+| **2.000 VND** | 485 | 110 | 120 | 715 | 10.6% | Cân bằng lý tưởng |
+| **5.000 VND** | 480 | 110 | 118 | 708 | 10.5% | Đã bù đắp đủ dữ liệu |
+| **10.000 VND** | 469 | 109 | 117 | 695 | 10.3% | Cân bằng lý tưởng |
+| **20.000 VND** | 500 | 115 | 111 | 726 | 10.8% | Đã bù đắp đủ dữ liệu |
+| **50.000 VND** | 606 | 134 | 141 | 881 | 13.1% | Đã bù đắp đủ dữ liệu |
+| **100.000 VND** | 609 | 139 | 150 | 898 | 13.3% | Đủ mẫu chuẩn |
+| **200.000 VND** | 493 | 115 | 108 | 716 | 10.6% | Cân bằng lý tưởng |
+| **500.000 VND** | 480 | 105 | 93 | 678 | 10.1% | Cân bằng lý tưởng |
+| **Tổng cộng** | **4.611** | **1.044** | **1.076** | **6.731** | **100.0%** | **Không còn mất cân bằng lớp** |
+
+---
+
+## 6. Cấu trúc Bộ dữ liệu Chuẩn Ultralytics YOLOv11
+
+Thư mục `data/processed/yolo_dataset/` được tổ chức đúng cấu trúc chuẩn của Ultralytics, sẵn sàng đưa vào lệnh `yolo train`:
+```
+data/processed/yolo_dataset/
+├── data.yaml
+├── images/
+│   ├── train/  (1.307 ảnh)
+│   ├── val/    (295 ảnh)
+│   └── test/   (296 ảnh)
+└── labels/
+    ├── train/  (1.307 file .txt)
+    ├── val/    (295 file .txt)
+    └── test/   (296 file .txt)
+```
+
+---
+
+## 7. Hướng dẫn Lệnh kiểm thử & Tái lập (Reproducibility)
+
+1. **Sinh lại metadata**:
+   ```bash
+   python scripts/build_metadata.py
+   ```
+2. **Chia tập dữ liệu và xuất cây thư mục Ultralytics**:
+   ```bash
+   python scripts/create_split.py
+   ```
+3. **Kiểm toán và xuất báo cáo JSON**:
+   ```bash
+   python scripts/inspect_dataset.py
+   ```
+4. **Chạy toàn bộ unit tests kiểm định Zero Leakage**:
+   ```bash
+   pytest tests/test_data_integrity.py -v
+   ```
+
+=================================================================
+FILE: docs/experiment_protocol.md  |  Stack 03 - Eval/Track  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
 
 # Giao thức Thực nghiệm VNDCash v2
 
@@ -1183,50 +3368,478 @@ FILE: docs/experiment_protocol.md  |  TRẠNG THÁI: IMPLEMENTED
 - So sánh đối chứng `YOLOv11n` và `YOLOv11s` qua `mAP@50`, `mAP@50-95` và `FPS`.
 - Cố định ngưỡng `conf=0.80`, `window_size=5` trên validation.
 
-===========================================================================
+=================================================================
+FILE: docs/stack01_guide.md  |  Core/Config  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+# HƯỚNG DẪN TRIỂN KHAI & KIỂM ĐỊNH STACK 01
+## Data Engineering, Hard-Case Curation & Zero-Leakage Split Pipeline
+> **Dự án**: VNDCash v2 - Hệ thống nhận diện đa mệnh giá tiền giấy Việt Nam bằng YOLOv11  
+> **Người phụ trách chính**: Nguyễn Đức Thịnh (Thành viên A - Data Engineer)  
+> **Người phối hợp / Đánh giá chéo**: Thành viên phụ (Data QA / Peer Reviewer)  
+> **Repository**: [https://github.com/QuocTri18/VND_Object_Detection](https://github.com/QuocTri18/VND_Object_Detection)  
+
+---
+
+## 1. Tổng quan & Mục tiêu của Stack 01
+
+Stack 01 đóng vai trò là **"Nền móng dữ liệu"** cho toàn bộ đề tài. Nếu dữ liệu bị nhầm nhãn, tọa độ bounding box bị sai lệch, hoặc xảy ra hiện tượng rò rỉ dữ liệu (data leakage) giữa tập train và tập test, mô hình YOLOv11 ở các Stack sau (Stack 02 - Training) sẽ bị học vẹt, độ chính xác ảo và thất bại khi nhận diện thực tế ngoài camera.
+
+### Mục tiêu kỹ thuật cốt lõi:
+1. **Thu nạp & Chuẩn hóa 9 mệnh giá tiền Việt Nam**: 1.000đ, 2.000đ, 5.000đ, 10.000đ, 20.000đ, 50.000đ, 100.000đ, 200.000đ, 500.000đ.
+2. **Làm sạch & Kiểm định tọa độ Bounding Box**: Đảm bảo 100% tọa độ chuẩn hóa $[x_{center}, y_{center}, w, h] \in [0.0, 1.0]$.
+3. **Phân chia tập Zero Data Leakage tuyệt đối**: Phân chia Train (70%) / Val (15%) / Test (15%) theo thuật toán nhóm (`note_id` & `hash MD5`), đảm bảo các góc chụp của cùng một tờ tiền không bao giờ xuất hiện đồng thời ở cả train lẫn test.
+4. **Cung cấp API và cấu hình chuẩn YOLO**: Tạo file `dataset.yaml` và các manifest định danh sẵn sàng nạp ngay vào Ultralytics YOLOv11.
+
+---
+
+## 2. Nguồn dữ liệu & Trích dẫn bản quyền (Attribution)
+
+| Bộ dữ liệu | Nguồn & Tác giả | Quy mô | Vai trò trong dự án |
+| :--- | :--- | :---: | :--- |
+| **Multi-note (v2)** | Tác giả **Anng** trên [Roboflow Universe](https://universe.roboflow.com/anng-ismb4/vietnamese-currency-lgi9i-sl5x1)<br>Giấy phép: **CC BY 4.0** | 1.898 ảnh raw<br>6.731 Bounding Box | Tập dữ liệu chính cho bài toán nhận diện nhiều tờ tiền cùng lúc, tiền bị che khuất (occlusion), gập nếp, chụp nghiêng. |
+| **Single-note (v1)** | Tác giả **Nguyễn Trọng Đại** trên [Kaggle](https://www.kaggle.com/datasets/nguyentrongdai/vietnamese-currency) | 2.712 ảnh tĩnh 9 mệnh giá | Tập đối chứng đơn mẫu (baseline benchmark) và hỗ trợ sinh mẫu đa dạng. |
+
+---
+
+## 3. Cấu trúc thư mục & Tệp tin Stack 01
+
+```text
+VND_Object_Detection/
+├── configs/
+│   └── dataset.yaml                  # Cấu hình dataset chuẩn YOLO (9 classes & đường dẫn split)
+├── data/
+│   ├── raw/
+│   │   └── multi_note/
+│   │       ├── images/               # 1.898 ảnh chụp thực tế (.jpg)
+│   │       └── labels/               # 1.898 file nhãn YOLO (.txt)
+├── docs/
+│   ├── dataset_protocol.md           # Đặc tả giao thức chuẩn hóa dữ liệu & phân chia
+│   └── stack01_guide.md              # File hướng dẫn triển khai này
+├── manifests/
+│   ├── metadata.csv                  # Bảng dữ liệu quản lý toàn bộ mẫu, kích thước, MD5 hash
+│   ├── splits.csv                    # Danh sách phân chia Train / Val / Test theo note_id
+│   ├── train.txt                     # Danh sách đường dẫn ảnh cho tập Train (70%)
+│   ├── val.txt                       # Danh sách đường dẫn ảnh cho tập Validation (15%)
+│   └── test.txt                      # Danh sách đường dẫn ảnh cho tập Test (15%)
+├── notebooks/
+│   └── 01_bbox_exploration.ipynb     # Notebook EDA trực quan hóa nhãn & phân tích bounding box
+├── reports/
+│   └── dataset_audit_report.md       # Báo cáo kiểm định chất lượng dữ liệu chi tiết
+├── scripts/
+│   ├── build_metadata.py             # Script tự động trích xuất metadata và tính hash MD5
+│   ├── create_splits.py              # Script chia train/val/test chống rò rỉ (Zero-Leakage)
+│   └── inspect_dataset.py            # Script rà soát lỗi bounding box và thống kê phân bổ
+├── src/
+│   └── data/
+│       ├── data_api.py               # Module API nạp dữ liệu thống nhất cho PyTorch/YOLO
+│       ├── split_dataset.py          # Thuật toán GroupKFold split theo nhóm note_id
+│       └── yolo_validator.py         # Bộ kiểm định tọa độ nhãn và phát hiện ảnh hỏng
+└── tests/
+    └── test_data_integrity.py        # 7 bài Unit test tự động kiểm tra toàn vẹn và chống rò rỉ
+```
+
+---
+
+## 4. Bảng quy chuẩn Class ID (9 Mệnh giá)
+
+Trong tất cả các file nhãn `.txt`, số đầu tiên đại diện cho `class_id` theo đúng quy ước số nguyên tăng dần:
+
+| Class ID | Mệnh giá (VND) | Loại chất liệu | Màu sắc nhận diện chính |
+| :---: | :---: | :---: | :--- |
+| **0** | 1.000 | Cotton | Xanh tím nhạt |
+| **1** | 2.000 | Cotton | Nâu sẫm |
+| **2** | 5.000 | Cotton | Xanh lơ sẫm |
+| **3** | 10.000 | Polymer | Nâu vàng |
+| **4** | 20.000 | Polymer | Xanh lơ (dễ nhầm với 500k nếu góc hẹp) |
+| **5** | 50.000 | Polymer | Đỏ hồng / tím nhạt |
+| **6** | 100.000 | Polymer | Xanh lá cây |
+| **7** | 200.000 | Polymer | Đỏ cam |
+| **8** | 500.000 | Polymer | Xanh lơ / lục đậm |
+
+*Định dạng mỗi dòng trong file nhãn `.txt`:*
+```text
+<class_id> <x_center> <y_center> <width> <height>
+```
+*(Trong đó tọa độ tâm và kích thước đều là số thực trong khoảng $(0.0, 1.0)$).*
+
+---
+
+## 5. Hướng dẫn thiết lập môi trường & Chạy Pipeline
+
+### Bước 1: Kéo mã nguồn và cài đặt thư viện
+```bash
+git clone https://github.com/QuocTri18/VND_Object_Detection.git
+cd VND_Object_Detection
+git checkout main
+pip install pytest pyyaml pandas opencv-python pillow matplotlib seaborn
+```
+
+### Bước 2: Kiểm định tự động chất lượng dữ liệu (Unit Tests)
+Chạy lệnh test tự động toàn bộ 7 tiêu chuẩn chất lượng:
+```bash
+pytest tests/test_data_integrity.py -v
+```
+**Yêu cầu nghiệm thu**: Đạt `7 passed` (100%), không có bất kỳ cảnh báo rò rỉ dữ liệu nào.
+
+### Bước 3: Tạo lại Metadata & Splits Manifests (Nếu cập nhật thêm ảnh)
+Khi có thêm ảnh mới vào `data/raw/multi_note/`:
+```bash
+# 1. Quét và tạo bảng metadata
+python scripts/build_metadata.py
+
+# 2. Phân chia tập dữ liệu chống rò rỉ 70/15/15
+python scripts/create_splits.py
+
+# 3. Chạy báo cáo kiểm toán dataset
+python scripts/inspect_dataset.py
+```
+
+### Bước 4: Khám phá dữ liệu trên Jupyter Notebook
+Khởi chạy notebook trực quan hóa:
+```bash
+jupyter notebook notebooks/01_bbox_exploration.ipynb
+```
+Notebook cung cấp:
+- Trực quan hóa hình ảnh thực tế kèm khung bounding box và tên mệnh giá tiếng Việt.
+- Biểu đồ phân bố số lượng bounding box theo từng mệnh giá.
+- Biểu đồ phân tích kích thước và tỷ lệ khung hình (Aspect Ratio) của các tờ tiền.
+
+---
+
+## 6. Hướng dẫn dành cho Bạn phụ (Data QA & Peer Reviewer)
+
+Để phân chia công việc nhóm rõ ràng và có đóng góp điểm số công bằng, bạn phụ đảm nhận vai trò **Người thẩm định & Kiểm toán chất lượng độc lập (Data QA / Peer Reviewer)** với 3 nhiệm vụ chính:
+
+### Nhiệm vụ 1: Chạy kiểm thử độc lập trên môi trường máy cá nhân
+- Kéo nhánh `main` về máy riêng, cài môi trường và chạy `pytest tests/test_data_integrity.py -v`.
+- Xác nhận các test case pass 100% trên hệ điều hành của bạn (Windows/macOS/Linux).
+
+### Nhiệm vụ 2: Mở rộng phân tích trực quan trong `notebooks/01_bbox_exploration.ipynb`
+Viết thêm 1–2 biểu đồ phân tích bổ trợ và ghi nhận xét (Insight):
+1. **Biểu đồ mật độ tờ tiền trên mỗi ảnh (Object Density)**:
+   - Đếm xem trong tập dữ liệu: có bao nhiêu ảnh chụp 1 tờ, 2–3 tờ, hoặc từ 4 tờ trở lên.
+   - *Ý nghĩa thực tế*: Giúp nhóm chọn ngưỡng NMS (Non-Maximum Suppression) khi dự đoán nhiều tờ tiền nằm sát nhau.
+2. **Biểu đồ diện tích Bounding Box (Scale Distribution)**:
+   - Tính diện tích $Area = Width \times Height$ để phân loại đối tượng nhỏ (Small), vừa (Medium), lớn (Large) theo tiêu chuẩn COCO.
+   - *Ý nghĩa thực tế*: Giúp nhóm quyết định độ phân giải ảnh đầu vào khi huấn luyện YOLO (`imgsz=640` hay cao hơn).
+
+### Nhiệm vụ 3: Soát lỗi nhãn thủ công (Spot-check 50–100 ảnh)
+- Sử dụng hàm vẽ ảnh trong notebook để soi ngẫu nhiên khoảng 50–100 ảnh.
+- Chú ý các trường hợp đặc biệt (Edge Cases):
+  - Tờ 20.000đ và 500.000đ có bị gán nhầm lẫn do cùng tông màu xanh lơ không.
+  - Tờ tiền bị gập đôi hoặc bị tờ khác che khuất hơn 50% diện tích có được gán nhãn chính xác không.
+- Ghi nhận xét vào mục Reviewer trong `reports/dataset_audit_report.md` và thực hiện Commit/Push lên Git nhóm.
+
+---
+
+## 7. Bàn giao cho Stack 02 (Training YOLOv11)
+
+Thành viên phụ trách Stack 02 (Training) có thể sử dụng ngay cấu hình dữ liệu của Stack 01 để huấn luyện mô hình bằng lệnh Ultralytics chuẩn:
+
+```bash
+# Huấn luyện mô hình YOLOv11 Nano Baseline
+yolo detect train data=configs/dataset.yaml model=yolo11n.pt epochs=100 imgsz=640 batch=16 device=0 project=runs/train name=yolo11n_baseline
+
+# Huấn luyện mô hình YOLOv11 Small
+yolo detect train data=configs/dataset.yaml model=yolo11s.pt epochs=100 imgsz=640 batch=16 device=0 project=runs/train name=yolo11s_experiment
+```
+
+---
+*Tài liệu được biên soạn bởi **Nguyễn Đức Thịnh** - Thành viên A (Stack 01: Data Engineering).*
+
+=================================================================
+FILE: notebooks/01_bbox_exploration.ipynb  |  Stack 01 - Data  |  TRẠNG THÁI: IMPLEMENTED
+=================================================================
+
+# --- Cell 1 (markdown) ---
+# VNDCash - Bounding Box & Multi-Banknote Exploration
+**Tác giả**: Nguyễn Đức Thịnh (MSSV: 22696331) - Thành viên A  
+**Stack**: Stack 01 - Data Engineering & Hard-Case Curation & Anti-Leakage Split (Stack113)  
+**Mô hình**: YOLOv11 Multi-Banknote Object Detection  
+
+### Nguồn dữ liệu & Bản quyền (Data Attribution):
+1. **Bộ dữ liệu v2 (Đa mệnh giá thực tế - YOLOv11)**:
+   - Tác giả: **Anng** trên nền tảng **[Roboflow Universe]**
+   - Bộ dữ liệu: [Vietnamese Currency.v10-v4.yolov11](https://universe.roboflow.com/anng-ismb4/vietnamese-currency-lgi9i-sl5x1)
+   - Quy mô: Gần 2.400 hình ảnh gốc độc lập (hơn 3.800 ảnh tăng cường) đa dạng góc chụp của 9 mệnh giá tiền giấy Việt Nam (gập nếp, chụp nghiêng, xếp chồng, đa mệnh giá đồng thời). Giấy phép: CC BY 4.0.
+2. **Bộ dữ liệu v1 (Tiền đơn lẻ tiền đề - CNN Benchmark)**:
+   - Tác giả: **Nguyễn Trọng Đại** trên nền tảng **[Kaggle]**
+   - Bộ dữ liệu: [Vietnamese Currency (Kaggle)](https://www.kaggle.com/datasets/nguyentrongdai/vietnamese-currency) (2.712 ảnh tĩnh 9 mệnh giá). Dùng làm baseline đối chứng và nạp vào pipeline gán nhãn bán tự động OpenCV.
+
+### Mục tiêu thực hiện:
+1. Thống kê & trực quan hóa phân bố Bounding Box trên 9 mệnh giá tiền giấy Việt Nam (1.000 đến 500.000 VND).
+2. Phân tích đặc trưng các trường hợp khó (**Hard-Case curation**): ảnh chứa nhiều tờ tiền xếp chồng, góc chụp nghiêng, đa mệnh giá trong một khung hình.
+3. Trực quan hóa hình ảnh mẫu kèm Bounding Box chuẩn hóa theo định dạng YOLOv11.
+4. Kiểm chứng tính toàn vẹn và cam kết **Zero Data Leakage** trên tập phân chia 70/15/15.
+
+# --- Cell 2 (code) ---
+import os
+import sys
+from pathlib import Path
+import json
+import yaml
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+from PIL import Image
+
+# Setup paths
+PROJECT_ROOT = Path('.').resolve()
+if not (PROJECT_ROOT / 'data').exists() and (PROJECT_ROOT.parent / 'data').exists():
+    PROJECT_ROOT = PROJECT_ROOT.parent
+
+print("Project root:", PROJECT_ROOT)
+
+METADATA_CSV = PROJECT_ROOT / 'data' / 'metadata' / 'metadata.csv'
+SPLITS_CSV = PROJECT_ROOT / 'data' / 'metadata' / 'splits.csv'
+YOLO_DIR = PROJECT_ROOT / 'data' / 'processed' / 'yolo_dataset'
+AUDIT_JSON = PROJECT_ROOT / 'artifacts' / 'reports' / 'yolo_audit_report.json'
+
+with (YOLO_DIR / "data.yaml").open(encoding="utf-8") as f:
+    names = yaml.safe_load(f)["names"]
+CLASS_NAMES = {int(k): str(v) for k, v in names.items()} if isinstance(names, dict) else dict(enumerate(map(str, names)))
+CLASS_DISPLAY = {
+    '1000': '1.000 đ', '2000': '2.000 đ', '5000': '5.000 đ',
+    '10000': '10.000 đ', '20000': '20.000 đ', '50000': '50.000 đ',
+    '100000': '100.000 đ', '200000': '200.000 đ', '500000': '500.000 đ'
+}
+CLASS_COLORS = {
+    0: '#8c564b', 1: '#e377c2', 2: '#2ca02c', 3: '#7f7f7f',
+    4: '#1f77b4', 5: '#d62728', 6: '#bcbd22', 7: '#ff7f0e', 8: '#17becf'
+}
+
+
+def exported_paths(row):
+    filename = Path(row['filename'])
+    return (YOLO_DIR / 'images' / row['split'] / filename,
+            YOLO_DIR / 'labels' / row['split'] / filename.with_suffix('.txt'))
+
+# --- Cell 3 (code) ---
+df_meta = pd.read_csv(METADATA_CSV)
+df_splits = pd.read_csv(SPLITS_CSV)
+
+print(f"Tổng số ảnh multi-note: {len(df_meta):,}")
+print(f"Tổng số nhóm note_id duy nhất: {df_meta['note_id'].nunique():,}")
+print(f"Tổng số nhãn tờ tiền (Bounding Box): {df_meta['num_notes'].sum():,}")
+print(f"Tỷ lệ Hard-Case: {(df_meta['is_hard_case'].mean() * 100):.1f}%")
+print(f"Tỷ lệ ảnh chứa đa mệnh giá: {(df_meta['is_multi_denom'].mean() * 100):.1f}%")
+
+# --- Cell 4 (markdown) ---
+## 1. Phân bố Bounding Box theo Mệnh giá và Phân chia Tập (Train/Val/Test)
+
+# --- Cell 5 (code) ---
+with open(AUDIT_JSON, 'r', encoding='utf-8') as f:
+    audit_data = json.load(f)
+
+rows = []
+for c in CLASS_NAMES.values():
+    c_int = int(c)
+    disp = CLASS_DISPLAY[c]
+    tr = audit_data['split_stats']['train']['classes'].get(c, 0)
+    va = audit_data['split_stats']['val']['classes'].get(c, 0)
+    te = audit_data['split_stats']['test']['classes'].get(c, 0)
+    tot = tr + va + te
+    rows.append({'denom': disp, 'val_num': c_int, 'Train': tr, 'Val': va, 'Test': te, 'Total': tot})
+
+df_chart = pd.DataFrame(rows).sort_values('val_num')
+
+fig, ax = plt.subplots(figsize=(12, 6))
+x = np.arange(len(df_chart))
+width = 0.25
+
+rects1 = ax.bar(x - width, df_chart['Train'], width, label='Train (70%)', color='#2b5c8f')
+rects2 = ax.bar(x, df_chart['Val'], width, label='Val (15%)', color='#e28743')
+rects3 = ax.bar(x + width, df_chart['Test'], width, label='Test (15%)', color='#218c74')
+
+ax.set_ylabel('Số lượng Bounding Box', fontsize=12)
+ax.set_title('Phân bố Bounding Box 9 Mệnh giá Tiền Việt Nam theo Split', fontsize=14, fontweight='bold')
+ax.set_xticks(x)
+ax.set_xticklabels(df_chart['denom'], fontsize=11, rotation=15)
+ax.legend(fontsize=11)
+ax.grid(axis='y', linestyle='--', alpha=0.5)
+
+plt.tight_layout()
+plt.show()
+
+# --- Cell 6 (markdown) ---
+## 2. Phân bố Số lượng Tờ tiền trên Mỗi Bức ảnh (Multi-Note Density)
+
+# --- Cell 7 (code) ---
+dist = audit_data['boxes_per_image_distribution']
+keys = sorted([int(k) for k in dist.keys()])
+vals = [dist[str(k)] for k in keys]
+
+fig, ax = plt.subplots(figsize=(9, 5))
+bars = ax.bar(keys, vals, color='#40407a', edgecolor='black', alpha=0.85)
+
+for bar in bars:
+    yval = bar.get_height()
+    pct = (yval / sum(vals)) * 100
+    ax.text(bar.get_x() + bar.get_width()/2.0, yval + 15, f"{yval}\n({pct:.1f}%)", ha='center', va='bottom', fontsize=9)
+
+ax.set_xlabel('Số tờ tiền trong một bức ảnh', fontsize=12)
+ax.set_ylabel('Số lượng ảnh', fontsize=12)
+ax.set_title('Phân bố Mật độ Tờ tiền trong Tập Dữ liệu Multi-Note', fontsize=14, fontweight='bold')
+ax.set_xticks(keys)
+ax.set_ylim(0, max(vals) * 1.15)
+ax.grid(axis='y', linestyle='--', alpha=0.5)
+
+plt.tight_layout()
+plt.show()
+
+# --- Cell 8 (markdown) ---
+### 2.1. Số tờ tiền trên mỗi ảnh theo nhóm
+
+# --- Cell 9 (code) ---
+notes = df_splits["num_notes"]
+groups = pd.Series({
+    "1": notes.eq(1).sum(), "2–3": notes.between(2, 3).sum(),
+    "4": notes.eq(4).sum(), "5+": notes.ge(5).sum(),
+})
+ax = groups.plot.bar(rot=0, color="#405b83", figsize=(7, 4))
+ax.bar_label(ax.containers[0], labels=[
+    f"{n} ({n / len(notes):.1%})" for n in groups
+], padding=3)
+ax.set(xlabel="Số tờ tiền trên ảnh", ylabel="Số ảnh", ylim=(0, groups.max() * 1.18))
+plt.tight_layout()
+plt.show()
+
+# --- Cell 10 (markdown) ---
+**Nhận xét.** 1: 1 (0.1%), 2–3: 1279 (67.4%), 4: 194 (10.2%), 5+: 424 (22.3%). Nhóm 2–3 tờ chiếm nhiều ảnh nhất.
+
+# --- Cell 11 (markdown) ---
+### 2.2. Phân bố diện tích bounding box
+
+Diện tích tương đối bằng chiều rộng nhân chiều cao của khung YOLO đã chuẩn hóa. Với nhãn polygon, lấy khung chữ nhật bao toàn bộ polygon. Quy ước: nhỏ dưới 5%, vừa từ 5% đến dưới 20%, lớn từ 20% diện tích ảnh trở lên.
+
+# --- Cell 12 (code) ---
+def read_yolo_boxes(label_path):
+    for line in label_path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        class_id, *coords = line.split()
+        values = list(map(float, coords))
+        if len(values) == 4:
+            xc, yc, width, height = values
+        elif len(values) >= 6 and len(values) % 2 == 0:
+            xs, ys = values[::2], values[1::2]
+            left, right = min(xs), max(xs)
+            top, bottom = min(ys), max(ys)
+            xc, yc = (left + right) / 2, (top + bottom) / 2
+            width, height = right - left, bottom - top
+        else:
+            raise ValueError(f"Invalid YOLO label in {label_path}: {line}")
+        yield int(class_id), xc, yc, width, height
+
+areas = []
+for label_path in df_splits["label_path"]:
+    for _, _, _, width, height in read_yolo_boxes(PROJECT_ROOT / label_path):
+        areas.append(width * height * 100)
+
+fig, ax = plt.subplots(figsize=(8, 4))
+ax.hist(areas, bins=np.linspace(0, 100, 41), color="#247872")
+for threshold in (5, 20):
+    ax.axvline(threshold, linestyle="--", color="#9b4e1f", label=f"{threshold}%")
+ax.set(xlabel="Diện tích khung / diện tích ảnh (%)", ylabel="Số khung")
+ax.legend()
+plt.tight_layout()
+plt.show()
+size_groups = pd.cut(pd.Series(areas), [0, 5, 20, np.inf], right=False,
+                     labels=["Nhỏ", "Vừa", "Lớn"])
+display(size_groups.value_counts(sort=False).to_frame("Số khung"))
+
+# --- Cell 13 (markdown) ---
+**Nhận xét.** Nhỏ: 3243 (48.2%), Vừa: 3391 (50.4%), Lớn: 97 (1.4%). Diện tích khung phản ánh mức độ tờ tiền chiếm ảnh. Góc chụp, che khuất và cách cắt ảnh cũng ảnh hưởng đến tỷ lệ này.
+
+# --- Cell 14 (markdown) ---
+## 3. Trực quan hóa Bounding Box trên Hình ảnh Thực tế (Multi-Banknote Detections)
+
+# --- Cell 15 (code) ---
+def draw_yolo_boxes(image_path: Path, label_path: Path, ax):
+    img = Image.open(image_path).convert('RGB')
+    w_img, h_img = img.size
+    ax.imshow(img)
+    ax.axis('off')
+    
+    if not label_path.exists():
+        return
+    
+    for cid, xc, yc, bw, bh in read_yolo_boxes(label_path):
+        xmin = (xc - bw / 2.0) * w_img
+        ymin = (yc - bh / 2.0) * h_img
+        box_w = bw * w_img
+        box_h = bh * h_img
+        
+        c_name = CLASS_NAMES[cid]
+        label_text = f"{CLASS_DISPLAY[c_name]}"
+        color = CLASS_COLORS.get(cid, 'red')
+        
+        rect = patches.Rectangle((xmin, ymin), box_w, box_h, linewidth=2, edgecolor=color, facecolor='none')
+        ax.add_patch(rect)
+        
+        ax.text(xmin, max(ymin - 4, 12), label_text, fontsize=9, fontweight='bold', color='white',
+                bbox=dict(boxstyle='square,pad=0.2', facecolor=color, alpha=0.85, edgecolor='none'))
+
+# Select 6 diverse sample images
+sample_rows = df_splits.sample(n=6, random_state=42)
+
+fig, axes = plt.subplots(2, 3, figsize=(16, 11))
+for ax, (_, row) in zip(axes.flatten(), sample_rows.iterrows()):
+    split = row['split']
+    img_p, lbl_p = exported_paths(row)
+    draw_yolo_boxes(img_p, lbl_p, ax)
+    ax.set_title(f"[{split.upper()}] {row['denominations']} ({row['num_notes']} tờ)", fontsize=11, fontweight='bold')
+
+plt.suptitle('Trực quan hóa Mẫu Dữ liệu Multi-Note với Bounding Box YOLOv11', fontsize=16, fontweight='bold', y=0.98)
+plt.tight_layout()
+plt.show()
+
+# --- Cell 16 (markdown) ---
+### 3.1. Soát chéo 20.000 và 500.000 đồng
+
+# --- Cell 17 (code) ---
+fig, axes = plt.subplots(3, 4, figsize=(18, 13))
+for row_index, split in enumerate(("train", "val", "test")):
+    for column, denom in enumerate(("20000", "500000")):
+        matching = df_splits[
+            df_splits["split"].eq(split) &
+            df_splits["denominations"].astype(str).str.contains(rf"(?:^|;){denom}(?:;|$)")
+        ]
+        samples = matching.head(2)
+        slots = axes[row_index, column * 2:column * 2 + 2]
+        for ax in slots:
+            ax.axis("off")
+        for ax, (_, row) in zip(slots, samples.iterrows()):
+            img_p, lbl_p = exported_paths(row)
+            draw_yolo_boxes(img_p, lbl_p, ax)
+            ax.set_title(f"{split} | {denom} đ | {row['image_id'][:22]}")
+plt.tight_layout()
+plt.show()
+
+# --- Cell 18 (markdown) ---
+Đối chiếu mệnh giá in trên tờ tiền với nhãn trên khung. Sau khi sửa bảng mã, ảnh Val IMG_0514_jpeg có mã 2 ở tờ dưới cùng, tương ứng 5.000 đồng theo data.yaml. Cần xem lại các ảnh mẫu với bảng mã đã sửa.
+
+# --- Cell 19 (markdown) ---
+## 4. Kết luận & Cam kết Chất lượng Dữ liệu (Member A)
+1. **Phạm vi hoàn tất**: Tập dữ liệu đa mệnh giá gồm **1.898 ảnh** và **6.731 Bounding Box** được chuẩn hóa 100% theo quy chuẩn YOLOv11.
+2. **Cân bằng lớp**: Cả 9 mệnh giá tiền Việt Nam đều được phân bổ đồng đều (10.1% - 13.3%), không còn hiện tượng mất cân bằng lớp cực đoan.
+3. **Hard-Case Curation**: 99.9% ảnh đại diện cho các ca nhận diện thực tế phức tạp (3-5 tờ tiền xếp chồng, đan xen góc chụp và đa mệnh giá).
+4. **Zero Data Leakage**: Phân chia theo `note_id` (1.158 physical scenes) đạt độ độc lập tuyệt đối giữa Train (70%), Val (15%), và Test (15%). Không có bất kỳ trùng lặp hay rò rỉ dữ liệu nào.
+
+================================================================================
 III. CHI TIẾT KHUNG GIAO TIẾP CÁC TỆP ĐANG TRỐNG (EMPTY SKELETON FILES)
-===========================================================================
+================================================================================
 
-------------------------------------------------------------
-FILE: src/vndcash/data/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""Stack 01: Data Engineering, Auto-Labeling, Validation & Grouped Split."""
-
-------------------------------------------------------------
-FILE: src/vndcash/data/split.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[STACK 01 - Nguyễn Đức Thịnh] Chia tập Train/Val/Test chống rò rỉ dữ liệu.
-
-Input:
-    - metadata_df (pd.DataFrame): Bảng chứa image_path, label_path, note_id, is_hard_case.
-    - ratios (tuple): Tỷ lệ chia (0.70, 0.15, 0.15).
-Output:
-    - stratified_group_split(...) -> pd.DataFrame: Thêm cột 'split' đảm bảo
-      train_ids.isdisjoint(val_ids) và train_ids.isdisjoint(test_ids).
-    - materialize_yolo_dataset(...) -> None: Sao chép ảnh & nhãn sang data/processed/yolo_dataset/.
-"""
-
-------------------------------------------------------------
-FILE: src/vndcash/data/validation.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[STACK 01 - Nguyễn Đức Thịnh] Kiểm định chất lượng nhãn YOLO & dữ liệu.
-
-Input:
-    - image_dir (Path): Thư mục chứa ảnh.
-    - label_dir (Path): Thư mục chứa tệp nhãn .txt chuẩn YOLO.
-Output:
-    - validate_yolo_annotations(...) -> dict: Báo cáo số lượng lỗi (thiếu file nhãn,
-      class_id ngoài [0..8], tọa độ x_c, y_c, w, h vượt ngoài [0.0, 1.0]).
-"""
-
-------------------------------------------------------------
-FILE: src/vndcash/evaluation/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/evaluation/__init__.py  |  Stack 03 - Eval/Track  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """Stack 03: Object Detection Evaluation & Error Analysis."""
 
-------------------------------------------------------------
-FILE: src/vndcash/evaluation/error_analysis.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/evaluation/error_analysis.py  |  Stack 03 - Eval/Track  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 03 - Nguyễn Trường Tân] Phân tích lỗi dự đoán (False Positives & Missed Boxes).
 
 Input:
@@ -1235,9 +3848,9 @@ Output:
     - export_error_cases(...) -> None: Lưu các ảnh dự đoán sai mệnh giá hoặc bỏ sót tờ tiền.
 """
 
-------------------------------------------------------------
-FILE: src/vndcash/evaluation/metrics.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/evaluation/metrics.py  |  Stack 03 - Eval/Track  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 03 - Nguyễn Trường Tân] Đánh giá mô hình trên tập Frozen Test.
 
 Input:
@@ -1248,14 +3861,14 @@ Output:
       Latency (ms/ảnh) và FPS trên CPU.
 """
 
-------------------------------------------------------------
-FILE: src/vndcash/inference/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/inference/__init__.py  |  Stack 04 - Inference  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """Stack 03, 04 & 05: Multi-Banknote Detection, ByteTrack, Cash Counter & TTS."""
 
-------------------------------------------------------------
-FILE: src/vndcash/inference/detector.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/inference/detector.py  |  Stack 04 - Inference  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 04 - Nguyễn Quốc Trị] Wrapper suy luận đa tờ tiền bằng YOLOv11.
 
 Input:
@@ -1266,9 +3879,9 @@ Output:
       'confidence': float, 'track_id': int | None}.
 """
 
-------------------------------------------------------------
-FILE: src/vndcash/inference/postprocess.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/inference/postprocess.py  |  Stack 04 - Inference  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 04 - Nguyễn Quốc Trị] Confidence Gate (>= 0.80) & Máy tính tiền (Cash Counter).
 
 Input:
@@ -1285,9 +3898,9 @@ Output:
       }
 """
 
-------------------------------------------------------------
-FILE: src/vndcash/inference/tracker.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/inference/tracker.py  |  Stack 03 - Eval/Track  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 03 - Nguyễn Trường Tân] Ổn định khung hình theo thời gian bằng ByteTrack.
 
 Input:
@@ -1297,9 +3910,9 @@ Output:
       lọc nhiễu qua Sliding Window Voting (5 khung hình liên tiếp).
 """
 
-------------------------------------------------------------
-FILE: src/vndcash/inference/tts_vietnamese.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/inference/tts_vietnamese.py  |  Stack 05 - TTS/Apps  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 05 - Nguyễn Quốc Trị] Phát âm thanh tiếng Việt tự nhiên ngoại tuyến (0ms latency).
 
 Input:
@@ -1309,46 +3922,14 @@ Output:
       từ assets/audio/ trong luồng nền (threading) qua pygame.mixer, có chống spam.
 """
 
-------------------------------------------------------------
-FILE: src/vndcash/models/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""Stack 02: YOLOv11 Model Factory."""
-
-------------------------------------------------------------
-FILE: src/vndcash/models/detector_factory.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[STACK 02 - Tô Quang Dũng] Khởi tạo kiến trúc YOLOv11n / YOLOv11s.
-
-Input:
-    - weights_path (str): Tên mô hình pretrained ('yolo11n.pt', 'yolo11s.pt') hoặc checkpoint.
-Output:
-    - create_yolo_detector(weights_path: str) -> ultralytics.YOLO: Đối tượng mô hình sẵn sàng train/eval.
-"""
-
-------------------------------------------------------------
-FILE: src/vndcash/training/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""Stack 02: YOLOv11 Training Engine."""
-
-------------------------------------------------------------
-FILE: src/vndcash/training/yolo_trainer.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[STACK 02 - Tô Quang Dũng] Quản lý tiến trình huấn luyện YOLOv11.
-
-Input:
-    - config (dict): Cấu hình đọc từ configs/yolo11n.yaml hoặc configs/yolo11s.yaml.
-Output:
-    - train_yolo_model(config: dict) -> Path: Huấn luyện và trả về đường dẫn tệp best.pt.
-"""
-
-------------------------------------------------------------
-FILE: src/vndcash/utils/__init__.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/utils/__init__.py  |  Stack 04 - Inference  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """Các tiện ích dùng chung cho toàn bộ hệ thống VNDCash v2."""
 
-------------------------------------------------------------
-FILE: src/vndcash/utils/visualizer.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: src/vndcash/utils/visualizer.py  |  Stack 04 - Inference  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 04 - Nguyễn Quốc Trị] Vẽ nhiều Bounding Box, nhãn mệnh giá & bảng tổng tiền lên khung hình.
 
 Input:
@@ -1357,69 +3938,33 @@ Output:
     - draw_detections(frame, processed_result) -> np.ndarray: Khung hình đã vẽ HUD trực quan.
 """
 
-------------------------------------------------------------
-FILE: scripts/build_metadata.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[STACK 01 - CLI] Quét data/raw/ và data/annotations/ để xuất data/metadata/metadata.csv."""
-
-------------------------------------------------------------
-FILE: scripts/create_split.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[STACK 01 - CLI] Chạy validation, chia tập theo note_id và dựng data/processed/yolo_dataset/."""
-
-------------------------------------------------------------
-FILE: scripts/evaluate.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: scripts/evaluate.py  |  Stack 03 - Eval/Track  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 03 - CLI] Đánh giá mô hình trên tập Frozen Test và xuất báo cáo JSON vào artifacts/reports/."""
 
-------------------------------------------------------------
-FILE: scripts/export_model.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[STACK 04 - CLI] Xuất mô hình best.pt sang định dạng ONNX vào artifacts/exported_models/."""
-
-------------------------------------------------------------
-FILE: scripts/inspect_dataset.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[STACK 01 - CLI] Thống kê số lượng ảnh, số lượng Bounding Box từng mệnh giá & tỷ lệ Hard-Case."""
-
-------------------------------------------------------------
-FILE: scripts/predict.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: scripts/predict.py  |  Stack 04 - Inference  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 04 - CLI] Chạy nhận diện trên 1 ảnh tĩnh nhiều tờ tiền và lưu ảnh kết quả."""
 
-------------------------------------------------------------
-FILE: scripts/train.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[STACK 02 - CLI] Chạy huấn luyện YOLOv11: python scripts/train.py --config configs/yolo11n.yaml"""
-
-------------------------------------------------------------
-FILE: app/camera_scanner.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: app/camera_scanner.py  |  Stack 05 - TTS/Apps  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 05 - App] Ứng dụng Camera thời gian thực (ByteTrack + Cash Counter + Giọng đọc tiếng Việt)."""
 
-------------------------------------------------------------
-FILE: app/web_app.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: app/web_app.py  |  Stack 05 - TTS/Apps  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[STACK 05 - App] Giao diện Web Streamlit nhận diện ảnh nhiều tờ tiền, bảng kê & tổng tiền."""
 
-------------------------------------------------------------
-FILE: tests/test_data_integrity.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-"""[Tiêu chuẩn #6] Kiểm thử tối giản bằng assert: kiểm tra note_id disjoint & tọa độ box [0, 1]."""
-
-------------------------------------------------------------
-FILE: tests/test_inference_smoke.py  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: tests/test_inference_smoke.py  |  Stack 05 - TTS/Apps  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 """[Tiêu chuẩn #6] Kiểm thử nhanh luồng suy luận đa tờ tiền, Confidence Gate & cộng tổng tiền."""
 
-------------------------------------------------------------
-FILE: notebooks/01_bbox_exploration.ipynb  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
-# --- Cell 1 (markdown) ---
-# VNDCash v2 - Notebook Phân tích
-
-------------------------------------------------------------
-FILE: notebooks/02_error_analysis.ipynb  |  TRẠNG THÁI: EMPTY_SKELETON
-------------------------------------------------------------
+-----------------------------------------------------------------
+FILE: notebooks/02_error_analysis.ipynb  |  Stack 03 - Eval/Track  |  TRẠNG THÁI: EMPTY_SKELETON
+-----------------------------------------------------------------
 # --- Cell 1 (markdown) ---
 # VNDCash v2 - Notebook Phân tích

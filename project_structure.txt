@@ -1,0 +1,3899 @@
+Folder PATH listing
+Volume serial number is 1FB4-EC32
+C:.
+ÃÄÄÄ.venv
+³   ÃÄÄÄetc
+³   ³   ÀÄÄÄjupyter
+³   ³       ÀÄÄÄnbconfig
+³   ³           ÀÄÄÄnotebook.d
+³   ÃÄÄÄInclude
+³   ³   ÀÄÄÄsite
+³   ³       ÀÄÄÄpython3.12
+³   ³           ÀÄÄÄpygame
+³   ³               ÀÄÄÄinclude
+³   ÃÄÄÄLib
+³   ³   ÀÄÄÄsite-packages
+³   ³       ÃÄÄÄaiohappyeyeballs
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄaiohappyeyeballs-2.7.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄaiohttp
+³   ³       ³   ÃÄÄÄ_websocket
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄaiohttp-3.14.5.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ³       ÀÄÄÄvendor
+³   ³       ³           ÀÄÄÄllhttp
+³   ³       ÃÄÄÄaiosignal
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄaiosignal-1.4.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄaltair
+³   ³       ³   ÃÄÄÄdatasets
+³   ³       ³   ³   ÃÄÄÄ_metadata
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexpr
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄjupyter
+³   ³       ³   ³   ÃÄÄÄjs
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtyping
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutils
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄvegalite
+³   ³       ³   ³   ÃÄÄÄv6
+³   ³       ³   ³   ³   ÃÄÄÄschema
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄaltair-6.3.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄanyio
+³   ³       ³   ÃÄÄÄabc
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄstreams
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_backends
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_core
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄanyio-4.16.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄattr
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄattrs
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄattrs-26.1.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄcertifi
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄcertifi-2026.10.23.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄcharset_normalizer
+³   ³       ³   ÃÄÄÄcli
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄcharset_normalizer-3.5.2.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄclick
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄclick-8.1.8.dist-info
+³   ³       ÃÄÄÄcloudpickle
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄcloudpickle-3.1.2.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄcolorama
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄcolorama-0.4.6.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄcontourpy
+³   ³       ³   ÃÄÄÄutil
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄcontourpy-1.4.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄcv2
+³   ³       ³   ÃÄÄÄaruco
+³   ³       ³   ÃÄÄÄbarcode
+³   ³       ³   ÃÄÄÄccm
+³   ³       ³   ÃÄÄÄcuda
+³   ³       ³   ÃÄÄÄdata
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdetail
+³   ³       ³   ÃÄÄÄdnn
+³   ³       ³   ÃÄÄÄError
+³   ³       ³   ÃÄÄÄfisheye
+³   ³       ³   ÃÄÄÄflann
+³   ³       ³   ÃÄÄÄinstr
+³   ³       ³   ÃÄÄÄipp
+³   ³       ³   ÃÄÄÄmat_wrapper
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmcc
+³   ³       ³   ÃÄÄÄmisc
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄocl
+³   ³       ³   ÃÄÄÄogl
+³   ³       ³   ÃÄÄÄparallel
+³   ³       ³   ÃÄÄÄsamples
+³   ³       ³   ÃÄÄÄsegmentation
+³   ³       ³   ÃÄÄÄtyping
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutils
+³   ³       ³   ³   ÃÄÄÄfs
+³   ³       ³   ³   ÃÄÄÄlogging
+³   ³       ³   ³   ÃÄÄÄnested
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄvideoio_registry
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄcycler
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄcycler-0.12.1.dist-info
+³   ³       ÃÄÄÄdateutil
+³   ³       ³   ÃÄÄÄparser
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtz
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄzoneinfo
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄedge_playback
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄedge_tts
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄedge_tts-7.3.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄfilelock
+³   ³       ³   ÃÄÄÄ_soft_rw
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄfilelock-4.2.10.dist-info
+³   ³       ³   ÃÄÄÄlicenses
+³   ³       ³   ÀÄÄÄsboms
+³   ³       ÃÄÄÄfontTools
+³   ³       ³   ÃÄÄÄcffLib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcolorLib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄconfig
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcu2qu
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdesignspaceLib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdiff
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄencodings
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfeaLib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmerge
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmisc
+³   ³       ³   ³   ÃÄÄÄfilesystem
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄplistlib
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmtiLib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄotlLib
+³   ³       ³   ³   ÃÄÄÄoptimize
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄpens
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄqu2cu
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsubset
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsvgLib
+³   ³       ³   ³   ÃÄÄÄpath
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄt1Lib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄttLib
+³   ³       ³   ³   ÃÄÄÄtables
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄufoLib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄunicodedata
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄvarLib
+³   ³       ³   ³   ÃÄÄÄavar
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄinstancer
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄvoltLib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄfonttools-4.68.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄfrozenlist
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄfrozenlist-1.8.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄfsspec
+³   ³       ³   ÃÄÄÄimplementations
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄabstract
+³   ³       ³   ³       ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄfsspec-2026.9.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄfunctorch
+³   ³       ³   ÃÄÄÄcompile
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdim
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄeinops
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexperimental
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_src
+³   ³       ³   ³   ÃÄÄÄaot_autograd
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄeager_transforms
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmake_functional
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄvmap
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄgoogle
+³   ³       ³   ÃÄÄÄprotobuf
+³   ³       ³   ³   ÃÄÄÄcompiler
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄinternal
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpyext
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtestdata
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄutil
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ_upb
+³   ³       ÃÄÄÄgtts
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÃÄÄÄinput_files
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtokenizer
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄgTTS-2.5.4.dist-info
+³   ³       ÃÄÄÄh11
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄh11-0.16.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄhttpcore
+³   ³       ³   ÃÄÄÄ_async
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_backends
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_sync
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄhttpcore-1.0.9.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄhttpx
+³   ³       ³   ÃÄÄÄ_transports
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄhttpx-0.28.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄidna
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄidna-3.20.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄitsdangerous
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄitsdangerous-2.2.0.dist-info
+³   ³       ÃÄÄÄjinja2
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄjinja2-3.1.6.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄjoblib
+³   ³       ³   ÃÄÄÄexternals
+³   ³       ³   ³   ÃÄÄÄloky
+³   ³       ³   ³   ³   ÃÄÄÄbackend
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtest
+³   ³       ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄjoblib-1.6.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄjsonschema
+³   ³       ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ÃÄÄÄissue232
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÃÄÄÄtyping
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄjsonschema-4.26.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄjsonschema_specifications
+³   ³       ³   ÃÄÄÄschemas
+³   ³       ³   ³   ÃÄÄÄdraft201909
+³   ³       ³   ³   ³   ÀÄÄÄvocabularies
+³   ³       ³   ³   ÃÄÄÄdraft202012
+³   ³       ³   ³   ³   ÀÄÄÄvocabularies
+³   ³       ³   ³   ÃÄÄÄdraft3
+³   ³       ³   ³   ÃÄÄÄdraft4
+³   ³       ³   ³   ÃÄÄÄdraft6
+³   ³       ³   ³   ÀÄÄÄdraft7
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄjsonschema_specifications-2025.9.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄkiwisolver
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄkiwisolver-1.5.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄmarkupsafe
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄmarkupsafe-3.0.4.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄmatplotlib
+³   ³       ³   ÃÄÄÄaxes
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄbackends
+³   ³       ³   ³   ÃÄÄÄqt_editor
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄweb_backend
+³   ³       ³   ³   ³   ÃÄÄÄcss
+³   ³       ³   ³   ³   ÀÄÄÄjs
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmpl-data
+³   ³       ³   ³   ÃÄÄÄfonts
+³   ³       ³   ³   ³   ÃÄÄÄafm
+³   ³       ³   ³   ³   ÃÄÄÄpdfcorefonts
+³   ³       ³   ³   ³   ÀÄÄÄttf
+³   ³       ³   ³   ÃÄÄÄimages
+³   ³       ³   ³   ÃÄÄÄplot_directive
+³   ³       ³   ³   ÃÄÄÄsample_data
+³   ³       ³   ³   ³   ÀÄÄÄaxes_grid
+³   ³       ³   ³   ÀÄÄÄstylelib
+³   ³       ³   ÃÄÄÄprojections
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsphinxext
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄstyle
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtesting
+³   ³       ³   ³   ÃÄÄÄjpl_units
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtri
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_api
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄmatplotlib-3.11.2.dist-info
+³   ³       ÃÄÄÄmpl_toolkits
+³   ³       ³   ÃÄÄÄaxes_grid1
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄaxisartist
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄmplot3d
+³   ³       ³       ÃÄÄÄtests
+³   ³       ³       ³   ÀÄÄÄ__pycache__
+³   ³       ³       ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄmpmath
+³   ³       ³   ÃÄÄÄcalculus
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfunctions
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlibmp
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmatrices
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄmpmath-1.3.0.dist-info
+³   ³       ÃÄÄÄmultidict
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄmultidict-7.2.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄmultipart
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄnarwhals
+³   ³       ³   ÃÄÄÄstable
+³   ³       ³   ³   ÃÄÄÄv1
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄv2
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtesting
+³   ³       ³   ³   ÃÄÄÄasserts
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_arrow
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_compliant
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_dask
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_duckdb
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_ibis
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_interchange
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_pandas_like
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_polars
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_spark_like
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_sql
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄnarwhals-2.28.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄnetworkx
+³   ³       ³   ÃÄÄÄalgorithms
+³   ³       ³   ³   ÃÄÄÄapproximation
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄassortativity
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄbipartite
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcentrality
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcoloring
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcommunity
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcomponents
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄconnectivity
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄflow
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄisomorphism
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄlink_analysis
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄminors
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄoperators
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄshortest_paths
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtraversal
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtree
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄclasses
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdrawing
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄbaseline
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄgenerators
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlinalg
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄreadwrite
+³   ³       ³   ³   ÃÄÄÄjson_graph
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutils
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄnetworkx-3.7.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄnumpy
+³   ³       ³   ÃÄÄÄchar
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcore
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄctypeslib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdoc
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄf2py
+³   ³       ³   ³   ÃÄÄÄsrc
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄsrc
+³   ³       ³   ³   ³   ³   ÃÄÄÄabstract_interface
+³   ³       ³   ³   ³   ³   ÃÄÄÄarray_from_pyobj
+³   ³       ³   ³   ³   ³   ÃÄÄÄassumed_shape
+³   ³       ³   ³   ³   ³   ÃÄÄÄblock_docstring
+³   ³       ³   ³   ³   ³   ÃÄÄÄcallback
+³   ³       ³   ³   ³   ³   ÃÄÄÄcli
+³   ³       ³   ³   ³   ³   ÃÄÄÄcommon
+³   ³       ³   ³   ³   ³   ÃÄÄÄcrackfortran
+³   ³       ³   ³   ³   ³   ÃÄÄÄf2cmap
+³   ³       ³   ³   ³   ³   ÃÄÄÄinplace
+³   ³       ³   ³   ³   ³   ÃÄÄÄisocintrin
+³   ³       ³   ³   ³   ³   ÃÄÄÄkind
+³   ³       ³   ³   ³   ³   ÃÄÄÄmixed
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄgh25337
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄgh26920
+³   ³       ³   ³   ³   ³   ÃÄÄÄnegative_bounds
+³   ³       ³   ³   ³   ³   ÃÄÄÄparameter
+³   ³       ³   ³   ³   ³   ÃÄÄÄquoted_character
+³   ³       ³   ³   ³   ³   ÃÄÄÄregression
+³   ³       ³   ³   ³   ³   ÃÄÄÄreturn_character
+³   ³       ³   ³   ³   ³   ÃÄÄÄreturn_complex
+³   ³       ³   ³   ³   ³   ÃÄÄÄreturn_integer
+³   ³       ³   ³   ³   ³   ÃÄÄÄreturn_logical
+³   ³       ³   ³   ³   ³   ÃÄÄÄreturn_real
+³   ³       ³   ³   ³   ³   ÃÄÄÄroutines
+³   ³       ³   ³   ³   ³   ÃÄÄÄsize
+³   ³       ³   ³   ³   ³   ÃÄÄÄstring
+³   ³       ³   ³   ³   ³   ÀÄÄÄvalue_attrspec
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_backends
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfft
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlib
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlinalg
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄma
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmatrixlib
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄpolynomial
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄrandom
+³   ³       ³   ³   ÃÄÄÄlib
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_examples
+³   ³       ³   ³   ³   ÃÄÄÄcffi
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄcython
+³   ³       ³   ³   ³   ÀÄÄÄnumba
+³   ³       ³   ³   ³       ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄrec
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄstrings
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtesting
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_private
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtyping
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ÃÄÄÄfail
+³   ³       ³   ³   ³   ³   ÃÄÄÄmisc
+³   ³       ³   ³   ³   ³   ÃÄÄÄpass
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄreveal
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_core
+³   ³       ³   ³   ÃÄÄÄinclude
+³   ³       ³   ³   ³   ÀÄÄÄnumpy
+³   ³       ³   ³   ³       ÀÄÄÄrandom
+³   ³       ³   ³   ÃÄÄÄlib
+³   ³       ³   ³   ³   ÀÄÄÄpkgconfig
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÃÄÄÄexamples
+³   ³       ³   ³   ³   ³   ÃÄÄÄcython
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄlimited_api
+³   ³       ³   ³   ³   ³       ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_pyinstaller
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_typing
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_utils
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄnumpy-2.5.5.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ³       ÀÄÄÄnumpy
+³   ³       ³           ÃÄÄÄfft
+³   ³       ³           ³   ÀÄÄÄpocketfft
+³   ³       ³           ÃÄÄÄlinalg
+³   ³       ³           ³   ÀÄÄÄlapack_lite
+³   ³       ³           ÃÄÄÄma
+³   ³       ³           ÃÄÄÄrandom
+³   ³       ³           ³   ÀÄÄÄsrc
+³   ³       ³           ³       ÃÄÄÄdistributions
+³   ³       ³           ³       ÃÄÄÄmt19937
+³   ³       ³           ³       ÃÄÄÄpcg64
+³   ³       ³           ³       ÃÄÄÄphilox
+³   ³       ³           ³       ÃÄÄÄsfc64
+³   ³       ³           ³       ÀÄÄÄsplitmix64
+³   ³       ³           ÀÄÄÄ_core
+³   ³       ³               ÃÄÄÄinclude
+³   ³       ³               ³   ÀÄÄÄnumpy
+³   ³       ³               ³       ÀÄÄÄlibdivide
+³   ³       ³               ÀÄÄÄsrc
+³   ³       ³                   ÃÄÄÄcommon
+³   ³       ³                   ³   ÀÄÄÄpythoncapi-compat
+³   ³       ³                   ÃÄÄÄhighway
+³   ³       ³                   ÃÄÄÄmultiarray
+³   ³       ³                   ÃÄÄÄnpysort
+³   ³       ³                   ³   ÀÄÄÄx86-simd-sort
+³   ³       ³                   ÀÄÄÄumath
+³   ³       ³                       ÀÄÄÄsvml
+³   ³       ÃÄÄÄnumpy.libs
+³   ³       ÃÄÄÄnvidia_ml_py-13.615.71.dist-info
+³   ³       ÃÄÄÄopencv_python-5.0.0.93.dist-info
+³   ³       ÃÄÄÄpackaging
+³   ³       ³   ÃÄÄÄlicenses
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpackaging-26.3.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄpandas
+³   ³       ³   ÃÄÄÄapi
+³   ³       ³   ³   ÃÄÄÄexecutors
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄextensions
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄindexers
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄinterchange
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtypes
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtyping
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄarrays
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcompat
+³   ³       ³   ³   ÃÄÄÄnumpy
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcore
+³   ³       ³   ³   ÃÄÄÄarrays
+³   ³       ³   ³   ³   ÃÄÄÄarrow
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsparse
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄarray_algos
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcomputation
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdtypes
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄgroupby
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄindexers
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄindexes
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄinterchange
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄinternals
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmethods
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄops
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄreshape
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄsparse
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄstrings
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtools
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄutil
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄwindow
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_numba
+³   ³       ³   ³   ³   ÃÄÄÄkernels
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄerrors
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄio
+³   ³       ³   ³   ÃÄÄÄclipboard
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄexcel
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄformats
+³   ³       ³   ³   ³   ÃÄÄÄtemplates
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄjson
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄparsers
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄsas
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄplotting
+³   ³       ³   ³   ÃÄÄÄ_matplotlib
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÃÄÄÄapi
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄapply
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄarithmetic
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄarrays
+³   ³       ³   ³   ³   ÃÄÄÄarrow
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄboolean
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄcategorical
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdatetimes
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄfloating
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄinteger
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄinterval
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmasked
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄnumpy_
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄperiod
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsparse
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄstring_
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtimedeltas
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄbase
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcomputation
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄconfig
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄconstruction
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcopy_view
+³   ³       ³   ³   ³   ÃÄÄÄindex
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdtypes
+³   ³       ³   ³   ³   ÃÄÄÄcast
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄextension
+³   ³       ³   ³   ³   ÃÄÄÄarray_with_attr
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄbase
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdate
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdecimal
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄjson
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄlist
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄuuid
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄframe
+³   ³       ³   ³   ³   ÃÄÄÄconstructors
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄindexing
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmethods
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄgeneric
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄgroupby
+³   ³       ³   ³   ³   ÃÄÄÄaggregate
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmethods
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtransform
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄindexes
+³   ³       ³   ³   ³   ÃÄÄÄbase_class
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄcategorical
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdatetimelike_
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdatetimes
+³   ³       ³   ³   ³   ³   ÃÄÄÄmethods
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄinterval
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmulti
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄnumeric
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄobject
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄperiod
+³   ³       ³   ³   ³   ³   ÃÄÄÄmethods
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄranges
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄstring
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtimedeltas
+³   ³       ³   ³   ³   ³   ÃÄÄÄmethods
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄindexing
+³   ³       ³   ³   ³   ÃÄÄÄinterval
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmultiindex
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄinterchange
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄinternals
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄio
+³   ³       ³   ³   ³   ÃÄÄÄexcel
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄformats
+³   ³       ³   ³   ³   ³   ÃÄÄÄstyle
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄjson
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄparser
+³   ³       ³   ³   ³   ³   ÃÄÄÄcommon
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄdtypes
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄusecols
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄpytables
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsas
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄxml
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄlibs
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄplotting
+³   ³       ³   ³   ³   ÃÄÄÄframe
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄreductions
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄresample
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄreshape
+³   ³       ³   ³   ³   ÃÄÄÄconcat
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmerge
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄscalar
+³   ³       ³   ³   ³   ÃÄÄÄinterval
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄperiod
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtimedelta
+³   ³       ³   ³   ³   ³   ÃÄÄÄmethods
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtimestamp
+³   ³       ³   ³   ³   ³   ÃÄÄÄmethods
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄseries
+³   ³       ³   ³   ³   ÃÄÄÄaccessors
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄindexing
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmethods
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄstrings
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtools
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtseries
+³   ³       ³   ³   ³   ÃÄÄÄfrequencies
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄholiday
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄoffsets
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtslibs
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄutil
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄwindow
+³   ³       ³   ³   ³   ÃÄÄÄmoments
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtseries
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutil
+³   ³       ³   ³   ÃÄÄÄversion
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_config
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_libs
+³   ³       ³   ³   ÃÄÄÄtslibs
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄwindow
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_testing
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpandas-3.1.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ³       ÃÄÄÄLICENSES
+³   ³       ³       ÀÄÄÄsubprojects
+³   ³       ³           ÀÄÄÄfast_float-8.2.10
+³   ³       ÃÄÄÄpandas.libs
+³   ³       ÃÄÄÄPIL
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpillow-13.0.0.dist-info
+³   ³       ³   ÃÄÄÄlicenses
+³   ³       ³   ÀÄÄÄsboms
+³   ³       ÃÄÄÄpip
+³   ³       ³   ÃÄÄÄ_internal
+³   ³       ³   ³   ÃÄÄÄbuild_env
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcli
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcommands
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdistributions
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄexceptions
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄindex
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄlocations
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmetadata
+³   ³       ³   ³   ³   ÃÄÄÄimportlib
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmodels
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄnetwork
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄoperations
+³   ³       ³   ³   ³   ÃÄÄÄbuild
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄinstall
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄreq
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄresolution
+³   ³       ³   ³   ³   ÃÄÄÄlegacy
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄresolvelib
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄvcs
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_vendor
+³   ³       ³   ³   ÃÄÄÄcachecontrol
+³   ³       ³   ³   ³   ÃÄÄÄcaches
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcertifi
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdistlib
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdistro
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄidna
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmsgpack
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpackaging
+³   ³       ³   ³   ³   ÃÄÄÄlicenses
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpkg_resources
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄplatformdirs
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpygments
+³   ³       ³   ³   ³   ÃÄÄÄfilters
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄformatters
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄlexers
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄstyles
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpyproject_hooks
+³   ³       ³   ³   ³   ÃÄÄÄ_in_process
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄrequests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄresolvelib
+³   ³       ³   ³   ³   ÃÄÄÄresolvers
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄrich
+³   ³       ³   ³   ³   ÃÄÄÄ_unicode_data
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtomli
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtomli_w
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtruststore
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄurllib3
+³   ³       ³   ³   ³   ÃÄÄÄcontrib
+³   ³       ³   ³   ³   ³   ÃÄÄÄemscripten
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄhttp2
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄutil
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpip-26.3.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ³       ÀÄÄÄsrc
+³   ³       ³           ÀÄÄÄpip
+³   ³       ³               ÀÄÄÄ_vendor
+³   ³       ³                   ÃÄÄÄcachecontrol
+³   ³       ³                   ÃÄÄÄcertifi
+³   ³       ³                   ÃÄÄÄdistlib
+³   ³       ³                   ÃÄÄÄdistro
+³   ³       ³                   ÃÄÄÄidna
+³   ³       ³                   ÃÄÄÄmsgpack
+³   ³       ³                   ÃÄÄÄpackaging
+³   ³       ³                   ÃÄÄÄpkg_resources
+³   ³       ³                   ÃÄÄÄplatformdirs
+³   ³       ³                   ÃÄÄÄpygments
+³   ³       ³                   ÃÄÄÄpyproject_hooks
+³   ³       ³                   ÃÄÄÄrequests
+³   ³       ³                   ÃÄÄÄresolvelib
+³   ³       ³                   ÃÄÄÄrich
+³   ³       ³                   ÃÄÄÄtomli
+³   ³       ³                   ÃÄÄÄtomli_w
+³   ³       ³                   ÃÄÄÄtruststore
+³   ³       ³                   ÀÄÄÄurllib3
+³   ³       ÃÄÄÄpolars
+³   ³       ³   ÃÄÄÄcatalog
+³   ³       ³   ³   ÃÄÄÄunity
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄconvert
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdataframe
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdatatypes
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdatatype_expr
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexpr
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfunctions
+³   ³       ³   ³   ÃÄÄÄaggregation
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄrange
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄinterchange
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄio
+³   ³       ³   ³   ÃÄÄÄcloud
+³   ³       ³   ³   ³   ÃÄÄÄcredential_provider
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcsv
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdatabase
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdelta
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄexternal_reader
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄiceberg
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄipc
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄjson
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄlance
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄparquet
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpyarrow_dataset
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄscan_options
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄspreadsheet
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlazyframe
+³   ³       ³   ³   ÃÄÄÄresolver
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmeta
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄml
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄseries
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsql
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtesting
+³   ³       ³   ³   ÃÄÄÄasserts
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄparametric
+³   ³       ³   ³   ³   ÃÄÄÄstrategies
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_utils
+³   ³       ³   ³   ÃÄÄÄconstruction
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄparse
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpolars-2.1.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄpolars_runtime_32-2.1.0.dist-info
+³   ³       ³   ÃÄÄÄlicenses
+³   ³       ³   ÀÄÄÄsboms
+³   ³       ÃÄÄÄpropcache
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpropcache-0.5.4.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄprotobuf-7.36.2.dist-info
+³   ³       ÃÄÄÄpsutil
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpsutil-7.2.2.dist-info
+³   ³       ÃÄÄÄpyarrow
+³   ³       ³   ÃÄÄÄinclude
+³   ³       ³   ³   ÃÄÄÄarrow
+³   ³       ³   ³   ³   ÃÄÄÄacero
+³   ³       ³   ³   ³   ÃÄÄÄadapters
+³   ³       ³   ³   ³   ³   ÃÄÄÄorc
+³   ³       ³   ³   ³   ³   ÀÄÄÄtensorflow
+³   ³       ³   ³   ³   ÃÄÄÄarray
+³   ³       ³   ³   ³   ÃÄÄÄc
+³   ³       ³   ³   ³   ÃÄÄÄcompute
+³   ³       ³   ³   ³   ³   ÀÄÄÄrow
+³   ³       ³   ³   ³   ÃÄÄÄcsv
+³   ³       ³   ³   ³   ÃÄÄÄdataset
+³   ³       ³   ³   ³   ÃÄÄÄengine
+³   ³       ³   ³   ³   ³   ÀÄÄÄsubstrait
+³   ³       ³   ³   ³   ÃÄÄÄextension
+³   ³       ³   ³   ³   ÃÄÄÄfilesystem
+³   ³       ³   ³   ³   ÃÄÄÄflight
+³   ³       ³   ³   ³   ÃÄÄÄio
+³   ³       ³   ³   ³   ÃÄÄÄipc
+³   ³       ³   ³   ³   ÃÄÄÄjson
+³   ³       ³   ³   ³   ÃÄÄÄpython
+³   ³       ³   ³   ³   ³   ÀÄÄÄvendored
+³   ³       ³   ³   ³   ÃÄÄÄtelemetry
+³   ³       ³   ³   ³   ÃÄÄÄtensor
+³   ³       ³   ³   ³   ÃÄÄÄtesting
+³   ³       ³   ³   ³   ÃÄÄÄutil
+³   ³       ³   ³   ³   ÀÄÄÄvendored
+³   ³       ³   ³   ³       ÃÄÄÄdatetime
+³   ³       ³   ³   ³       ÃÄÄÄdouble-conversion
+³   ³       ³   ³   ³       ÃÄÄÄpcg
+³   ³       ³   ³   ³       ÃÄÄÄportable-snippets
+³   ³       ³   ³   ³       ÃÄÄÄsafeint
+³   ³       ³   ³   ³       ÀÄÄÄxxhash
+³   ³       ³   ³   ÀÄÄÄparquet
+³   ³       ³   ³       ÃÄÄÄapi
+³   ³       ³   ³       ÃÄÄÄarrow
+³   ³       ³   ³       ÃÄÄÄencryption
+³   ³       ³   ³       ÀÄÄÄgeospatial
+³   ³       ³   ÃÄÄÄincludes
+³   ³       ³   ÃÄÄÄinterchange
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄparquet
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsrc
+³   ³       ³   ³   ÀÄÄÄarrow
+³   ³       ³   ³       ÀÄÄÄpython
+³   ³       ³   ³           ÀÄÄÄvendored
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÃÄÄÄfeather
+³   ³       ³   ³   ³   ÃÄÄÄorc
+³   ³       ³   ³   ³   ÀÄÄÄparquet
+³   ³       ³   ³   ÃÄÄÄinterchange
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄparquet
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄvendored
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpyarrow-26.0.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄpyarrow.libs
+³   ³       ÃÄÄÄpydeck
+³   ³       ³   ÃÄÄÄbindings
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdata_utils
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexceptions
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄio
+³   ³       ³   ³   ÃÄÄÄtemplates
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄnbextension
+³   ³       ³   ³   ÃÄÄÄstatic
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtypes
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄwidget
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpydeck-0.9.3.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄpygame
+³   ³       ³   ÃÄÄÄdocs
+³   ³       ³   ³   ÃÄÄÄgenerated
+³   ³       ³   ³   ³   ÃÄÄÄc_api
+³   ³       ³   ³   ³   ÃÄÄÄref
+³   ³       ³   ³   ³   ÃÄÄÄtut
+³   ³       ³   ³   ³   ÃÄÄÄ_images
+³   ³       ³   ³   ³   ÃÄÄÄ_sources
+³   ³       ³   ³   ³   ³   ÀÄÄÄref
+³   ³       ³   ³   ³   ÀÄÄÄ_static
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexamples
+³   ³       ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÃÄÄÄfixtures
+³   ³       ³   ³   ³   ÃÄÄÄfonts
+³   ³       ³   ³   ³   ÀÄÄÄxbm_cursors
+³   ³       ³   ³   ÃÄÄÄrun_tests__tests
+³   ³       ³   ³   ³   ÃÄÄÄall_ok
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄeverything
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄexclude
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄfailures1
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄincomplete
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄincomplete_todo
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄinfinite_loop
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄprint_stderr
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄprint_stdout
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtimeout
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtest_utils
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄthreads
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_sdl2
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pyinstaller
+³   ³       ³       ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpygame-2.6.1.dist-info
+³   ³       ÃÄÄÄpyparsing
+³   ³       ³   ÃÄÄÄai
+³   ³       ³   ³   ÃÄÄÄshow_best_practices
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdiagram
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtools
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpyparsing-3.3.3.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄpython_dateutil-4.0.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄpython_multipart
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄpython_multipart-0.0.33.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄpyyaml-6.0.3.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄreferencing
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄreferencing-0.37.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄrequests
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄrequests-2.34.2.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄrpds
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄrpds_py-2026.9.1.dist-info
+³   ³       ³   ÃÄÄÄlicenses
+³   ³       ³   ÀÄÄÄsboms
+³   ³       ÃÄÄÄscikit_learn-1.9.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄscipy
+³   ³       ³   ÃÄÄÄcluster
+³   ³       ³   ³   ÃÄÄÄhierarchy
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄvq
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄconstants
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdatasets
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdifferentiate
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfft
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_duccfft
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfftpack
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄintegrate
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_ivp
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_rules
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄinterpolate
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄio
+³   ³       ³   ³   ÃÄÄÄarff
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmatlab
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_fast_matrix_market
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_harwell_boeing
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlinalg
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÃÄÄÄ_cython_examples
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmisc
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄndimage
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄodr
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄoptimize
+³   ³       ³   ³   ÃÄÄÄcython_optimize
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄ_cython_examples
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_highspy
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_lsq
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_shgo_lib
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_trlib
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_trustregion_constr
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsignal
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄwindows
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsparse
+³   ³       ³   ³   ÃÄÄÄcsgraph
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄlinalg
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_dsolve
+³   ³       ³   ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_eigen
+³   ³       ³   ³   ³   ³   ÃÄÄÄarpack
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄlobpcg
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_isolve
+³   ³       ³   ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄspatial
+³   ³       ³   ³   ÃÄÄÄqhull_src
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtransform
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄspecial
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_cython_examples
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_precompute
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄstats
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ÃÄÄÄlevy_stable
+³   ³       ³   ³   ³   ³   ÃÄÄÄnist_anova
+³   ³       ³   ³   ³   ³   ÃÄÄÄnist_linregress
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtest_generation
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_levy_stable
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_rcont
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_unuran
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_external
+³   ³       ³   ³   ÃÄÄÄarray_api_compat
+³   ³       ³   ³   ³   ÃÄÄÄcommon
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄcupy
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdask
+³   ³       ³   ³   ³   ³   ÃÄÄÄarray
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄnumpy
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtorch
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄarray_api_extra
+³   ³       ³   ³   ³   ÃÄÄÄ_lib
+³   ³       ³   ³   ³   ³   ÃÄÄÄ_utils
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcobyqa
+³   ³       ³   ³   ³   ÃÄÄÄsubsolvers
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpackaging_version
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpyprima
+³   ³       ³   ³   ³   ÃÄÄÄcobyla
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄcommon
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_lib
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_uarray
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄscipy-1.18.1.dist-info
+³   ³       ÃÄÄÄscipy.libs
+³   ³       ÃÄÄÄseaborn
+³   ³       ³   ÃÄÄÄcolors
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexternal
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_core
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_marks
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_stats
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄseaborn-0.13.2.dist-info
+³   ³       ÃÄÄÄsetuptools
+³   ³       ³   ÃÄÄÄcommand
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcompat
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄconfig
+³   ³       ³   ³   ÃÄÄÄ_validate_pyproject
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_distutils
+³   ³       ³   ³   ÃÄÄÄcommand
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcompat
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcompilers
+³   ³       ³   ³   ³   ÃÄÄÄC
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄplatform
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_vendor
+³   ³       ³   ³   ÃÄÄÄautocommand
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄautocommand-2.2.2.dist-info
+³   ³       ³   ³   ÃÄÄÄbackports
+³   ³       ³   ³   ³   ÃÄÄÄtarfile
+³   ³       ³   ³   ³   ³   ÃÄÄÄcompat
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄbackports.tarfile-1.2.0.dist-info
+³   ³       ³   ³   ÃÄÄÄimportlib_metadata
+³   ³       ³   ³   ³   ÃÄÄÄcompat
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄimportlib_metadata-8.7.1.dist-info
+³   ³       ³   ³   ³   ÀÄÄÄlicenses
+³   ³       ³   ³   ÃÄÄÄjaraco
+³   ³       ³   ³   ³   ÃÄÄÄcontext
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄfunctools
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄtext
+³   ³       ³   ³   ³       ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄjaraco.text-4.0.0.dist-info
+³   ³       ³   ³   ÃÄÄÄjaraco_context-6.1.0.dist-info
+³   ³       ³   ³   ³   ÀÄÄÄlicenses
+³   ³       ³   ³   ÃÄÄÄjaraco_functools-4.4.0.dist-info
+³   ³       ³   ³   ³   ÀÄÄÄlicenses
+³   ³       ³   ³   ÃÄÄÄmore_itertools
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmore_itertools-10.8.0.dist-info
+³   ³       ³   ³   ³   ÀÄÄÄlicenses
+³   ³       ³   ³   ÃÄÄÄpackaging
+³   ³       ³   ³   ³   ÃÄÄÄlicenses
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpackaging-26.3.dist-info
+³   ³       ³   ³   ³   ÀÄÄÄlicenses
+³   ³       ³   ³   ÃÄÄÄplatformdirs
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄplatformdirs-4.4.0.dist-info
+³   ³       ³   ³   ³   ÀÄÄÄlicenses
+³   ³       ³   ³   ÃÄÄÄtomli
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtomli-2.4.0.dist-info
+³   ³       ³   ³   ³   ÀÄÄÄlicenses
+³   ³       ³   ³   ÃÄÄÄwheel
+³   ³       ³   ³   ³   ÃÄÄÄ_commands
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄwheel-0.46.3.dist-info
+³   ³       ³   ³   ³   ÀÄÄÄlicenses
+³   ³       ³   ³   ÃÄÄÄzipp
+³   ³       ³   ³   ³   ÃÄÄÄcompat
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄzipp-3.23.0.dist-info
+³   ³       ³   ³       ÀÄÄÄlicenses
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄsetuptools-84.2.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄsklearn
+³   ³       ³   ÃÄÄÄ.libs
+³   ³       ³   ÃÄÄÄcallback
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcluster
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_hdbscan
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcompose
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcovariance
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcross_decomposition
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdatasets
+³   ³       ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdescr
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄimages
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ÃÄÄÄopenml
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_1
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_1119
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_1590
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_2
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_292
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_3
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_40589
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_40675
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_40945
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_40966
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_42074
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_42585
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_561
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_61
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄid_62
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdecomposition
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄensemble
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_hist_gradient_boosting
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexperimental
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexternals
+³   ³       ³   ³   ÃÄÄÄarray_api_compat
+³   ³       ³   ³   ³   ÃÄÄÄcommon
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄcupy
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdask
+³   ³       ³   ³   ³   ³   ÃÄÄÄarray
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄnumpy
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtorch
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄarray_api_extra
+³   ³       ³   ³   ³   ÃÄÄÄtesting
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_agnostic
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_lib
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_numpydoc
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_packaging
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_scipy
+³   ³       ³   ³   ³   ÃÄÄÄsparse
+³   ³       ³   ³   ³   ³   ÃÄÄÄcsgraph
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfeature_extraction
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfeature_selection
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfrozen
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄgaussian_process
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄimpute
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄinspection
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_plot
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlinear_model
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_glm
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmanifold
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmetrics
+³   ³       ³   ³   ÃÄÄÄcluster
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_pairwise_distances_reduction
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_plot
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmixture
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmodel_selection
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄneighbors
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄneural_network
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄpreprocessing
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsemi_supervised
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsvm
+³   ³       ³   ³   ÃÄÄÄsrc
+³   ³       ³   ³   ³   ÃÄÄÄliblinear
+³   ³       ³   ³   ³   ÃÄÄÄlibsvm
+³   ³       ³   ³   ³   ÀÄÄÄnewrand
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtests
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtree
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutils
+³   ³       ³   ³   ÃÄÄÄsrc
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_repr_html
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_test_common
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_build_utils
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_loss
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ__check_build
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄstarlette
+³   ³       ³   ÃÄÄÄmiddleware
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄstarlette-1.10.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄstreamlit
+³   ³       ³   ÃÄÄÄ.agents
+³   ³       ³   ³   ÃÄÄÄmeta-skill
+³   ³       ³   ³   ³   ÀÄÄÄdeveloping-with-streamlit
+³   ³       ³   ³   ³       ÀÄÄÄscripts
+³   ³       ³   ³   ³           ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄskills
+³   ³       ³   ³       ÀÄÄÄdeveloping-with-streamlit
+³   ³       ³   ³           ÃÄÄÄassets
+³   ³       ³   ³           ³   ÀÄÄÄtemplates
+³   ³       ³   ³           ³       ÃÄÄÄapps
+³   ³       ³   ³           ³       ³   ÃÄÄÄdashboard-background-report
+³   ³       ³   ³           ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³           ³       ³   ÃÄÄÄdashboard-companies
+³   ³       ³   ³           ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³           ³       ³   ÃÄÄÄdashboard-compute
+³   ³       ³   ³           ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³           ³       ³   ÃÄÄÄdashboard-feature-usage
+³   ³       ³   ³           ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³           ³       ³   ÃÄÄÄdashboard-metrics
+³   ³       ³   ³           ³       ³   ³   ÃÄÄÄ.streamlit
+³   ³       ³   ³           ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³           ³       ³   ÃÄÄÄdashboard-seattle-weather
+³   ³       ³   ³           ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³           ³       ³   ÀÄÄÄdashboard-stock-peers
+³   ³       ³   ³           ³       ³       ÀÄÄÄ__pycache__
+³   ³       ³   ³           ³       ÀÄÄÄthemes
+³   ³       ³   ³           ³           ÀÄÄÄconfigs
+³   ³       ³   ³           ÀÄÄÄreferences
+³   ³       ³   ÃÄÄÄcommands
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcomponents
+³   ³       ³   ³   ÃÄÄÄlib
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtypes
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄv1
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄv2
+³   ³       ³   ³   ³   ÃÄÄÄbidi_component
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄconnections
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdataframe
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄelements
+³   ³       ³   ³   ÃÄÄÄlib
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄwidgets
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄhello
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄnavigation
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄproto
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄruntime
+³   ³       ³   ³   ÃÄÄÄagent
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcaching
+³   ³       ³   ³   ³   ÃÄÄÄstorage
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄscriptrunner
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄscriptrunner_utils
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄstate
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄstatic
+³   ³       ³   ³   ÀÄÄÄstatic
+³   ³       ³   ³       ÃÄÄÄcss
+³   ³       ³   ³       ÃÄÄÄjs
+³   ³       ³   ³       ÀÄÄÄmedia
+³   ³       ³   ÃÄÄÄtesting
+³   ³       ³   ³   ÃÄÄÄv1
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄvendor
+³   ³       ³   ³   ÃÄÄÄpympler
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄwatcher
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄweb
+³   ³       ³   ³   ÃÄÄÄserver
+³   ³       ³   ³   ³   ÃÄÄÄstarlette
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄstreamlit-1.67.0.dist-info
+³   ³       ÃÄÄÄsympy
+³   ³       ³   ÃÄÄÄalgebras
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄassumptions
+³   ³       ³   ³   ÃÄÄÄhandlers
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpredicates
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄrelation
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcalculus
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcategories
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcodegen
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcombinatorics
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄconcrete
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcore
+³   ³       ³   ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcrypto
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdiffgeom
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdiscrete
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexternal
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfunctions
+³   ³       ³   ³   ÃÄÄÄcombinatorial
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄelementary
+³   ³       ³   ³   ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄspecial
+³   ³       ³   ³   ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄgeometry
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄholonomic
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄintegrals
+³   ³       ³   ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄinteractive
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄliealgebras
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlogic
+³   ³       ³   ³   ÃÄÄÄalgorithms
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄutilities
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmatrices
+³   ³       ³   ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄexpressions
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmultipledispatch
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄntheory
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄparsing
+³   ³       ³   ³   ÃÄÄÄautolev
+³   ³       ³   ³   ³   ÃÄÄÄtest-examples
+³   ³       ³   ³   ³   ³   ÃÄÄÄpydy-example-repo
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_antlr
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄc
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄfortran
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄlatex
+³   ³       ³   ³   ³   ÃÄÄÄlark
+³   ³       ³   ³   ³   ³   ÃÄÄÄgrammar
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_antlr
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄphysics
+³   ³       ³   ³   ÃÄÄÄbiomechanics
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcontinuum_mechanics
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcontrol
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄhep
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmechanics
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄoptics
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄquantum
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄunits
+³   ³       ³   ³   ³   ÃÄÄÄdefinitions
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsystems
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄvector
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄplotting
+³   ³       ³   ³   ÃÄÄÄbackends
+³   ³       ³   ³   ³   ÃÄÄÄmatplotlibbackend
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtextbackend
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄintervalmath
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpygletplot
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄpolys
+³   ³       ³   ³   ÃÄÄÄagca
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdomains
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmatrices
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄnumberfields
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄprinting
+³   ³       ³   ³   ÃÄÄÄpretty
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsandbox
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄseries
+³   ³       ³   ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsets
+³   ³       ³   ³   ÃÄÄÄhandlers
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsimplify
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsolvers
+³   ³       ³   ³   ÃÄÄÄbenchmarks
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdiophantine
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄode
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄstats
+³   ³       ³   ³   ÃÄÄÄsampling
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄstrategies
+³   ³       ³   ³   ÃÄÄÄbranch
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtensor
+³   ³       ³   ³   ÃÄÄÄarray
+³   ³       ³   ³   ³   ÃÄÄÄexpressions
+³   ³       ³   ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtesting
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄunify
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutilities
+³   ³       ³   ³   ÃÄÄÄmathml
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_compilation
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄvector
+³   ³       ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄsympy-1.14.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄtabulate
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄtabulate-0.10.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄthop
+³   ³       ³   ÃÄÄÄvision
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄthreadpoolctl-3.8.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄtorch
+³   ³       ³   ÃÄÄÄaccelerator
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄamp
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄao
+³   ³       ³   ³   ÃÄÄÄnn
+³   ³       ³   ³   ³   ÃÄÄÄintrinsic
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄqat
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄquantized
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄdynamic
+³   ³       ³   ³   ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄqat
+³   ³       ³   ³   ³   ³   ÃÄÄÄdynamic
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄquantizable
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄquantized
+³   ³       ³   ³   ³   ³   ÃÄÄÄdynamic
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄreference
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsparse
+³   ³       ³   ³   ³   ³   ÃÄÄÄquantized
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄdynamic
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄns
+³   ³       ³   ³   ³   ÃÄÄÄfx
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpruning
+³   ³       ³   ³   ³   ÃÄÄÄscheduler
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsparsifier
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_experimental
+³   ³       ³   ³   ³   ³   ÃÄÄÄactivation_sparsifier
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄdata_scheduler
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄdata_sparsifier
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄlightning
+³   ³       ³   ³   ³   ³   ³   ³   ÃÄÄÄcallbacks
+³   ³       ³   ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄpruner
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄquantization
+³   ³       ³   ³   ³   ÃÄÄÄbackend_config
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄfx
+³   ³       ³   ³   ³   ³   ÃÄÄÄ_model_report
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄautograd
+³   ³       ³   ³   ÃÄÄÄ_functions
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄbackends
+³   ³       ³   ³   ÃÄÄÄcpu
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcudnn
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcusparselt
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄkleidiai
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmha
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmiopen
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmkl
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmkldnn
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmps
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄnnpack
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄopenmp
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄopt_einsum
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpython_native
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄquantized
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄxeon
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄxnnpack
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_coreml
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_nnapi
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄbin
+³   ³       ³   ÃÄÄÄcompiler
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcontrib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcpu
+³   ³       ³   ³   ÃÄÄÄamp
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄcsrc
+³   ³       ³   ³   ÀÄÄÄinductor
+³   ³       ³   ³       ÀÄÄÄaoti_runtime
+³   ³       ³   ÃÄÄÄcuda
+³   ³       ³   ³   ÃÄÄÄamp
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdistributed
+³   ³       ³   ³   ÃÄÄÄalgorithms
+³   ³       ³   ³   ³   ÃÄÄÄddp_comm_hooks
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmodel_averaging
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_checkpoint
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_comm_hooks
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_optimizer_overlap
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_quantization
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄautograd
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcheckpoint
+³   ³       ³   ³   ³   ÃÄÄÄ_experimental
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdebug
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄelastic
+³   ³       ³   ³   ³   ÃÄÄÄagent
+³   ³       ³   ³   ³   ³   ÃÄÄÄserver
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄevents
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmetrics
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmultiprocessing
+³   ³       ³   ³   ³   ³   ÃÄÄÄerrors
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄsubprocess_handler
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄrendezvous
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtimer
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄflight_recorder
+³   ³       ³   ³   ³   ÃÄÄÄcomponents
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄfsdp
+³   ³       ³   ³   ³   ÃÄÄÄ_fully_shard
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄlauncher
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄnn
+³   ³       ³   ³   ³   ÃÄÄÄapi
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄjit
+³   ³       ³   ³   ³   ³   ÃÄÄÄtemplates
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄoptim
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpipelining
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄrpc
+³   ³       ³   ³   ³   ÃÄÄÄ_testing
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtensor
+³   ³       ³   ³   ³   ÃÄÄÄdebug
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄexperimental
+³   ³       ³   ³   ³   ³   ÃÄÄÄ_context_parallel
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄparallel
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_ops
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_composable
+³   ³       ³   ³   ³   ÃÄÄÄfsdp
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_local_tensor
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_nccl4py
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_ops
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_pycute
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_shard
+³   ³       ³   ³   ³   ÃÄÄÄcheckpoint
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsharded_optim
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsharded_tensor
+³   ³       ³   ³   ³   ³   ÃÄÄÄ_ops
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsharding_plan
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsharding_spec
+³   ³       ³   ³   ³   ³   ÃÄÄÄchunk_sharding_spec_ops
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_sharded_tensor
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_sharding_spec
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_symmetric_memory
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_tensor
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_tools
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_transport
+³   ³       ³   ³   ³   ÃÄÄÄnixl
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdistributions
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄexport
+³   ³       ³   ³   ÃÄÄÄexperimental
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpasses
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpt2_archive
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfft
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄforeach
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfunc
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfutures
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄfx
+³   ³       ³   ³   ÃÄÄÄexperimental
+³   ³       ³   ³   ³   ÃÄÄÄmigrate_gradual_types
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄunification
+³   ³       ³   ³   ³   ³   ÃÄÄÄmultipledispatch
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpasses
+³   ³       ³   ³   ³   ÃÄÄÄbackends
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdialect
+³   ³       ³   ³   ³   ³   ÃÄÄÄcommon
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄinfra
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄinclude
+³   ³       ³   ³   ÃÄÄÄATen
+³   ³       ³   ³   ³   ÃÄÄÄaccelerator
+³   ³       ³   ³   ³   ÃÄÄÄcore
+³   ³       ³   ³   ³   ³   ÃÄÄÄboxing
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄimpl
+³   ³       ³   ³   ³   ³   ÃÄÄÄdispatch
+³   ³       ³   ³   ³   ³   ÀÄÄÄop_registration
+³   ³       ³   ³   ³   ÃÄÄÄcpu
+³   ³       ³   ³   ³   ³   ÀÄÄÄvec
+³   ³       ³   ³   ³   ³       ÃÄÄÄsve
+³   ³       ³   ³   ³   ³       ÃÄÄÄvec128
+³   ³       ³   ³   ³   ³       ³   ÀÄÄÄzarch
+³   ³       ³   ³   ³   ³       ÃÄÄÄvec256
+³   ³       ³   ³   ³   ³       ³   ÀÄÄÄvsx
+³   ³       ³   ³   ³   ³       ÀÄÄÄvec512
+³   ³       ³   ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³   ³   ³   ÃÄÄÄdetail
+³   ³       ³   ³   ³   ³   ÀÄÄÄtunable
+³   ³       ³   ³   ³   ÃÄÄÄcudnn
+³   ³       ³   ³   ³   ÃÄÄÄdetail
+³   ³       ³   ³   ³   ÃÄÄÄfunctorch
+³   ³       ³   ³   ³   ÃÄÄÄhip
+³   ³       ³   ³   ³   ³   ÀÄÄÄimpl
+³   ³       ³   ³   ³   ÃÄÄÄmetal
+³   ³       ³   ³   ³   ÃÄÄÄmiopen
+³   ³       ³   ³   ³   ÃÄÄÄmps
+³   ³       ³   ³   ³   ÃÄÄÄnative
+³   ³       ³   ³   ³   ³   ÃÄÄÄao_sparse
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄquantized
+³   ³       ³   ³   ³   ³   ³       ÀÄÄÄcpu
+³   ³       ³   ³   ³   ³   ÃÄÄÄcpu
+³   ³       ³   ³   ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³   ³   ³   ÃÄÄÄhip
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄbgemm_kernels
+³   ³       ³   ³   ³   ³   ÃÄÄÄkleidiai
+³   ³       ³   ³   ³   ³   ÃÄÄÄmps
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄkernels
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄoperations
+³   ³       ³   ³   ³   ³   ÃÄÄÄnested
+³   ³       ³   ³   ³   ³   ÃÄÄÄquantized
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄcpu
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄcudnn
+³   ³       ³   ³   ³   ³   ÃÄÄÄtransformers
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³   ³   ³   ³   ³   ÃÄÄÄflash_attn
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄmem_eff_attention
+³   ³       ³   ³   ³   ³   ³   ³       ÃÄÄÄepilogue
+³   ³       ³   ³   ³   ³   ³   ³       ÃÄÄÄgemm
+³   ³       ³   ³   ³   ³   ³   ³       ÃÄÄÄiterators
+³   ³       ³   ³   ³   ³   ³   ³       ÃÄÄÄkernels
+³   ³       ³   ³   ³   ³   ³   ³       ÀÄÄÄtransform
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄhip
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄflash_attn
+³   ³       ³   ³   ³   ³   ³   ³       ÀÄÄÄck
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄxpu
+³   ³       ³   ³   ³   ³   ÀÄÄÄutils
+³   ³       ³   ³   ³   ÃÄÄÄops
+³   ³       ³   ³   ³   ÃÄÄÄquantized
+³   ³       ³   ³   ³   ÀÄÄÄxpu
+³   ³       ³   ³   ³       ÀÄÄÄdetail
+³   ³       ³   ³   ÃÄÄÄc10
+³   ³       ³   ³   ³   ÃÄÄÄcore
+³   ³       ³   ³   ³   ³   ÀÄÄÄimpl
+³   ³       ³   ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³   ³   ³   ÀÄÄÄimpl
+³   ³       ³   ³   ³   ÃÄÄÄmacros
+³   ³       ³   ³   ³   ÃÄÄÄmetal
+³   ³       ³   ³   ³   ÃÄÄÄmobile
+³   ³       ³   ³   ³   ÃÄÄÄtest
+³   ³       ³   ³   ³   ³   ÀÄÄÄutil
+³   ³       ³   ³   ³   ÃÄÄÄutil
+³   ³       ³   ³   ³   ÀÄÄÄxpu
+³   ³       ³   ³   ³       ÃÄÄÄimpl
+³   ³       ³   ³   ³       ÀÄÄÄtest
+³   ³       ³   ³   ³           ÀÄÄÄimpl
+³   ³       ³   ³   ÃÄÄÄcaffe2
+³   ³       ³   ³   ³   ÃÄÄÄcore
+³   ³       ³   ³   ³   ÃÄÄÄperfkernels
+³   ³       ³   ³   ³   ÃÄÄÄserialize
+³   ³       ³   ³   ³   ÀÄÄÄutils
+³   ³       ³   ³   ³       ÀÄÄÄthreadpool
+³   ³       ³   ³   ÃÄÄÄfmt
+³   ³       ³   ³   ³   ÀÄÄÄsrc
+³   ³       ³   ³   ÃÄÄÄfp16
+³   ³       ³   ³   ÃÄÄÄgoogle
+³   ³       ³   ³   ³   ÀÄÄÄprotobuf
+³   ³       ³   ³   ³       ÃÄÄÄcompiler
+³   ³       ³   ³   ³       ³   ÃÄÄÄcpp
+³   ³       ³   ³   ³       ³   ÃÄÄÄcsharp
+³   ³       ³   ³   ³       ³   ÃÄÄÄjava
+³   ³       ³   ³   ³       ³   ÃÄÄÄobjectivec
+³   ³       ³   ³   ³       ³   ÃÄÄÄphp
+³   ³       ³   ³   ³       ³   ÃÄÄÄpython
+³   ³       ³   ³   ³       ³   ÀÄÄÄruby
+³   ³       ³   ³   ³       ÃÄÄÄio
+³   ³       ³   ³   ³       ÃÄÄÄstubs
+³   ³       ³   ³   ³       ÀÄÄÄutil
+³   ³       ³   ³   ÃÄÄÄkineto
+³   ³       ³   ³   ÃÄÄÄlegacy
+³   ³       ³   ³   ÃÄÄÄmimalloc-2.5
+³   ³       ³   ³   ÃÄÄÄoneapi
+³   ³       ³   ³   ³   ÀÄÄÄdnnl
+³   ³       ³   ³   ÃÄÄÄpybind11
+³   ³       ³   ³   ³   ÃÄÄÄconduit
+³   ³       ³   ³   ³   ÃÄÄÄdetail
+³   ³       ³   ³   ³   ÃÄÄÄeigen
+³   ³       ³   ³   ³   ÀÄÄÄstl
+³   ³       ³   ³   ÀÄÄÄtorch
+³   ³       ³   ³       ÃÄÄÄcsrc
+³   ³       ³   ³       ³   ÃÄÄÄacc
+³   ³       ³   ³       ³   ÃÄÄÄapi
+³   ³       ³   ³       ³   ³   ÀÄÄÄinclude
+³   ³       ³   ³       ³   ³       ÀÄÄÄtorch
+³   ³       ³   ³       ³   ³           ÃÄÄÄdata
+³   ³       ³   ³       ³   ³           ³   ÃÄÄÄdataloader
+³   ³       ³   ³       ³   ³           ³   ÃÄÄÄdatasets
+³   ³       ³   ³       ³   ³           ³   ÃÄÄÄdetail
+³   ³       ³   ³       ³   ³           ³   ÃÄÄÄsamplers
+³   ³       ³   ³       ³   ³           ³   ÀÄÄÄtransforms
+³   ³       ³   ³       ³   ³           ÃÄÄÄdetail
+³   ³       ³   ³       ³   ³           ÃÄÄÄnativert
+³   ³       ³   ³       ³   ³           ÃÄÄÄnn
+³   ³       ³   ³       ³   ³           ³   ÃÄÄÄfunctional
+³   ³       ³   ³       ³   ³           ³   ÃÄÄÄmodules
+³   ³       ³   ³       ³   ³           ³   ³   ÀÄÄÄcontainer
+³   ³       ³   ³       ³   ³           ³   ÃÄÄÄoptions
+³   ³       ³   ³       ³   ³           ³   ÃÄÄÄparallel
+³   ³       ³   ³       ³   ³           ³   ÀÄÄÄutils
+³   ³       ³   ³       ³   ³           ÃÄÄÄoptim
+³   ³       ³   ³       ³   ³           ³   ÀÄÄÄschedulers
+³   ³       ³   ³       ³   ³           ÃÄÄÄpython
+³   ³       ³   ³       ³   ³           ÀÄÄÄserialize
+³   ³       ³   ³       ³   ÃÄÄÄautograd
+³   ³       ³   ³       ³   ³   ÃÄÄÄfunctions
+³   ³       ³   ³       ³   ³   ÃÄÄÄgenerated
+³   ³       ³   ³       ³   ³   ÀÄÄÄutils
+³   ³       ³   ³       ³   ÃÄÄÄcpu
+³   ³       ³   ³       ³   ÃÄÄÄcuda
+³   ³       ³   ³       ³   ÃÄÄÄdistributed
+³   ³       ³   ³       ³   ³   ÃÄÄÄautograd
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄcontext
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄengine
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄfunctions
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄrpc_messages
+³   ³       ³   ³       ³   ³   ÃÄÄÄc10d
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄcontrol_plane
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄgloo
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄhooks
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄlazy
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄnccl
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄnccl2
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄpy
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄquantization
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄstore
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄsymm_mem
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄucc
+³   ³       ³   ³       ³   ³   ÃÄÄÄfsdp
+³   ³       ³   ³       ³   ³   ÀÄÄÄrpc
+³   ³       ³   ³       ³   ³       ÃÄÄÄmetrics
+³   ³       ³   ³       ³   ³       ÃÄÄÄprofiler
+³   ³       ³   ³       ³   ³       ÀÄÄÄtesting
+³   ³       ³   ³       ³   ÃÄÄÄdynamo
+³   ³       ³   ³       ³   ÃÄÄÄexport
+³   ³       ³   ³       ³   ÃÄÄÄfunctionalization
+³   ³       ³   ³       ³   ÃÄÄÄfunctorch
+³   ³       ³   ³       ³   ÃÄÄÄfx
+³   ³       ³   ³       ³   ÃÄÄÄinductor
+³   ³       ³   ³       ³   ³   ÃÄÄÄaoti_eager
+³   ³       ³   ³       ³   ³   ÃÄÄÄaoti_include
+³   ³       ³   ³       ³   ³   ÃÄÄÄaoti_package
+³   ³       ³   ³       ³   ³   ÃÄÄÄaoti_runner
+³   ³       ³   ³       ³   ³   ÃÄÄÄaoti_runtime
+³   ³       ³   ³       ³   ³   ÃÄÄÄaoti_torch
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄc
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄgenerated
+³   ³       ³   ³       ³   ³   ÃÄÄÄcpp_wrapper
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄdevice_internal
+³   ³       ³   ³       ³   ³   ÀÄÄÄstatic_launcher
+³   ³       ³   ³       ³   ÃÄÄÄinstruction_counter
+³   ³       ³   ³       ³   ÃÄÄÄjit
+³   ³       ³   ³       ³   ³   ÃÄÄÄapi
+³   ³       ³   ³       ³   ³   ÃÄÄÄbackends
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄcoreml
+³   ³       ³   ³       ³   ³   ³   ³   ÃÄÄÄcpp
+³   ³       ³   ³       ³   ³   ³   ³   ÀÄÄÄobjc
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄxnnpack
+³   ³       ³   ³       ³   ³   ³       ÃÄÄÄcompiler
+³   ³       ³   ³       ³   ³   ³       ÃÄÄÄexecutor
+³   ³       ³   ³       ³   ³   ³       ÀÄÄÄserialization
+³   ³       ³   ³       ³   ³   ÃÄÄÄcodegen
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄfuser
+³   ³       ³   ³       ³   ³   ³   ³   ÃÄÄÄcpu
+³   ³       ³   ³       ³   ³   ³   ³   ÀÄÄÄcuda
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄonednn
+³   ³       ³   ³       ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³       ³   ³   ÃÄÄÄfrontend
+³   ³       ³   ³       ³   ³   ÃÄÄÄir
+³   ³       ³   ³       ³   ³   ÃÄÄÄmobile
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄcompatibility
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄmodel_tracer
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄnnc
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄtrain
+³   ³       ³   ³       ³   ³   ³       ÀÄÄÄoptim
+³   ³       ³   ³       ³   ³   ÃÄÄÄoperator_upgraders
+³   ³       ³   ³       ³   ³   ÃÄÄÄpasses
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄdbr_quantization
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄonnx
+³   ³       ³   ³       ³   ³   ³   ³   ÀÄÄÄpattern_conversion
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄquantization
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄutils
+³   ³       ³   ³       ³   ³   ÃÄÄÄpython
+³   ³       ³   ³       ³   ³   ÃÄÄÄruntime
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄinterpreter
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄstatic
+³   ³       ³   ³       ³   ³   ÃÄÄÄserialization
+³   ³       ³   ³       ³   ³   ÃÄÄÄtensorexpr
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄoperators
+³   ³       ³   ³       ³   ³   ÀÄÄÄtesting
+³   ³       ³   ³       ³   ÃÄÄÄlazy
+³   ³       ³   ³       ³   ³   ÃÄÄÄbackend
+³   ³       ³   ³       ³   ³   ÃÄÄÄcore
+³   ³       ³   ³       ³   ³   ³   ÃÄÄÄinternal_ops
+³   ³       ³   ³       ³   ³   ³   ÀÄÄÄops
+³   ³       ³   ³       ³   ³   ÃÄÄÄgenerated
+³   ³       ³   ³       ³   ³   ÃÄÄÄpython
+³   ³       ³   ³       ³   ³   ÀÄÄÄts_backend
+³   ³       ³   ³       ³   ³       ÀÄÄÄops
+³   ³       ³   ³       ³   ÃÄÄÄmonitor
+³   ³       ³   ³       ³   ÃÄÄÄmps
+³   ³       ³   ³       ³   ÃÄÄÄmtia
+³   ³       ³   ³       ³   ³   ÀÄÄÄprofiler
+³   ³       ³   ³       ³   ÃÄÄÄmultiprocessing
+³   ³       ³   ³       ³   ÃÄÄÄonnx
+³   ³       ³   ³       ³   ÃÄÄÄprofiler
+³   ³       ³   ³       ³   ³   ÃÄÄÄcuspy
+³   ³       ³   ³       ³   ³   ÃÄÄÄorchestration
+³   ³       ³   ³       ³   ³   ÃÄÄÄpython
+³   ³       ³   ³       ³   ³   ÃÄÄÄstandalone
+³   ³       ³   ³       ³   ³   ÃÄÄÄstubs
+³   ³       ³   ³       ³   ³   ÀÄÄÄunwind
+³   ³       ³   ³       ³   ÃÄÄÄstable
+³   ³       ³   ³       ³   ³   ÀÄÄÄc
+³   ³       ³   ³       ³   ÃÄÄÄtensor
+³   ³       ³   ³       ³   ÃÄÄÄutils
+³   ³       ³   ³       ³   ÀÄÄÄxpu
+³   ³       ³   ³       ÀÄÄÄheaderonly
+³   ³       ³   ³           ÃÄÄÄcore
+³   ³       ³   ³           ÃÄÄÄcpu
+³   ³       ³   ³           ³   ÀÄÄÄvec
+³   ³       ³   ³           ÃÄÄÄcuda
+³   ³       ³   ³           ³   ÀÄÄÄdetail
+³   ³       ³   ³           ÃÄÄÄmacros
+³   ³       ³   ³           ÀÄÄÄutil
+³   ³       ³   ÃÄÄÄjit
+³   ³       ³   ³   ÃÄÄÄmobile
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_passes
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlib
+³   ³       ³   ³   ÃÄÄÄlibshm
+³   ³       ³   ³   ÃÄÄÄlibshm_windows
+³   ³       ³   ³   ÀÄÄÄmimalloc-2.5
+³   ³       ³   ÃÄÄÄlinalg
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmasked
+³   ³       ³   ³   ÃÄÄÄmaskedtensor
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmonitor
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmps
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmtia
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmultiprocessing
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄnativert
+³   ³       ³   ³   ÃÄÄÄbackends
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄnested
+³   ³       ³   ³   ÃÄÄÄ_internal
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄnn
+³   ³       ³   ³   ÃÄÄÄattention
+³   ³       ³   ³   ³   ÃÄÄÄexperimental
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄbackends
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄintrinsic
+³   ³       ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄqat
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄquantized
+³   ³       ³   ³   ³   ³   ÃÄÄÄdynamic
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄparallel
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄqat
+³   ³       ³   ³   ³   ÃÄÄÄdynamic
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄquantizable
+³   ³       ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄquantized
+³   ³       ³   ³   ³   ÃÄÄÄdynamic
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_reference
+³   ³       ³   ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ÃÄÄÄ_expanded_weights
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄnuma
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄonnx
+³   ³       ³   ³   ÃÄÄÄops
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_internal
+³   ³       ³   ³   ³   ÃÄÄÄexporter
+³   ³       ³   ³   ³   ³   ÃÄÄÄ_torchlib
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄops
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄfx
+³   ³       ³   ³   ³   ³   ÃÄÄÄpasses
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtorchscript_exporter
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄoptim
+³   ³       ³   ³   ÃÄÄÄ_multi_tensor
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄpackage
+³   ³       ³   ³   ÃÄÄÄanalyze
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄprofiler
+³   ³       ³   ³   ÃÄÄÄ_cuspy
+³   ³       ³   ³   ³   ÃÄÄÄobservers
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄquantization
+³   ³       ³   ³   ÃÄÄÄfx
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄshare
+³   ³       ³   ³   ÀÄÄÄcmake
+³   ³       ³   ³       ÃÄÄÄATen
+³   ³       ³   ³       ÃÄÄÄCaffe2
+³   ³       ³   ³       ³   ÃÄÄÄModules_CUDA_fix
+³   ³       ³   ³       ³   ³   ÀÄÄÄupstream
+³   ³       ³   ³       ³   ³       ÀÄÄÄFindCUDA
+³   ³       ³   ³       ³   ÀÄÄÄpublic
+³   ³       ³   ³       ÀÄÄÄTorch
+³   ³       ³   ÃÄÄÄsignal
+³   ³       ³   ³   ÃÄÄÄwindows
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsparse
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄspecial
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtesting
+³   ³       ³   ³   ÃÄÄÄ_internal
+³   ³       ³   ³   ³   ÃÄÄÄcodegen
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdistributed
+³   ³       ³   ³   ³   ³   ÃÄÄÄnn
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄapi
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄrpc
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄexamples
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄjit
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄ_shard
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄsharded_tensor
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄ_tensor
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄgenerated
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄopinfo
+³   ³       ³   ³   ³   ³   ÃÄÄÄdefinitions
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄoptests
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtest_module
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutils
+³   ³       ³   ³   ÃÄÄÄbackcompat
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄbenchmark
+³   ³       ³   ³   ³   ÃÄÄÄexamples
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄop_fuzzers
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ³   ÃÄÄÄvalgrind_wrapper
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄdata
+³   ³       ³   ³   ³   ÃÄÄÄdatapipes
+³   ³       ³   ³   ³   ³   ÃÄÄÄdataframe
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄiter
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄmap
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄ_utils
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄhipify
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄjit
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmodel_dump
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄserialization
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtensorboard
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄviz
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_debug_mode
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_strobelight
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_sympy
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄxpu
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_awaits
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_C
+³   ³       ³   ³   ÃÄÄÄ_acc
+³   ³       ³   ³   ÃÄÄÄ_dynamo
+³   ³       ³   ³   ÀÄÄÄ_export
+³   ³       ³   ÃÄÄÄ_custom_op
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_C_flatbuffer
+³   ³       ³   ÃÄÄÄ_decomp
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_dispatch
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_dynamo
+³   ³       ³   ³   ÃÄÄÄbackends
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpolyfills
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄrepro
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄvariables
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_export
+³   ³       ³   ³   ÃÄÄÄdb
+³   ³       ³   ³   ³   ÃÄÄÄexamples
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpasses
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpass_infra
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄserde
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_functorch
+³   ³       ³   ³   ÃÄÄÄ_activation_checkpointing
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_activation_offloading
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄ_aot_autograd
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_higher_order_ops
+³   ³       ³   ³   ÃÄÄÄpasses
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_inductor
+³   ³       ³   ³   ÃÄÄÄanalysis
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄautoheuristic
+³   ³       ³   ³   ³   ÃÄÄÄartifacts
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcodegen
+³   ³       ³   ³   ³   ÃÄÄÄaoti_runtime
+³   ³       ³   ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄcutedsl
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄcutlass
+³   ³       ³   ³   ³   ³   ÃÄÄÄlib_extensions
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄcutlass_mock_imports
+³   ³       ³   ³   ³   ³   ³   ³   ÃÄÄÄcuda
+³   ³       ³   ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ³   ÃÄÄÄpydot
+³   ³       ³   ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ³   ÃÄÄÄscipy
+³   ³       ³   ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄflydsl
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄmtia
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄnv_universal_gemm
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄrocm
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄxpu
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄcompile_worker
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄfx_passes
+³   ³       ³   ³   ³   ÃÄÄÄauto_chunker
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄserialized_patterns
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄheuristics
+³   ³       ³   ³   ³   ÃÄÄÄtemplate
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtriton_codegen
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄkernel
+³   ³       ³   ³   ³   ÃÄÄÄflex
+³   ³       ³   ³   ³   ³   ÃÄÄÄtemplates
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄflex_gemm
+³   ³       ³   ³   ³   ³   ÃÄÄÄquack_ops
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtemplates
+³   ³       ³   ³   ³   ÃÄÄÄvendored_templates
+³   ³       ³   ³   ³   ³   ÃÄÄÄcutedsl
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄkernels
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄwrappers
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÃÄÄÄflydsl
+³   ³       ³   ³   ³   ³   ³   ÃÄÄÄkernels
+³   ³       ³   ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄlookup_table
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄpackage
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄruntime
+³   ³       ³   ³   ³   ÃÄÄÄcaching
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtemplate_heuristics
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_lazy
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_library
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_logging
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_native
+³   ³       ³   ³   ÃÄÄÄcutedsl
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄflydsl
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄops
+³   ³       ³   ³   ³   ÃÄÄÄbmm_outer_product
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄforeach_mm
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄlinear_cross_entropy
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄnorm
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄpolar
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄreductions
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄscatter_add
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄtopk
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄtriton
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_numpy
+³   ³       ³   ³   ÃÄÄÄtesting
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_prims
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_prims_common
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_refs
+³   ³       ³   ³   ÃÄÄÄlinalg
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄnn
+³   ³       ³   ³   ³   ÃÄÄÄfunctional
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄspecial
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_strobelight
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_subclasses
+³   ³       ³   ³   ÃÄÄÄcomplex_tensor
+³   ³       ³   ³   ³   ÃÄÄÄ_ops
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄ_vendor
+³   ³       ³   ³   ÃÄÄÄpackaging
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄquack
+³   ³       ³   ³   ³   ÃÄÄÄbench
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄblockscaled
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄcache
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdsl
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄepilogue
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄgemm_runtime
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄoperand_transform
+³   ³       ³   ³   ³   ³   ÃÄÄÄformats
+³   ³       ³   ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsync
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄtorch-2.15.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ³       ÀÄÄÄthird_party
+³   ³       ³           ÃÄÄÄaiter
+³   ³       ³           ³   ÀÄÄÄ3rdparty
+³   ³       ³           ³       ÀÄÄÄcomposable_kernel
+³   ³       ³           ÃÄÄÄcomposable_kernel
+³   ³       ³           ÃÄÄÄconcurrentqueue
+³   ³       ³           ³   ÀÄÄÄmoodycamel
+³   ³       ³           ÃÄÄÄcpp-httplib
+³   ³       ³           ÃÄÄÄcpuinfo
+³   ³       ³           ³   ÀÄÄÄdeps
+³   ³       ³           ³       ÀÄÄÄclog
+³   ³       ³           ÃÄÄÄcudnn_frontend
+³   ³       ³           ³   ÀÄÄÄpython
+³   ³       ³           ³       ÀÄÄÄcudnn
+³   ³       ³           ³           ÀÄÄÄmoe_ep
+³   ³       ³           ³               ÀÄÄÄ_megamoe_backend
+³   ³       ³           ³                   ÀÄÄÄcutedsl_src
+³   ³       ³           ÃÄÄÄcutlass
+³   ³       ³           ÃÄÄÄfbgemm
+³   ³       ³           ³   ÀÄÄÄexternal
+³   ³       ³           ³       ÃÄÄÄasmjit
+³   ³       ³           ³       ÃÄÄÄcomposable_kernel
+³   ³       ³           ³       ÃÄÄÄcpuinfo
+³   ³       ³           ³       ³   ÀÄÄÄdeps
+³   ³       ³           ³       ³       ÀÄÄÄclog
+³   ³       ³           ³       ÀÄÄÄcutlass
+³   ³       ³           ÃÄÄÄflash-attention
+³   ³       ³           ³   ÃÄÄÄcsrc
+³   ³       ³           ³   ³   ÃÄÄÄcomposable_kernel
+³   ³       ³           ³   ³   ÀÄÄÄcutlass
+³   ³       ³           ³   ÃÄÄÄflash_attn
+³   ³       ³           ³   ³   ÀÄÄÄcute
+³   ³       ³           ³   ÀÄÄÄthird_party
+³   ³       ³           ³       ÀÄÄÄaiter
+³   ³       ³           ³           ÀÄÄÄ3rdparty
+³   ³       ³           ³               ÀÄÄÄcomposable_kernel
+³   ³       ³           ÃÄÄÄflatbuffers
+³   ³       ³           ÃÄÄÄfmt
+³   ³       ³           ÃÄÄÄFP16
+³   ³       ³           ÃÄÄÄFXdiv
+³   ³       ³           ÃÄÄÄgemmlowp
+³   ³       ³           ³   ÀÄÄÄgemmlowp
+³   ³       ³           ÃÄÄÄgloo
+³   ³       ³           ³   ÀÄÄÄgloo
+³   ³       ³           ³       ÀÄÄÄtransport
+³   ³       ³           ³           ÀÄÄÄuv
+³   ³       ³           ÃÄÄÄideep
+³   ³       ³           ³   ÀÄÄÄmkl-dnn
+³   ³       ³           ³       ÀÄÄÄthird_party
+³   ³       ³           ³           ÃÄÄÄittnotify
+³   ³       ³           ³           ÀÄÄÄopencl
+³   ³       ³           ÃÄÄÄkineto
+³   ³       ³           ³   ÀÄÄÄlibkineto
+³   ³       ³           ³       ÀÄÄÄthird_party
+³   ³       ³           ³           ÀÄÄÄdynolog_headers
+³   ³       ³           ÃÄÄÄllvm-openmp
+³   ³       ³           ÃÄÄÄmimalloc
+³   ³       ³           ÃÄÄÄminiz-3.0.2
+³   ³       ³           ÃÄÄÄmslk
+³   ³       ³           ³   ÃÄÄÄexternal
+³   ³       ³           ³   ³   ÃÄÄÄcomposable_kernel
+³   ³       ³           ³   ³   ÀÄÄÄcutlass
+³   ³       ³           ³   ÀÄÄÄmslk
+³   ³       ³           ³       ÀÄÄÄattention
+³   ³       ³           ³           ÀÄÄÄflash_attn
+³   ³       ³           ÃÄÄÄnlohmann
+³   ³       ³           ÃÄÄÄNNPACK
+³   ³       ³           ÃÄÄÄNVTX
+³   ³       ³           ÃÄÄÄonnx
+³   ³       ³           ÃÄÄÄperfetto
+³   ³       ³           ÃÄÄÄpocketfft
+³   ³       ³           ÃÄÄÄprotobuf
+³   ³       ³           ÃÄÄÄpsimd
+³   ³       ³           ÃÄÄÄpthreadpool
+³   ³       ³           ÃÄÄÄpybind11
+³   ³       ³           ÃÄÄÄsleef
+³   ³       ³           ÃÄÄÄtensorpipe
+³   ³       ³           ³   ÀÄÄÄthird_party
+³   ³       ³           ³       ÃÄÄÄlibnop
+³   ³       ³           ³       ÀÄÄÄlibuv
+³   ³       ³           ÃÄÄÄVulkanMemoryAllocator
+³   ³       ³           ÀÄÄÄXNNPACK
+³   ³       ÃÄÄÄtorchgen
+³   ³       ³   ÃÄÄÄaoti
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄapi
+³   ³       ³   ³   ÃÄÄÄtypes
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdest
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄoperator_versions
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄpackaged
+³   ³       ³   ³   ÃÄÄÄATen
+³   ³       ³   ³   ³   ÃÄÄÄnative
+³   ³       ³   ³   ³   ÀÄÄÄtemplates
+³   ³       ³   ³   ÀÄÄÄautograd
+³   ³       ³   ³       ÃÄÄÄtemplates
+³   ³       ³   ³       ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄselective_build
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄstatic_runtime
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄtorchvision
+³   ³       ³   ÃÄÄÄdatasets
+³   ³       ³   ³   ÃÄÄÄsamplers
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄio
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmodels
+³   ³       ³   ³   ÃÄÄÄdetection
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄoptical_flow
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄquantization
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄsegmentation
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄvideo
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄops
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtransforms
+³   ³       ³   ³   ÃÄÄÄv2
+³   ³       ³   ³   ³   ÃÄÄÄfunctional
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtv_tensors
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄtorchvision-0.29.2.dist-info
+³   ³       ÃÄÄÄtqdm
+³   ³       ³   ÃÄÄÄcontrib
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄtqdm-4.70.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄtyping_extensions-4.16.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄtzdata
+³   ³       ³   ÃÄÄÄzoneinfo
+³   ³       ³   ³   ÃÄÄÄAfrica
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄAmerica
+³   ³       ³   ³   ³   ÃÄÄÄArgentina
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄIndiana
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄKentucky
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄNorth_Dakota
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄAntarctica
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄArctic
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄAsia
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄAtlantic
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄAustralia
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄBrazil
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄCanada
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄChile
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄEtc
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄEurope
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄIndian
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄMexico
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄPacific
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄUS
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄtzdata-2026.6.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ³       ÀÄÄÄlicenses
+³   ³       ÃÄÄÄultralytics
+³   ³       ³   ÃÄÄÄassets
+³   ³       ³   ÃÄÄÄcfg
+³   ³       ³   ³   ÃÄÄÄdatasets
+³   ³       ³   ³   ÃÄÄÄmodels
+³   ³       ³   ³   ³   ÃÄÄÄ11
+³   ³       ³   ³   ³   ÃÄÄÄ12
+³   ³       ³   ³   ³   ÃÄÄÄ26
+³   ³       ³   ³   ³   ÃÄÄÄrt-detr
+³   ³       ³   ³   ³   ÃÄÄÄv10
+³   ³       ³   ³   ³   ÃÄÄÄv3
+³   ³       ³   ³   ³   ÃÄÄÄv5
+³   ³       ³   ³   ³   ÃÄÄÄv6
+³   ³       ³   ³   ³   ÃÄÄÄv8
+³   ³       ³   ³   ³   ÀÄÄÄv9
+³   ³       ³   ³   ÃÄÄÄtrackers
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄdata
+³   ³       ³   ³   ÃÄÄÄscripts
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄengine
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmodels
+³   ³       ³   ³   ÃÄÄÄfastsam
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄnas
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄrtdetr
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄsam
+³   ³       ³   ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsam3
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄyolo
+³   ³       ³   ³   ³   ÃÄÄÄclassify
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdepth
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄdetect
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄobb
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄpose
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsegment
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄsemantic
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄworld
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÃÄÄÄyoloe
+³   ³       ³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄnn
+³   ³       ³   ³   ÃÄÄÄbackends
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄmodules
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄoptim
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsolutions
+³   ³       ³   ³   ÃÄÄÄtemplates
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtrackers
+³   ³       ³   ³   ÃÄÄÄutils
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutils
+³   ³       ³   ³   ÃÄÄÄcallbacks
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄexport
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄultralytics-8.4.215.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄultralytics_platform
+³   ³       ³   ÃÄÄÄresources
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄultralytics_platform-0.1.111.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄultralytics_thop-2.2.5.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄurllib3
+³   ³       ³   ÃÄÄÄcontrib
+³   ³       ³   ³   ÃÄÄÄemscripten
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄhttp2
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutil
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄurllib3-2.8.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄuvicorn
+³   ³       ³   ÃÄÄÄlifespan
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄloops
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄmiddleware
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄprotocols
+³   ³       ³   ³   ÃÄÄÄhttp
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÃÄÄÄwebsockets
+³   ³       ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsupervisors
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄuvicorn-0.54.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄwatchdog
+³   ³       ³   ÃÄÄÄobservers
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtricks
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄutils
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄwatchdog-7.1.0.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄwebsockets
+³   ³       ³   ÃÄÄÄasyncio
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄextensions
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄlegacy
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄsync
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÃÄÄÄtrio
+³   ³       ³   ³   ÀÄÄÄ__pycache__
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄwebsockets-17.4.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄyaml
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄyarl
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄyarl-1.25.1.dist-info
+³   ³       ³   ÀÄÄÄlicenses
+³   ³       ÃÄÄÄ_distutils_hack
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄ_polars_runtime_32
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÃÄÄÄ_yaml
+³   ³       ³   ÀÄÄÄ__pycache__
+³   ³       ÀÄÄÄ__pycache__
+³   ÃÄÄÄScripts
+³   ÀÄÄÄshare
+³       ÃÄÄÄjupyter
+³       ³   ÀÄÄÄnbextensions
+³       ³       ÀÄÄÄpydeck
+³       ÀÄÄÄman
+³           ÀÄÄÄman1
+ÃÄÄÄapp
+ÃÄÄÄartifacts
+³   ÃÄÄÄexported_models
+³   ÃÄÄÄfigures
+³   ³   ÀÄÄÄauto_label_preview
+³   ³       ÃÄÄÄ001000
+³   ³       ÃÄÄÄ002000
+³   ³       ÃÄÄÄ005000
+³   ³       ÃÄÄÄ010000
+³   ³       ÃÄÄÄ020000
+³   ³       ÃÄÄÄ050000
+³   ³       ÃÄÄÄ100000
+³   ³       ÃÄÄÄ200000
+³   ³       ÀÄÄÄ500000
+³   ÃÄÄÄreports
+³   ÀÄÄÄruns
+³       ÃÄÄÄyolo11n_vndcash
+³       ³   ÀÄÄÄweights
+³       ÀÄÄÄyolo11s_vndcash
+³           ÀÄÄÄweights
+ÃÄÄÄassets
+³   ÀÄÄÄaudio
+³       ÃÄÄÄdenominations
+³       ÀÄÄÄsyllables
+ÃÄÄÄconfigs
+ÃÄÄÄdata
+³   ÃÄÄÄannotations
+³   ³   ÃÄÄÄ001000
+³   ³   ÃÄÄÄ002000
+³   ³   ÃÄÄÄ005000
+³   ³   ÃÄÄÄ010000
+³   ³   ÃÄÄÄ020000
+³   ³   ÃÄÄÄ050000
+³   ³   ÃÄÄÄ100000
+³   ³   ÃÄÄÄ200000
+³   ³   ÀÄÄÄ500000
+³   ÃÄÄÄmetadata
+³   ÃÄÄÄprocessed
+³   ³   ÀÄÄÄyolo_dataset
+³   ³       ÃÄÄÄimages
+³   ³       ³   ÃÄÄÄtest
+³   ³       ³   ÃÄÄÄtrain
+³   ³       ³   ÀÄÄÄval
+³   ³       ÀÄÄÄlabels
+³   ³           ÃÄÄÄtest
+³   ³           ÃÄÄÄtrain
+³   ³           ÀÄÄÄval
+³   ÀÄÄÄraw
+³       ÃÄÄÄ000000
+³       ÃÄÄÄ000200
+³       ÃÄÄÄ000500
+³       ÃÄÄÄ001000
+³       ÃÄÄÄ002000
+³       ÃÄÄÄ005000
+³       ÃÄÄÄ010000
+³       ÃÄÄÄ020000
+³       ÃÄÄÄ050000
+³       ÃÄÄÄ100000
+³       ÃÄÄÄ200000
+³       ÃÄÄÄ500000
+³       ÀÄÄÄmulti_note
+³           ÃÄÄÄimages
+³           ÀÄÄÄlabels
+ÃÄÄÄdocs
+ÃÄÄÄnotebooks
+ÃÄÄÄscripts
+ÃÄÄÄsrc
+³   ÀÄÄÄvndcash
+³       ÃÄÄÄdata
+³       ³   ÀÄÄÄ__pycache__
+³       ÃÄÄÄevaluation
+³       ÃÄÄÄinference
+³       ÃÄÄÄmodels
+³       ÃÄÄÄtraining
+³       ÃÄÄÄutils
+³       ÀÄÄÄ__pycache__
+ÀÄÄÄtests
